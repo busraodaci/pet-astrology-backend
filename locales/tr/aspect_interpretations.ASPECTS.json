@@ -1,0 +1,801 @@
+{
+ "Moon|Conjunction|Sun": {
+  "title": "Güneş–Ay Kavuşumu",
+  "meaning": "Kimlik ve iç dünya kaynaşmış. Bilinçli benliğin ve duygusal benliğin tek bir sesle konuşur — söylediğin, hissettiğindir. Yeni Ay'a yakın doğduğun için başlangıcın tohum enerjisini taşırsın.",
+  "keywords": [
+   "bütünleşmiş benlik",
+   "Yeni Ay doğumlu"
+  ]
+ },
+ "Moon|Sextile|Sun": {
+  "title": "Güneş–Ay Altmışlığı",
+  "meaning": "Bilinçli iraden ve duygusal hayatın kolayca iş birliği yapar. Hissettiğine göre davranabilir, yaptıkların aracılığıyla hissedebilirsin — pek bir sürtüşme olmadan.",
+  "keywords": [
+   "bütünleşmiş",
+   "iş birlikçi"
+  ]
+ },
+ "Moon|Square|Sun": {
+  "title": "Güneş–Ay Karesi",
+  "meaning": "Güneş (kim olduğun) ile Ay (ihtiyaçların) dik açıyla buluşuyor. İstediğinle ihtiyaç duyduğun çoğu zaman ayrı sorular sorar; bu yüzden kararlar biraz daha uzun sürer. Armağanı: iki yanını da tanıyan bir benlik. Gelişim alanı: karar vermeden önce iki sesi de dinlemek.",
+  "keywords": [
+   "iki iç ses",
+   "dinleyerek büyümek"
+  ]
+ },
+ "Moon|Trine|Sun": {
+  "title": "Güneş–Ay Üçgeni",
+  "meaning": "Bilinçli benliğin ve duygusal benliğin doğal bir uyum içinde. Pek çok insanın ömrü boyunca aradığı bir biçimde kendi içinde evindesin.",
+  "keywords": [
+   "iç tutarlılık",
+   "iç huzur"
+  ]
+ },
+ "Moon|Opposition|Sun": {
+  "title": "Güneş–Ay Karşıtlığı",
+  "meaning": "Dolunaya yakın doğdun: Güneş (kim olduğun) ile Ay (ihtiyaçların) karşı karşıya. Kendini en net başkalarıyla ilişki içinde görürsün ve bir hikâyenin iki yanını da fark edersin. Armağanı: geniş bir bakış. Gelişim alanı: iki yarının da yalnızca çevrendekilere değil, sana ait olduğunu kabul etmek.",
+  "keywords": [
+   "Dolunay doğumlu",
+   "iki yanı da görmek"
+  ]
+ },
+ "Mercury|Conjunction|Sun": {
+  "title": "Güneş–Merkür Kavuşumu",
+  "meaning": "Zihin ve kimlik iç içe — kim olduğunu düşünerek bulursun ve düşündüğün şeysin. Konuşman ve yazın güçlü bir kişisel imza taşır.",
+  "keywords": [
+   "düşünür benlik",
+   "sözel kimlik"
+  ]
+ },
+ "Sun|Conjunction|Venus": {
+  "title": "Güneş–Venüs Kavuşumu",
+  "meaning": "Kimliğin sevgi, güzellik ve değer aracılığıyla ifade bulur. Takdir ederken ya da takdir edilirken parlarsın. Çoğu zaman doğal bir çekicilik; bazen dikkat edilmesi gereken bir kibir.",
+  "keywords": [
+   "çekicilik",
+   "sevgiyle parlamak"
+  ]
+ },
+ "Mars|Sextile|Sun": {
+  "title": "Güneş–Mars Altmışlığı",
+  "meaning": "İrade ve dürtü kolayca iş birliği yapar. Kendin için pek tereddüt etmeden harekete geçersin — cesaret sana doğal gelir.",
+  "keywords": [
+   "enerjik",
+   "girişimci"
+  ]
+ },
+ "Mars|Square|Sun": {
+  "title": "Güneş–Mars Karesi",
+  "meaning": "Güneş (kim olduğun) ile Mars (dürtün) dik açıyla buluşuyor. Senin için önemli olan şeyde çabuk harekete geçersin ve önün kesildiğinde bunu yoğun hissedersin. Armağanı: cesaret ve dayanıklılık. Gelişim alanı: o ateşi önüne çıkan kişiye değil, kurduğun şeye yöneltmek.",
+  "keywords": [
+   "çabuk ateş",
+   "güçlü irade"
+  ]
+ },
+ "Mars|Trine|Sun": {
+  "title": "Güneş–Mars Üçgeni",
+  "meaning": "İrade ve eylem birlikte akar. İşleri istediğin için bitirirsin. Atletik, cesur, bazen kendine fazla güvenen.",
+  "keywords": [
+   "kendinden emin dürtü",
+   "atletik"
+  ]
+ },
+ "Mars|Opposition|Sun": {
+  "title": "Güneş–Mars Karşıtlığı",
+  "meaning": "Güneş (kim olduğun) ile Mars (dürtün) karşı karşıya. Dürtün çoğu zaman başkalarının dürtüsüyle karşılaşınca ortaya çıkar; güçlü ortaklar onu uyandırır. Armağanı: ilişkilerde dürüst bir enerji. Gelişim alanı: kendi ateşini sahiplenmek; böylece iradelerin farkı adil bir alışverişe dönüşür.",
+  "keywords": [
+   "ilişkideki ateş",
+   "güçlü iradelerle buluşmak"
+  ]
+ },
+ "Jupiter|Conjunction|Sun": {
+  "title": "Güneş–Jüpiter Kavuşumu",
+  "meaning": "Güneş (kim olduğun) ile Jüpiter (büyüme alanın) aynı nefeste konuşuyor: cömert, umutlu ve hayattan büyük. İyimserlik sana kendiliğinden gelir. Armağanı: başkalarını yükselten bir ruh. Gelişim alanı: genişlemeyi amaçtan ayırt edebilmek.",
+  "keywords": [
+   "cömert ruh",
+   "geniş benlik"
+  ]
+ },
+ "Jupiter|Sextile|Sun": {
+  "title": "Güneş–Jüpiter Altmışlığı",
+  "meaning": "Özgüven ve büyüme kolay gelir — elini uzattığında fırsatlar karşına çıkar.",
+  "keywords": [
+   "fırsat",
+   "doğal iyimserlik"
+  ]
+ },
+ "Jupiter|Square|Sun": {
+  "title": "Güneş–Jüpiter Karesi",
+  "meaning": "Güneş (kim olduğun) ile Jüpiter (büyüme alanın) dik açıyla buluşuyor. Umutların haftanın bir beden büyüğü; planlar elindeki zamandan büyüyebilir. Armağanı: cömert bir vizyon. Gelişim alanı: tutabileceğin sözlerle, adım adım gerçek ölçeği bulmak.",
+  "keywords": [
+   "büyük vizyon",
+   "gerçek ölçeği öğrenmek"
+  ]
+ },
+ "Jupiter|Trine|Sun": {
+  "title": "Güneş–Jüpiter Üçgeni",
+  "meaning": "Doğuştan cömertlik ve inanç. Işığın odayı genişletir. Çoğu zaman “şanslı olan” sensin — ama şans, iyiyi beklemenin eski bir alışkanlığından ibarettir.",
+  "keywords": [
+   "cömert",
+   "şanslı"
+  ]
+ },
+ "Jupiter|Opposition|Sun": {
+  "title": "Güneş–Jüpiter Karşıtlığı",
+  "meaning": "Güneş (kim olduğun) ile Jüpiter (büyüme alanın) karşı karşıya. Özgüvenin alçakgönüllülükle büyüklük arasında gidip gelebilir; çevrendekiler de bunu sana yansıtır. Armağanı: geniş ve açık yürekli bir bakış. Gelişim alanı: sıradan günlerde de dengeli, tam ölçüsünde bir benlik duygusu.",
+  "keywords": [
+   "açık ufuklar",
+   "dengeyi bulmak"
+  ]
+ },
+ "Saturn|Conjunction|Sun": {
+  "title": "Güneş–Satürn Kavuşumu",
+  "meaning": "Kimliğin küçük yaştan sorumluluk üzerine kurulmuş. Çoğu zaman ciddi bir çocuk. Otorite emekle kazanılmış. Ömür boyu süren iş: iyi taşıdığın yükün yanına sıcaklığı da koymak.",
+  "keywords": [
+   "olgun benlik",
+   "kazanılmış otorite"
+  ]
+ },
+ "Saturn|Sextile|Sun": {
+  "title": "Güneş–Satürn Altmışlığı",
+  "meaning": "Disiplin kimliğinle iş birliği yapar. Bağlanabilir, inşa edebilir, bitirebilirsin — bir çaba olarak değil, doğan böyle olduğu için.",
+  "keywords": [
+   "disiplinli",
+   "istikrarlı"
+  ]
+ },
+ "Saturn|Square|Sun": {
+  "title": "Güneş–Satürn Karesi",
+  "meaning": "Güneş (kim olduğun) ile Satürn (inşa ettiklerin) dik açıyla buluşuyor. Kendine yüksek standartlar koyarsın; işini denetleyen iç ses gerektiğinden yüksek çıkabilir. Armağanı: emekle kazanılmış gerçek ustalık. Gelişim alanı: kendine disiplin kadar izin de vermek.",
+  "keywords": [
+   "yüksek standartlar",
+   "kazanılmış özgüven"
+  ]
+ },
+ "Saturn|Trine|Sun": {
+  "title": "Güneş–Satürn Üçgeni",
+  "meaning": "Disiplin ve kendini ifade doğal bir uyum içinde. İnşa edeceğini söylediğin şeyi inşa edersin. En derin anlamıyla güvenilirsin.",
+  "keywords": [
+   "güvenilir",
+   "uzun soluklu inşacı"
+  ]
+ },
+ "Saturn|Opposition|Sun": {
+  "title": "Güneş–Satürn Karşıtlığı",
+  "meaning": "Güneş (kim olduğun) ile Satürn (inşa ettiklerin) karşı karşıya. Erken dönemdeki otorite figürleri ve kurallar, kendini nasıl gördüğünü hem lehine hem aleyhine şekillendirmiş olabilir. Armağanı: olgunluk ve omurga. Gelişim alanı: kendi seçtiğin kurallarla kendi otoriten olmak.",
+  "keywords": [
+   "kendi otoriten",
+   "olgunluk"
+  ]
+ },
+ "Sun|Conjunction|Uranus": {
+  "title": "Güneş–Uranüs Kavuşumu",
+  "meaning": "Güneş (kim olduğun) ile Uranüs (özgürlük isteğin) aynı nefeste konuşuyor: elektrikli, alışılmadık, evcilleşmesi zor. Farklı olmak bir isyandan çok yalın bir gerçek. Armağanı: özgünlük. Gelişim alanı: sağlam bir merkez; böylece değişim kimliğinin tamamı olmaz, sana hizmet eder.",
+  "keywords": [
+   "alışılmadık benlik",
+   "özgün"
+  ]
+ },
+ "Sun|Sextile|Uranus": {
+  "title": "Güneş–Uranüs Altmışlığı",
+  "meaning": "Karakterinde, küçük bir izinle uyanan özgün bir damar var. İzin verdiğinde yenilik kendiliğinden gelir.",
+  "keywords": [
+   "özgün",
+   "yenilikçi"
+  ]
+ },
+ "Sun|Square|Uranus": {
+  "title": "Güneş–Uranüs Karesi",
+  "meaning": "Güneş (kim olduğun) ile Uranüs (özgürlük isteğin) dik açıyla buluşuyor. Başkalarının beklentilerine sığmaya direnirsin; hayat da yeniden düşünmeni isteyen ani dönemeçler getirir. Armağanı: özgünlük. Gelişim alanı: şimşeği taşıyabilecek sağlam bir zemin.",
+  "keywords": [
+   "özgün",
+   "bağımsız"
+  ]
+ },
+ "Sun|Trine|Uranus": {
+  "title": "Güneş–Uranüs Üçgeni",
+  "meaning": "Sahici kendini ifade akar. Dehan kolaylık olarak görünür. Kendinden başka bir şey olamazsın — ve bu senin için işe yarar.",
+  "keywords": [
+   "sahici",
+   "zahmetsiz yenilik"
+  ]
+ },
+ "Sun|Opposition|Uranus": {
+  "title": "Güneş–Uranüs Karşıtlığı",
+  "meaning": "Güneş (kim olduğun) ile Uranüs (özgürlük isteğin) karşı karşıya. Sık sık tahmin edilemez insanlarla karşılaşırsın; onlar senin alan ihtiyacını da uyandırır. Armağanı: nefes alacak yeri olan ilişkiler. Gelişim alanı: ikiniz için de özgürlük, açıkça konuşularak.",
+  "keywords": [
+   "ilişkide özgürlük",
+   "uyanış"
+  ]
+ },
+ "Neptune|Conjunction|Sun": {
+  "title": "Güneş–Neptün Kavuşumu",
+  "meaning": "Güneş (kim olduğun) ile Neptün (hayal gücün) aynı nefeste konuşuyor. Benliğin daha büyük bir şeye uzanır: sanata, bağlılığa ya da bir hayale. Kim olduğuna dair net bir duygunun oluşması zaman alabilir. Armağanı: nadir bir hayal gücü. Gelişim alanı: hayale bir biçim vermek.",
+  "keywords": [
+   "hayal kuran benlik",
+   "açık sınırlar"
+  ]
+ },
+ "Neptune|Sextile|Sun": {
+  "title": "Güneş–Neptün Altmışlığı",
+  "meaning": "Ruhsal duyarlılığın kimliğini çözmek yerine destekler. Sanat, düş dünyası ve şefkat sana açıktır.",
+  "keywords": [
+   "ruhsal olarak uyumlanmış",
+   "yaratıcı"
+  ]
+ },
+ "Neptune|Square|Sun": {
+  "title": "Güneş–Neptün Karesi",
+  "meaning": "Güneş (kim olduğun) ile Neptün (hayal gücün) dik açıyla buluşuyor. Benlik duygun akışkandır; başkaları sana kolayca hayaller yükler, sıradan olandan uzaklaşma isteği de güçlü olabilir. Armağanı: hayal gücü ve empati. Gelişim alanı: net görmek, özellikle kendini.",
+  "keywords": [
+   "hayalperest",
+   "akışkan kimlik"
+  ]
+ },
+ "Neptune|Trine|Sun": {
+  "title": "Güneş–Neptün Üçgeni",
+  "meaning": "Benlik ve ruh uyum içinde. Şefkat, sanat ve mistisizm doğanda var. Daha büyük bir şeyin içinde çözülüp yine de geri dönebilirsin.",
+  "keywords": [
+   "şefkatli",
+   "ruhsal kolaylık"
+  ]
+ },
+ "Neptune|Opposition|Sun": {
+  "title": "Güneş–Neptün Karşıtlığı",
+  "meaning": "Güneş (kim olduğun) ile Neptün (hayal gücün) karşı karşıya. Sağlam ve pratik bir benlikle geçirgen, hayal kuran bir benlik arasında gidip gelirsin. Armağanı: iki dünyaya da erişim. Gelişim alanı: iki kutbu birlikte taşımak ve hayale net bir biçim vermek.",
+  "keywords": [
+   "ruh ve biçim",
+   "hayal kuran benlik"
+  ]
+ },
+ "Pluto|Conjunction|Sun": {
+  "title": "Güneş–Plüton Kavuşumu",
+  "meaning": "Yoğun bir benlik — küçük olamazsın. Kimliğin hayat boyunca dönüşümlerle yanıp yeniden doğar. İnsanlar seninle tanışmadan önce gücünü hisseder.",
+  "keywords": [
+   "dönüştürücü benlik",
+   "yoğun varlık"
+  ]
+ },
+ "Pluto|Sextile|Sun": {
+  "title": "Güneş–Plüton Altmışlığı",
+  "meaning": "Uzandığında güç orada. Kendini yenileme kapasitesi, zorlamadan gelen derin psikolojik içgörü.",
+  "keywords": [
+   "güçlenmiş",
+   "derinliğe yetkin"
+  ]
+ },
+ "Pluto|Square|Sun": {
+  "title": "Güneş–Plüton Karesi",
+  "meaning": "Güneş (kim olduğun) ile Plüton (derinlik ve değişim) dik açıyla buluşuyor. Hiçbir şeyi yarım yapmazsın; hayat senden kendini birden fazla kez yeniden kurmanı isteyebilir. Armağanı: gerçek bir dayanıklılık. Gelişim alanı: gücünü sakince taşımak; ne saklamak ne de onunla bastırmak.",
+  "keywords": [
+   "derin dayanıklılık",
+   "kendini yenilemek"
+  ]
+ },
+ "Pluto|Trine|Sun": {
+  "title": "Güneş–Plüton Üçgeni",
+  "meaning": "Doğuştan derinlik ve güç. Başkalarının taşıyamadığını taşıyabilirsin. Dönüşümler seni ezmek yerine senin aracılığınla gerçekleşir.",
+  "keywords": [
+   "derinlikte kolaylık",
+   "doğal güç"
+  ]
+ },
+ "Pluto|Opposition|Sun": {
+  "title": "Güneş–Plüton Karşıtlığı",
+  "meaning": "Güneş (kim olduğun) ile Plüton (derinlerde akan) karşı karşıya. Yakın ilişkiler büyük bir yoğunluk taşır; etki iki yönde de güçlü akar. Armağanı: seni iyi yönde değiştiren bağlar. Gelişim alanı: gücü dürüstçe paylaşarak kurulan eşitlik.",
+  "keywords": [
+   "yoğun bağlar",
+   "paylaşılan güç"
+  ]
+ },
+ "Mercury|Conjunction|Moon": {
+  "title": "Ay–Merkür Kavuşumu",
+  "meaning": "Duygularınla düşünür, düşüncelerinle hissedersin. Çoğu zaman harika bir hikâye anlatıcısı; duygularını ifade etmekte ustasın.",
+  "keywords": [
+   "duygusal zekâ",
+   "hikâye anlatıcısı"
+  ]
+ },
+ "Mercury|Sextile|Moon": {
+  "title": "Ay–Merkür Altmışlığı",
+  "meaning": "Duygular ve düşünceler iş birliği yapar — hissettiğini söyleyebilir, düşündüğünü anlayabilirsin.",
+  "keywords": [
+   "kendini iyi ifade eden",
+   "öz farkındalıklı"
+  ]
+ },
+ "Mercury|Square|Moon": {
+  "title": "Ay–Merkür Karesi",
+  "meaning": "Ay (ihtiyaçların) ile Merkür (nasıl düşündüğün) dik açıyla buluşuyor. Duyguların üzerine uzun uzun düşünebilir ya da düşüncelerinin içinden hissederek geçebilirsin. Armağanı: duyguları sözcüklere dökebilen bir zekâ. Gelişim alanı: ikisini karıştırmadan önce her birine kendi anını tanımak.",
+  "keywords": [
+   "düşünen kalp",
+   "duygulara sözcük bulmak"
+  ]
+ },
+ "Mercury|Trine|Moon": {
+  "title": "Ay–Merkür Üçgeni",
+  "meaning": "Duygularını dile getirmede doğuştan yetenek. Hissettiğine ad koyarsın; bu nadir ve değerlidir.",
+  "keywords": [
+   "duygularını dile getiren",
+   "doğal terapist"
+  ]
+ },
+ "Mercury|Opposition|Moon": {
+  "title": "Ay–Merkür Karşıtlığı",
+  "meaning": "Ay (ihtiyaçların) ile Merkür (nasıl düşündüğün) karşı karşıya. Akıl ve kalp çoğu zaman karşı taraflarda durur; başkaları seni tam izleyemiyormuş gibi gelebilir. Armağanı: mantıkla duygu arasında çeviri yapabilmek. Gelişim alanı: o köprüyü dışarıda kurmadan önce içeride kurmak.",
+  "keywords": [
+   "akıl ve kalp",
+   "çevirmen"
+  ]
+ },
+ "Moon|Conjunction|Venus": {
+  "title": "Ay–Venüs Kavuşumu",
+  "meaning": "Kalp ve duygu kaynaşmış — nazik, sevgi dolu, bazen hazla kendini yatıştıran.",
+  "keywords": [
+   "nazik kalp",
+   "sevgi dolu"
+  ]
+ },
+ "Moon|Sextile|Venus": {
+  "title": "Ay–Venüs Altmışlığı",
+  "meaning": "Sevgi doğal olarak akar. Dostça, sıcak, yanında olması kolay — ve sevilmesi de kolay.",
+  "keywords": [
+   "sıcak kalpli",
+   "sevimli"
+  ]
+ },
+ "Moon|Square|Venus": {
+  "title": "Ay–Venüs Karesi",
+  "meaning": "Ay (ihtiyaçların) ile Venüs (sevdiklerin) dik açıyla buluşuyor. Seni sevindirenle seni rahatlatan her zaman aynı şey değildir. Armağanı: zengin, katmanlı bir sevgi anlayışı. Gelişim alanı: hem ihtiyaca hem keyfe yer açmak.",
+  "keywords": [
+   "ihtiyaç ve keyif",
+   "katmanlı sevgi"
+  ]
+ },
+ "Moon|Trine|Venus": {
+  "title": "Ay–Venüs Üçgeni",
+  "meaning": "İç dünyan zarif; kolayca seven, kolayca sevilen.",
+  "keywords": [
+   "zarif kalp",
+   "zahmetsiz sevgi"
+  ]
+ },
+ "Moon|Opposition|Venus": {
+  "title": "Ay–Venüs Karşıtlığı",
+  "meaning": "Ay (ihtiyaçların) ile Venüs (sevdiklerin) karşı karşıya. İlişkilerde her biriniz diğerinin vermekte zorlandığı şeyi istiyormuş gibi görünebilir. Armağanı: sevginin ne istediğine dair keskin bir sezgi. Gelişim alanı: ihtiyaçları ve istekleri açıkça söylemek; böylece yarı yolda buluşabilirler.",
+  "keywords": [
+   "ihtiyaç ve istek",
+   "ilişki aynası"
+  ]
+ },
+ "Mars|Conjunction|Moon": {
+  "title": "Ay–Mars Kavuşumu",
+  "meaning": "Ay (ihtiyaçların) ile Mars (dürtün) aynı nefeste konuşuyor. Duygular hızlı ve güçlü gelir; tutku ve koruyuculuk hemen ardından. Armağanı: duygusal cesaret. Gelişim alanı: her duyguya göre davranmadan, tam hissedebilmek.",
+  "keywords": [
+   "tutkulu kalp",
+   "çabuk ateş"
+  ]
+ },
+ "Mars|Sextile|Moon": {
+  "title": "Ay–Mars Altmışlığı",
+  "meaning": "Hissettiğine göre harekete geçebilirsin — duygusal cesaret elinin altında.",
+  "keywords": [
+   "duygusal cesaret",
+   "etkin kalp"
+  ]
+ },
+ "Mars|Square|Moon": {
+  "title": "Ay–Mars Karesi",
+  "meaning": "Ay (ihtiyaçların) ile Mars (dürtün) dik açıyla buluşuyor. Duygular hızla eyleme dönüşür; yorgun ya da duyulmamış hissettiğinde kıvılcımlar çabuk çıkar. Armağanı: duygusal cesaret. Gelişim alanı: ateşe kapılmak yerine onu yönlendirmek.",
+  "keywords": [
+   "çabuk ateş",
+   "duygusal cesaret"
+  ]
+ },
+ "Mars|Trine|Moon": {
+  "title": "Ay–Mars Üçgeni",
+  "meaning": "Duygular ve eylem uyum içinde. Hissettiklerin seni harekete geçirir ve bundan şüphe etmezsin.",
+  "keywords": [
+   "tutkulu",
+   "bedende yaşanan duygu"
+  ]
+ },
+ "Mars|Opposition|Moon": {
+  "title": "Ay–Mars Karşıtlığı",
+  "meaning": "Ay (ihtiyaçların) ile Mars (dürtün) karşı karşıya. Ruh halin yavaş bir kaynamayla ani bir ısınma arasında gider gelir; bu ateşi önce başkalarında fark edebilirsin. Armağanı: tutku ve koruyuculuk. Gelişim alanı: kendi ateşini sahiplenmek ve ne zaman kullanacağını seçmek.",
+  "keywords": [
+   "tutku",
+   "koruyan sıcaklık"
+  ]
+ },
+ "Moon|Conjunction|Saturn": {
+  "title": "Ay–Satürn Kavuşumu",
+  "meaning": "Duygusal hayatın bir yapının ya da yoksunluğun gölgesinde biçimlenmiş. Çoğu zaman erken yaşta yalnızlık ya da vaktinden önce yüklenilmiş sorumluluk. Asıl iş: sana bakılmasına izin vermek.",
+  "keywords": [
+   "duygusal disiplin",
+   "kendi ebeveynliğini yapma"
+  ]
+ },
+ "Moon|Sextile|Saturn": {
+  "title": "Ay–Satürn Altmışlığı",
+  "meaning": "Duyguların sağlam bir yapıyla desteklenir. Zor zamanlarda hem kendini hem başkalarını taşıyabilirsin.",
+  "keywords": [
+   "duygusal olarak güvenilir",
+   "kucaklayıcı"
+  ]
+ },
+ "Moon|Square|Saturn": {
+  "title": "Ay–Satürn Karesi",
+  "meaning": "Ay (ihtiyaçların) ile Satürn (inşa ettiklerin) dik açıyla buluşuyor. İhtiyaçlarını kendi kendine yeterek karşılamaya çalışabilirsin; “bu yeterli mi?” diye soran ses yüksek olabilir. Armağanı: başkalarının yaslandığı duygusal bir istikrar. Gelişim alanı: ilgiyi hak etmek zorunda kalmadan kabul etmek.",
+  "keywords": [
+   "kendine yeten kalp",
+   "almayı öğrenmek"
+  ]
+ },
+ "Moon|Trine|Saturn": {
+  "title": "Ay–Satürn Üçgeni",
+  "meaning": "Duygusal olgunluk doğanda var. Derinden hisseder ve hissettiğini taşıyabilirsin.",
+  "keywords": [
+   "duygusal olarak olgun",
+   "istikrarlı"
+  ]
+ },
+ "Moon|Opposition|Saturn": {
+  "title": "Ay–Satürn Karşıtlığı",
+  "meaning": "Ay (ihtiyaçların) ile Satürn (inşa ettiklerin) karşı karşıya. Görev ve rahatlık çoğu zaman iki uçtan çeker; erken dönemdeki ilgiye bir sorumluluk duygusu eşlik etmiş olabilir. Armağanı: derin bir güvenilirlik. Gelişim alanı: ilgiyi çekinmeden almak, verirken de kendini kaybetmemek.",
+  "keywords": [
+   "görev ve şefkat",
+   "güvenilir"
+  ]
+ },
+ "Moon|Conjunction|Uranus": {
+  "title": "Ay–Uranüs Kavuşumu",
+  "meaning": "İç dünyan hem kendin hem başkaları için öngörülemez. Ani ruh hâli değişimleri, alışılmadık duygusal ihtiyaçlar. Asıl iş: şimşeğin içinde kökler.",
+  "keywords": [
+   "değişken kalp",
+   "duygusal bağımsızlık"
+  ]
+ },
+ "Moon|Square|Uranus": {
+  "title": "Ay–Uranüs Karesi",
+  "meaning": "Ay (ihtiyaçların) ile Uranüs (özgürlük isteğin) dik açıyla buluşuyor. Aynı hafta içinde hem yakınlık hem özgürlük istersin; ev hayatın ani değişimler görmüş olabilir. Armağanı: duygusal bağımsızlık. Gelişim alanı: alan bırakan bir yakınlık ve bağı koparmayan bir özgürlük.",
+  "keywords": [
+   "yakınlık ve özgürlük",
+   "uyum sağlayan kalp"
+  ]
+ },
+ "Moon|Trine|Uranus": {
+  "title": "Ay–Uranüs Üçgeni",
+  "meaning": "Duygusal özgünlük akar. Alışılmadık bağlar senin için işe yarar.",
+  "keywords": [
+   "duygusal özgünlük",
+   "özgür kalp"
+  ]
+ },
+ "Moon|Conjunction|Neptune": {
+  "title": "Ay–Neptün Kavuşumu",
+  "meaning": "Sınırsız bir duygusal duyarlılık. Her şeyi hissedersin — kendininkini, onlarınkini, odanın duygusunu. Asıl iş: okyanusu taşıyabilecek kaplar.",
+  "keywords": [
+   "empat",
+   "sınırları geçirgen kalp"
+  ]
+ },
+ "Moon|Square|Neptune": {
+  "title": "Ay–Neptün Karesi",
+  "meaning": "Ay (ihtiyaçların) ile Neptün (hayal gücün) dik açıyla buluşuyor. Duyguların yumuşak kenarlıdır ve adını koymak kolay olmayabilir; bir odanın havasını hemen alırsın. Armağanı: derin empati ve hayal gücü. Gelişim alanı: hissettiğine ad vermek; böylece o his odanın değil, senin olur.",
+  "keywords": [
+   "empatik",
+   "yumuşak kenarlı duygular"
+  ]
+ },
+ "Moon|Trine|Neptune": {
+  "title": "Ay–Neptün Üçgeni",
+  "meaning": "Ruhsal duygular doğanda var. Görünmeyene doğru hisseder ve oradan işe yarar bir şeyle dönersin.",
+  "keywords": [
+   "ruhsal duygu",
+   "sezgisel kalp"
+  ]
+ },
+ "Moon|Conjunction|Pluto": {
+  "title": "Ay–Plüton Kavuşumu",
+  "meaning": "Ay (ihtiyaçların) ile Plüton (derinlerde akan) aynı nefeste konuşuyor. Duygular en dibe kadar iner; erken deneyimler güçlü bir iz bırakmış olabilir. Armağanı: duygusal derinlik ve yenilenme gücü. Gelişim alanı: duyguların akmasına izin vermek; böylece derinlik ağırlığa dönüşmez.",
+  "keywords": [
+   "duygusal derinlik",
+   "yenilenme"
+  ]
+ },
+ "Moon|Square|Pluto": {
+  "title": "Ay–Plüton Karesi",
+  "meaning": "Ay (ihtiyaçların) ile Plüton (derinlerde akan) dik açıyla buluşuyor. Duyguların derin ve güçlü akar; onları yakında ve kontrol altında tutmak isteyebilirsin. Armağanı: duygusal derinlik ve sadakat. Gelişim alanı: tam hissederken başkalarının da özgürce hissetmesine izin vermek.",
+  "keywords": [
+   "derin duygu",
+   "sadık kalp"
+  ]
+ },
+ "Moon|Trine|Pluto": {
+  "title": "Ay–Plüton Üçgeni",
+  "meaning": "Doğuştan duygusal derinlik ve dayanıklılık. İçinden geçip geri dönebilir, başkalarını da yanında getirebilirsin.",
+  "keywords": [
+   "duygusal derinlikte kolaylık",
+   "dönüştürücü kalp"
+  ]
+ },
+ "Moon|Opposition|Pluto": {
+  "title": "Ay–Plüton Karşıtlığı",
+  "meaning": "Ay (ihtiyaçların) ile Plüton (derinlerde akan) karşı karşıya. Yakınlık senin için çok yoğun bir anlam taşır; bir odadaki alttan akıntıları çoğu zaman kimse adını koymadan hissedersin. Armağanı: nadir bir algı. Gelişim alanı: eşitler arasında bir yakınlık. Neye ihtiyacın olduğunu yüksek sesle söyle; böylece kimse tahmin etmek ya da fazla sıkı tutunmak zorunda kalmaz.",
+  "keywords": [
+   "yoğun yakınlık",
+   "alttan akıntıları okumak"
+  ]
+ },
+ "Mars|Conjunction|Mercury": {
+  "title": "Merkür–Mars Kavuşumu",
+  "meaning": "Keskin, hızlı, bazen kesici bir zihin. İyi tartışır, ateşli münazara eder. Asıl iş: ne zaman konuşacağına, ne zaman tutacağına karar vermek.",
+  "keywords": [
+   "keskin zihin",
+   "münazaracı"
+  ]
+ },
+ "Mars|Square|Mercury": {
+  "title": "Merkür–Mars Karesi",
+  "meaning": "Merkür (nasıl düşündüğün) ile Mars (dürtün) dik açıyla buluşuyor. Düşünceler hızlı akar, sözler keskin çıkar; özellikle bir tartışmada. Armağanı: hızlı ve kararlı bir zihin. Gelişim alanı: sözcükleri birer seçim olarak görmek; böylece kastettiğin gibi ulaşırlar.",
+  "keywords": [
+   "keskin zihin",
+   "hızlı sözler"
+  ]
+ },
+ "Mars|Trine|Mercury": {
+  "title": "Merkür–Mars Üçgeni",
+  "meaning": "Zihin ve eylem birlikte çalışır. Baskı altında net düşünür, karar verdiğine göre harekete geçersin.",
+  "keywords": [
+   "kararlı",
+   "etkin zihin"
+  ]
+ },
+ "Mars|Conjunction|Venus": {
+  "title": "Venüs–Mars Kavuşumu",
+  "meaning": "Venüs (sevdiklerin) ile Mars (dürtün) aynı nefeste konuşuyor: çekici ve tutkulu, romantizmde biraz da sahne duygusuyla. Armağanı: insanları kendine çeken bir sıcaklık. Gelişim alanı: çekimi kalıcı bir bağdan ayırt edebilmek.",
+  "keywords": [
+   "çekici",
+   "tutkulu"
+  ]
+ },
+ "Mars|Sextile|Venus": {
+  "title": "Venüs–Mars Altmışlığı",
+  "meaning": "Çekim ve eylem iş birliği yapar. Sevdiğinin peşinden nazikçe gidersin.",
+  "keywords": [
+   "peşinden gidilen aşk",
+   "nazik tutku"
+  ]
+ },
+ "Mars|Square|Venus": {
+  "title": "Venüs–Mars Karesi",
+  "meaning": "Venüs (sevdiklerin) ile Mars (dürtün) dik açıyla buluşuyor. Seni çeken şeyle peşinden gittiğin şey her zaman aynı yönü göstermez. Armağanı: canlı, çekici bir tutku. Gelişim alanı: şefkati ve arzuyu aynı bağın içine taşımak.",
+  "keywords": [
+   "canlı tutku",
+   "şefkatli ve cesur"
+  ]
+ },
+ "Mars|Trine|Venus": {
+  "title": "Venüs–Mars Üçgeni",
+  "meaning": "Aşk ve dürtü uyum içinde. Tutkuyla sever, sevgiyle hareket edersin. Karizma doğanda var.",
+  "keywords": [
+   "karizmatik",
+   "uyumlu tutku"
+  ]
+ },
+ "Mars|Opposition|Venus": {
+  "title": "Venüs–Mars Karşıtlığı",
+  "meaning": "Venüs (sevdiklerin) ile Mars (dürtün) karşı karşıya. İlişkilerde yaklaşıp uzaklaşan bir çekme-itme ritmi olabilir. Armağanı: canlı kalan bir kimya. Gelişim alanı: hem yumuşaklığın hem kıvılcımın aynı bağda yaşamasına izin vermek.",
+  "keywords": [
+   "çekme-itme ritmi",
+   "kimya"
+  ]
+ },
+ "Jupiter|Conjunction|Saturn": {
+  "title": "Jüpiter–Satürn Kavuşumu",
+  "meaning": "Genişleme ve yapı kaynaşmış — hem büyük HEM kalıcı inşa edersin. Kuşaksal / büyük kavuşum kuşağı.",
+  "keywords": [
+   "kalıcı şeylerin inşacısı",
+   "dengeli büyüme"
+  ]
+ },
+ "Jupiter|Sextile|Saturn": {
+  "title": "Jüpiter–Satürn Altmışlığı",
+  "meaning": "İyimserlik ve disiplin iş birliği yapar. Hem hayal kurabilir hem de uygulayabilirsin.",
+  "keywords": [
+   "hayal kur + uygula",
+   "dengeli"
+  ]
+ },
+ "Jupiter|Square|Saturn": {
+  "title": "Jüpiter–Satürn Karesi",
+  "meaning": "Jüpiter (büyüme alanın) ile Satürn (inşa ettiklerin) dik açıyla buluşuyor. Umut ve temkin direksiyona sırayla geçer; planlar fazla büyük ya da fazla küçük kalabilir. Armağanı: içinde gerçeklik denetimi olan bir vizyon. Gelişim alanı: başlamadan önce gerçekçi bir ölçek belirlemek.",
+  "keywords": [
+   "vizyon ve temkin",
+   "gerçekçi ölçek"
+  ]
+ },
+ "Jupiter|Trine|Saturn": {
+  "title": "Jüpiter–Satürn Üçgeni",
+  "meaning": "Büyük hayal kurup sağlam inşa etmede doğuştan yetenek. Sessizce güçlüsün — zorlamadan başarırsın. Uzun soluklu başarılarda sıkça görülür.",
+  "keywords": [
+   "köklü başarı",
+   "sessiz güç"
+  ]
+ },
+ "Jupiter|Opposition|Saturn": {
+  "title": "Jüpiter–Satürn Karşıtlığı",
+  "meaning": "Jüpiter (büyüme alanın) ile Satürn (inşa ettiklerin) karşı karşıya. Hayat açılma ve pekişme mevsimleriyle ilerler. Armağanı: ne zaman büyüyüp ne zaman inşa edeceğini bilmek. Gelişim alanı: bir tarafı seçmek yerine ritme güvenmek.",
+  "keywords": [
+   "büyümek ve inşa etmek",
+   "hayatın mevsimleri"
+  ]
+ },
+ "Saturn|Square|Uranus": {
+  "title": "Satürn–Uranüs Karesi",
+  "meaning": "Satürn (inşa ettiklerin) ile Uranüs (özgürlük isteğin) dik açıyla buluşuyor; kişisel olarak taşıdığın kuşaksal bir açı. Gelenek de değişim de sende söz sahibi. Armağanı: işe yarayanı yenileyebilmek. Gelişim alanı: özgürlüğe hizmet eden yapılar ve işe yarayana saygı duyan bir özgürlük.",
+  "keywords": [
+   "gelenek ve yenilenme",
+   "kuşaksal"
+  ]
+ },
+ "Neptune|Square|Saturn": {
+  "title": "Satürn–Neptün Karesi",
+  "meaning": "Satürn (inşa ettiklerin) ile Neptün (hayal gücün) dik açıyla buluşuyor. Hayaller biçim ister, biçimler yumuşamak ister. Armağanı: disiplinli bir hayal gücü. Gelişim alanı: nereye bağlanacağını ve neyi bırakacağını bilmek.",
+  "keywords": [
+   "biçim ve hayal",
+   "disiplinli hayal gücü"
+  ]
+ },
+ "Pluto|Conjunction|Saturn": {
+  "title": "Satürn–Plüton Kavuşumu",
+  "meaning": "Kuşaksal. Güç yapıları dönüşür. Kişisel düzeyde: derin bir psikolojik disiplin, sistemik krizleri zarafetle atlatabilmek.",
+  "keywords": [
+   "dönüştürücü disiplin",
+   "yapısal yeniden doğuş"
+  ]
+ },
+ "Pluto|Square|Saturn": {
+  "title": "Satürn–Plüton Karesi",
+  "meaning": "Satürn (inşa ettiklerin) ile Plüton (derinlerde akan) dik açıyla buluşuyor; yapıların sona erip yenilendiği kuşaksal bir açı. Kişisel olarak derin bir iç çalışmayı ve eski korkuların gün ışığına çıkmasını anlatır. Armağanı: yeniden inşa etme gücü. Gelişim alanı: içteki ve dıştaki yapıları sabırla yenilemek.",
+  "keywords": [
+   "derin yenilenme",
+   "yeniden inşa"
+  ]
+ },
+ "Pluto|Trine|Saturn": {
+  "title": "Satürn–Plüton Üçgeni",
+  "meaning": "Güçlü ve kalıcı dönüşüm. Uzun zaman dilimlerine yayarak yıkıp yeniden inşa edebilirsin.",
+  "keywords": [
+   "kalıcı dönüşüm",
+   "sabırlı güç"
+  ]
+ },
+ "Pluto|Opposition|Saturn": {
+  "title": "Satürn–Plüton Karşıtlığı",
+  "meaning": "Satürn (inşa ettiklerin) ile Plüton (derinlerde akan) karşı karşıya. Otorite ve etki soruları hayatın boyunca sürer; çoğu zaman önce güçlü otorite figürleriyle, sonra da o rolü kendin üstlenerek. Armağanı: emekle kazanılmış güç. Gelişim alanı: onu açık ve adil biçimde kullanmak.",
+  "keywords": [
+   "kazanılmış otorite",
+   "sorumluluk"
+  ]
+ },
+ "Neptune|Conjunction|Uranus": {
+  "title": "Uranüs–Neptün Kavuşumu",
+  "meaning": "Kuşaksal imza (~1989-94). Uyanış ve çözülüşün bir arada yaşandığı bir anda doğdun. Kişisel düzeyde: paradigmaları değiştiren bir vizyon, mistik atılımlar.",
+  "keywords": [
+   "paradigma değişimi doğumlu",
+   "kuşaksal"
+  ]
+ },
+ "Pluto|Square|Uranus": {
+  "title": "Uranüs–Plüton Karesi",
+  "meaning": "Uranüs (özgürlük isteğin) ile Plüton (derinlerde akan) dik açıyla buluşuyor; derin değişimin kuşaksal açısı. Kişisel olarak seni daha çok kendin olmaya çağıran dönüm noktalarını anlatır. Armağanı: değişme cesareti. Gelişim alanı: değişimi seçerek, adım adım karşılamak.",
+  "keywords": [
+   "sahici değişim",
+   "kuşaksal"
+  ]
+ },
+ "Neptune|Sextile|Pluto": {
+  "title": "Neptün–Plüton Altmışlığı",
+  "meaning": "Kuşaksal. Ruhsal çözülüş ve yapısal dönüşüm iş birliği yapar.",
+  "keywords": [
+   "ruhsal dönüşüm doğumlu"
+  ]
+ },
+ "Saturn|Conjunction|Venus": {
+  "title": "Venüs–Satürn Kavuşumu",
+  "meaning": "Aşk ciddiye alınır. Çoğu zaman geç evlilik, yaş farkı ya da bir meslek gibi yaşanan bağlılık. Asıl iş: yapının yanında sıcaklık.",
+  "keywords": [
+   "ciddi aşk",
+   "bağlı"
+  ]
+ },
+ "Saturn|Square|Venus": {
+  "title": "Venüs–Satürn Karesi",
+  "meaning": "Venüs (sevdiklerin) ile Satürn (inşa ettiklerin) dik açıyla buluşuyor. Sevgi sana bazen doğru yapılması gereken bir iş gibi gelebilir; onu sözden çok güvenilirlikle gösterirsin. Armağanı: seçilerek kurulduğu için kalıcı olan bir sevgi. Gelişim alanı: hak etmen gerekmeyen ilgiyi de içeri alabilmek.",
+  "keywords": [
+   "kalıcı sevgi",
+   "almayı öğrenmek"
+  ]
+ },
+ "Saturn|Trine|Venus": {
+  "title": "Venüs–Satürn Üçgeni",
+  "meaning": "Olgun, dayanıklı, kalıcı bir aşk. Ortaklıkta sessiz bir deha.",
+  "keywords": [
+   "kalıcı aşk",
+   "olgun ortaklık"
+  ]
+ },
+ "Pluto|Conjunction|Venus": {
+  "title": "Venüs–Plüton Kavuşumu",
+  "meaning": "Yoğun, dönüştürücü, bazen saplantılı bir aşk. Ya hep ya hiç. Asıl iş: kendini kaybetmeden derinlik.",
+  "keywords": [
+   "yoğun aşk",
+   "dönüştürücü bağlar"
+  ]
+ },
+ "Pluto|Sextile|Venus": {
+  "title": "Venüs–Plüton Altmışlığı",
+  "meaning": "Aşkta manyetik, karşı konulmaz bir varlık. Derinlik doğal gelir. Cinsellik güçlü ve bilinçli olabilir.",
+  "keywords": [
+   "manyetik",
+   "derinlikte kolaylık"
+  ]
+ },
+ "Pluto|Square|Venus": {
+  "title": "Venüs–Plüton Karesi",
+  "meaning": "Venüs (sevdiklerin) ile Plüton (derinlerde akan) dik açıyla buluşuyor. Büyük bir yoğunlukla seversin; çekim çoğu zaman derinliğe ve hikâyesi olan insanlara yönelir. Armağanı: bağlı ve dönüştüren bir sevgi. Gelişim alanı: tutunmanın yerini güvenin aldığı, eşitler arası bir yakınlık.",
+  "keywords": [
+   "yoğun sevgi",
+   "derin bağlılık"
+  ]
+ },
+ "Pluto|Trine|Venus": {
+  "title": "Venüs–Plüton Üçgeni",
+  "meaning": "Derin, dönüştürücü, güzelce topraklanmış bir aşk. Cinsellik yoluyla doğuştan bir şifa.",
+  "keywords": [
+   "kutsal cinsellik",
+   "iyileştiren aşk"
+  ]
+ },
+ "Mercury|Conjunction|Saturn": {
+  "title": "Merkür–Satürn Kavuşumu",
+  "meaning": "Yapılandırılmış, yavaş, derin bir zihin. Özenle konuşur. Konuşurken ya da öğrenirken erken yaşta gösterilen temkin, çoğu zaman sonradan ustalığa dönüşür.",
+  "keywords": [
+   "disiplinli zihin",
+   "yapılandırılmış söz"
+  ]
+ },
+ "Mercury|Square|Saturn": {
+  "title": "Merkür–Satürn Karesi",
+  "meaning": "Merkür (nasıl düşündüğün) ile Satürn (inşa ettiklerin) dik açıyla buluşuyor. Dikkatle düşünürsün ve fikirlerinden kanıtlanana kadar şüphe edebilirsin. Armağanı: titiz ve güvenilir bir zihin. Gelişim alanı: düşüncenin kusursuz olmadan da değerli olduğuna güvenmek.",
+  "keywords": [
+   "dikkatli zihin",
+   "büyüyen öz güven"
+  ]
+ },
+ "Mercury|Trine|Saturn": {
+  "title": "Merkür–Satürn Üçgeni",
+  "meaning": "Derin ve disiplinli bir zihin. Stratejik düşünür, özenli yazar.",
+  "keywords": [
+   "stratejik zihin",
+   "temkinli"
+  ]
+ },
+ "Mercury|Conjunction|Pluto": {
+  "title": "Merkür–Plüton Kavuşumu",
+  "meaning": "Dibe kadar inen bir zihin. Araştırıcı, bazen saplantılı. Sözcüklerin gücü vardır.",
+  "keywords": [
+   "araştırıcı zihin",
+   "güçlü söz"
+  ]
+ },
+ "Mars|Conjunction|Sun": {
+  "title": "Güneş–Mars Kavuşumu",
+  "meaning": "Güneş (kim olduğun) ile Mars (dürtün) aynı nefeste konuşuyor. Kim olduğun konusunda edilgen kalamazsın: iradeli, dolaysız ve tam anlamıyla canlı. Armağanı: cesaret ve girişkenlik. Gelişim alanı: ateşinin nereye gideceğini seçmek.",
+  "keywords": [
+   "güçlü kimlik",
+   "girişkenlik"
+  ]
+ }
+}

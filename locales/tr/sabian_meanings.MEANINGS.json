@@ -1,0 +1,1442 @@
+[
+ {
+  "keyword": "ORTAYA ÇIKIŞ",
+  "meaning": "Ruhun ayrışmamış birlikten bireysel biçime adım atışı; geldiği derinliklerin öpücüğü hâlâ üzerinde."
+ },
+ {
+  "keyword": "EĞLENCE",
+  "meaning": "Oyunla katlanılabilir kılınan hakikat; kahkaha olarak sunulan bilgelik."
+ },
+ {
+  "keyword": "AİDİYET",
+  "meaning": "İçinden çıktığı topluluğun biçimlendirdiği birey; tek bir yüz, ama bütün bir halkın silueti."
+ },
+ {
+  "keyword": "YAKINLIK",
+  "meaning": "Kalabalıktan uzaklaşan bir bağ — çiçek açmak için mahremiyete ihtiyaç duyan bir yakınlık."
+ },
+ {
+  "keyword": "YÜKSELİŞ ARZUSU",
+  "meaning": "Ruha yükseltilmiş geometrik bir hakikat — zihnin kendi ilkelerine kanat takması."
+ },
+ {
+  "keyword": "KISMİ IŞIK",
+  "meaning": "Yapının henüz yalnızca bir kısmı görünür; bilinçli odak, henüz bilmediklerimizin gölgelerini ortaya çıkarır."
+ },
+ {
+  "keyword": "ÇİFTE İFADE",
+  "meaning": "Birden çok dünyada sahici olabilme yetisi — iş ve ev, zihin ve beden, kutsal ve dünyevi."
+ },
+ {
+  "keyword": "İLAN",
+  "meaning": "Varlığın coşkulu bir beyanı; ruh kendi gelişini kutluyor, doğmakta olana hazır."
+ },
+ {
+  "keyword": "İÇ GÖRÜ",
+  "meaning": "Zamanın ve derinliğin içini görme yetisi; vahyin aracı olarak yoğunlaşmış dikkat."
+ },
+ {
+  "keyword": "YENİDEN YORUM",
+  "meaning": "Eski bilgeliği, özünü yitirmeden yeni bir kuşağın duyabileceği dile çevirmek."
+ },
+ {
+  "keyword": "OTORİTE",
+  "meaning": "Topluluk adına konuşan ses; statü değil, hizmet olarak temsil."
+ },
+ {
+  "keyword": "GÖÇ",
+  "meaning": "Uzak ufuklara doğru içsel bir hareket; daha yüce bir düzeni izleyen içgüdü."
+ },
+ {
+  "keyword": "SÖNMÜŞ PROTESTO",
+  "meaning": "Patlamayan bir çaba; doğru an gelene dek tutulan gerilimin bilgeliği."
+ },
+ {
+  "keyword": "AYARTMA",
+  "meaning": "Kadim bir soru yeniden beliriyor; farkındalık, bilinçsiz olanı seçmek zorunda."
+ },
+ {
+  "keyword": "RİTÜEL ZANAAT",
+  "meaning": "Elle dokunan atadan kalma desenler; gündelik kumaşta kutsal emek."
+ },
+ {
+  "keyword": "İNCE NEŞE",
+  "meaning": "Ruh-çocuklar uyanıklığın kıyısında dans ediyor; görülmekten çok hissedilen küçük büyülü varlıklar."
+ },
+ {
+  "keyword": "SESSİZ YOLDAŞLIK",
+  "meaning": "Sözcüklere ihtiyaç duymayan arkadaşlık; sessizliği paylaşan iki varlığın onuru."
+ },
+ {
+  "keyword": "AÇIK DAVET",
+  "meaning": "Bir alan doldurulmayı bekliyor; ipi bağlı bırakarak ruhun hak ettiği dinlenme."
+ },
+ {
+  "keyword": "BÜYÜLÜ TAŞIYICI",
+  "meaning": "Seninle birlikte mesafeleri aşan araçlar; işlevsel hâle gelmiş hayal âlemi."
+ },
+ {
+  "keyword": "ŞEFKAT",
+  "meaning": "Kıtlık mevsiminde cömertlik; dıştaki yokluğa rağmen içteki bolluktan vermek."
+ },
+ {
+  "keyword": "HAZIRLIK",
+  "meaning": "Dövüşçü ringe adım atıyor — hazırlık bedende vücut bulmuş."
+ },
+ {
+  "keyword": "GERÇEKLEŞME",
+  "meaning": "Bütün dileklerin gerçekleştiği eşik; istediğimiz şey artık içinden geçip yürüyebileceğimiz bir kapı."
+ },
+ {
+  "keyword": "ÖRTÜLÜ ARMAĞAN",
+  "meaning": "Belli etmeden taşınan değerli bir şey; yoldayken değerin korunması."
+ },
+ {
+  "keyword": "BOLLUK",
+  "meaning": "Rüzgâra açık olan şimdi taşıyor; alıcılık bereketle ödüllendiriliyor."
+ },
+ {
+  "keyword": "İKİ YÜZLÜ SÖZ",
+  "meaning": "Her bağlılığın bir içi bir dışı vardır; iki yüzü de dürüstçe yaşanmalı."
+ },
+ {
+  "keyword": "TAŞMA",
+  "meaning": "Armağanlar ayıklanabileceklerinden daha hızlı geliyor; disiplin, geri çevirmemekte."
+ },
+ {
+  "keyword": "GERİ GELEN ŞANS",
+  "meaning": "Kaybolmuş görünen hayal gücü aracılığıyla geri dönüyor; ikinci gelişler ilkinden daha dürüsttür."
+ },
+ {
+  "keyword": "HAYAL KIRIKLIĞI",
+  "meaning": "Beklenti gerçeğin önüne geçiyor; ders, aradaki boşluğu nasıl sindirdiğinde saklı."
+ },
+ {
+  "keyword": "KOZMİK MÜZİK",
+  "meaning": "Evrenin gizli armonileri; kaosu katlanılabilir kılan düzen."
+ },
+ {
+  "keyword": "AİLE ALANI",
+  "meaning": "Durgun bir merkez etrafında toplanmış pek çok küçük can; kozmik bir eylem olarak sessiz özen."
+ },
+ {
+  "keyword": "SAFLIK",
+  "meaning": "İnsan müdahalesinden arınmış kaynak suyu; uyumlanmadan önceki asıl sinyal."
+ },
+ {
+  "keyword": "ARINMA",
+  "meaning": "Ani, elektrikli bir temizlenme; durgunlaşmış olan güçle yarılıp açılıyor."
+ },
+ {
+  "keyword": "YÜKSELİŞ",
+  "meaning": "Zaten hep canlı olan bir toprağa tırmanmak; alıcılığa doğru büyüme."
+ },
+ {
+  "keyword": "TUTULAN SÖZ",
+  "meaning": "İnanç, eline alabileceğin bir biçimde ödüllenir; sabır ödülünü bulur."
+ },
+ {
+  "keyword": "YAS",
+  "meaning": "Aceleye getirilmeden onurlandırılan bir son; kapanmış bir kapının önünde durmanın onuru."
+ },
+ {
+  "keyword": "KÖPRÜ KURMA",
+  "meaning": "Ayrı olanı birleştirmek için harcanan emek; bağ, tahta tahta kurulur."
+ },
+ {
+  "keyword": "KADİM KUYU",
+  "meaning": "Sorudan daha eski bir kaynağa dönmek; soyun suyu hâlâ çekiliyor."
+ },
+ {
+  "keyword": "BEKLENTİ",
+  "meaning": "Onu kullanacak mevsim gelmeden hazırlanmış biçim; andan önce gelen hazırlık."
+ },
+ {
+  "keyword": "KUTLAMA",
+  "meaning": "Süslenmiş ağaç — coşkulu anlamla ışıldayan sıradan bir biçim."
+ },
+ {
+  "keyword": "HİZMET",
+  "meaning": "İhtiyaç duyulan yerde sunulan istikrarlı bir iyilik; sessiz bir çağrı olarak özen."
+ },
+ {
+  "keyword": "SESSİZ ÖZEN",
+  "meaning": "Konuşamayana bakmak; büyüyen şeylere alçakgönüllü, gündelik bir adanmışlık."
+ },
+ {
+  "keyword": "VİTRİN HAYALLERİ",
+  "meaning": "Olabilecek olana birlikte bakmak; mümkün hayatlara dair ortak bir hayal."
+ },
+ {
+  "keyword": "SORUMLULUK",
+  "meaning": "Başkalarının yükünü katlar boyunca yukarı taşımak; dayanıklılık olarak hizmet."
+ },
+ {
+  "keyword": "KIYI SINIRI",
+  "meaning": "İki dünyanın buluştuğu yer; oyun ve ilkel yaşam bir gelgit çizgisinde birbirine dokunuyor."
+ },
+ {
+  "keyword": "TARZ SAHİBİ VARLIK",
+  "meaning": "Biçimlendirilmiş kişilik; bilinçli bir sanat olarak kimlik."
+ },
+ {
+  "keyword": "AŞILMIŞ BİÇİM",
+  "meaning": "Eskiden öğreten artık ulaşamıyor; öğrenciler müfredatın ötesine geçmiş."
+ },
+ {
+  "keyword": "KUTUPLULUK",
+  "meaning": "Hakikati aramanın iki yolu — güçle ya da ışıkla — ruhun içinde karşılaşıyor."
+ },
+ {
+  "keyword": "SALIVERME",
+  "meaning": "İçeride tutulanı dışarı bırakmak; torba açıldı, mesaj gönderildi."
+ },
+ {
+  "keyword": "YÜKSELEN YENİ",
+  "meaning": "Bütün dünyalar alttan yüzeye çıkıyor; gizli olan artık erişilebilir."
+ },
+ {
+  "keyword": "KANATLI BULUTLAR",
+  "meaning": "Gökyüzüne yazılmış ruh mesajları; geçip giden bir biçimde bir anlığına yakalanan hakikat."
+ },
+ {
+  "keyword": "VAHİY",
+  "meaning": "Kesin olarak yöneltilmiş dikkat; tek bir paragraf bütün cevabı içinde taşıyor."
+ },
+ {
+  "keyword": "BARIŞ SUNUSU",
+  "meaning": "Çatışmanın üzerinde uçan masumiyet; çalkantılı suları aşan küçük bir lütuf."
+ },
+ {
+  "keyword": "DEĞERLİ HAZİNE",
+  "meaning": "Bir araya toplanmış incelikli değer; uzun kesme emeği ışıltı doğurur."
+ },
+ {
+  "keyword": "YIRTICI GURUR",
+  "meaning": "Zor kazanılmış zaferler gözler önünde taşınıyor; fethin gölgesi kimlik olarak sırtlanıyor."
+ },
+ {
+  "keyword": "ORTAK ALAN",
+  "meaning": "Herkese açık kamusal alan; topluca dinlenmek için tasarlanmış bolluk."
+ },
+ {
+  "keyword": "ROMANTİZM",
+  "meaning": "Pencerenin altında söylenen adanmışlık; karşılık beklemeden ifade edilen aşk."
+ },
+ {
+  "keyword": "HALK ZANAATI",
+  "meaning": "Alçakgönüllülükle sunulan yerli güzellik; yol kenarında satılan küçük bilgelik."
+ },
+ {
+  "keyword": "YENİLENEN AŞK",
+  "meaning": "Kalp hazır olduğunda yeniden uyanır; aşk takvim tutmaz."
+ },
+ {
+  "keyword": "ZANAATKÂRLIK",
+  "meaning": "Tek bir tezgâhta iki sabırlı zanaatkâr; yoğun bir sessizlikte paylaşılan ustalık."
+ },
+ {
+  "keyword": "AÇILAN BENLİK",
+  "meaning": "Kadim bir çimenlikte sergilenen güzellik; çok şey görmüş bir mekânda bütün bir ifade."
+ },
+ {
+  "keyword": "ŞEFFAF BAKIŞ",
+  "meaning": "Bakış açısını eğerek gizli âlemlerin içini görmek; bir geçit olarak perspektif."
+ },
+ {
+  "keyword": "GİZLİ ARMAĞAN",
+  "meaning": "Takdir beklemeden verilen cömertlik; biz uyurken gerçekleşen büyü."
+ },
+ {
+  "keyword": "İŞLENMİŞ DÜZEN",
+  "meaning": "İnsan tasarımıyla düzenlenmiş güzellik; sanatla sohbet eden doğa."
+ },
+ {
+  "keyword": "BAYRAM SICAKLIĞI",
+  "meaning": "Gündelik olana örülmüş kutsal zaman; evi aydınlatan ritüel."
+ },
+ {
+  "keyword": "EYLEM ÇAĞRISI",
+  "meaning": "Harekete geçmeyi talep eden yazı; sonuçlarında ısrar eden fikirler."
+ },
+ {
+  "keyword": "DERİN ARAYIŞ",
+  "meaning": "Gizli enerjiye ulaşmak için yüzeyin ötesini delmek; derinlikle ödüllendirilen ısrarlı arayış."
+ },
+ {
+  "keyword": "ATALARIN KAYNAĞI",
+  "meaning": "Köyün eski kuyusu; sade bir sahiplenişle korunan hakikatler."
+ },
+ {
+  "keyword": "KOLEKTİF GÜÇ",
+  "meaning": "Kendini eyleme dönüştüren ortak öfke; yapıya dönüşen şikâyet."
+ },
+ {
+  "keyword": "KULLANIMA HAZIR",
+  "meaning": "Keskin oklar olarak saklanan bilgi; doğru anı bekleyen araçlar."
+ },
+ {
+  "keyword": "RİSK",
+  "meaning": "Dik, kasıtlı bir iniş; görünürdeki bir acil duruma uygulanan ustalık."
+ },
+ {
+  "keyword": "SINIR BÖLGESİ",
+  "meaning": "Yeni açılmış topraklar ilk yürüyeni davet ediyor; fırsat olarak cesaret."
+ },
+ {
+  "keyword": "KENDİNİ ORTAYA KOYMA",
+  "meaning": "Gözden kaçırılan ses duyulmakta ısrar eder; özgürlük, kendi yerini sahiplendiğinde başlar — gerekirse biraz da yaramazca."
+ },
+ {
+  "keyword": "USTALIK",
+  "meaning": "Topluluk önünde ifadesini bulan bir beceri; görünür bir biçimle sunulan yetenek."
+ },
+ {
+  "keyword": "SESSİZ ALIŞVERİŞ",
+  "meaning": "Sözcüklere ihtiyaç duymayan iletişim; görünmeyen bir kanaldan gelen tanınma."
+ },
+ {
+  "keyword": "ALIŞVERİŞ",
+  "meaning": "Tek bir dilde iki ses; çeviriye gerek kalmadan kurulan anlayış."
+ },
+ {
+  "keyword": "TUTKULU SES",
+  "meaning": "Bedenin bütün gücüyle dile getirilen dava; fiziksel hâle gelen inanç."
+ },
+ {
+  "keyword": "OLGUNLAŞMA",
+  "meaning": "Genç yüz sessizce düşünceli bir hâl alıyor; benlik kendi zamanında derinleşiyor."
+ },
+ {
+  "keyword": "GİZLİ DİL",
+  "meaning": "Buraya ait olmayan bir dilde sohbet; ehil olanlar arasında paylaşılan şifre."
+ },
+ {
+  "keyword": "MİRAS BİLGELİK",
+  "meaning": "Eski kitap açılıyor; soy, sayfanın içinden konuşuyor."
+ },
+ {
+  "keyword": "SEÇİM BOLLUĞU",
+  "meaning": "Seçilmek üzere düzenlenmiş bereket; seçeneklere sahip olmanın modern ayrıcalığı."
+ },
+ {
+  "keyword": "GÖSTERİ",
+  "meaning": "Mesaj olarak sokaktaki bedenler; dil olarak kolektif hareket."
+ },
+ {
+  "keyword": "HALK ŞENLİĞİ",
+  "meaning": "Mevsime ve hasada göre düzenlenen neşe; bedenin kendi bayramlarını hatırlaması."
+ },
+ {
+  "keyword": "NAZİK GELECEK",
+  "meaning": "Yükseklerde tutulan üç küçük can; özene bağlı bir vaat."
+ },
+ {
+  "keyword": "OYUNBAZ USTALIK",
+  "meaning": "Neşe olarak ifade edilen beceri; buz, deneyimli ayağa yol veriyor."
+ },
+ {
+  "keyword": "YETİŞTİRME",
+  "meaning": "Uzun boylu canlılara bakmak; aceleye getirilemeyecek olana özen."
+ },
+ {
+  "keyword": "KRİSTAL DURGUNLUK",
+  "meaning": "Duraksamadan yapılmış güzellik; narin bir biçimde kışın hakikati."
+ },
+ {
+  "keyword": "BELİREN VİZYON",
+  "meaning": "Genç ruh ağaçların arasından başını kaldırıyor; ufuklar farkındalığa giriyor."
+ },
+ {
+  "keyword": "İKİNCİ ŞANS",
+  "meaning": "Sistem çökenlere yer açıyor; yasaya işlenmiş merhamet."
+ },
+ {
+  "keyword": "SESİN DÖNÜŞÜ",
+  "meaning": "Kıştan sonraki ilk şarkı; hayatta kalan yeniden konuşuyor."
+ },
+ {
+  "keyword": "BEDENLENMİŞ GÜZELLİK",
+  "meaning": "Bir kalabalığın önünde sergileniş; armağan olarak kutlanan fiziksel biçim."
+ },
+ {
+  "keyword": "YENİLENME",
+  "meaning": "Eski bağlılık törenle bırakılıyor; kimlik denizde yeniden doğuyor."
+ },
+ {
+  "keyword": "EGEMEN BAKIŞ",
+  "meaning": "İçsel güçle toprakların üzerine yükselmek; perspektif yoluyla sahiplik."
+ },
+ {
+  "keyword": "ÖNCÜ İRADE",
+  "meaning": "Donmuş toprakta istikrarlı ilerleyiş; yol arkadaşlığı yolculuğu sürdürür."
+ },
+ {
+  "keyword": "HİLEKÂR MANTIK",
+  "meaning": "Olmadık bir sohbet; avcı ve av, kovalamak yerine diyalogda."
+ },
+ {
+  "keyword": "ÇARPIŞMA",
+  "meaning": "Yörüngeler yanlış anda buluşuyor; çakışan zamanlamanın bedeli."
+ },
+ {
+  "keyword": "YUVA KURMA",
+  "meaning": "Yabani canlılar yuva inşa ediyor; doğanın sığınak içgüdüsü."
+ },
+ {
+  "keyword": "AY IŞIĞI BÜYÜSÜ",
+  "meaning": "Ruh varlıklar yumuşak ışıkta oynuyor; öteki dünya nazikçe dokunuyor."
+ },
+ {
+  "keyword": "TOPLUMSAL KILIK",
+  "meaning": "Ödünç kostüm giymiş vahşi varlıklar; nezaket sahneleyen doğa."
+ },
+ {
+  "keyword": "MASUM UZANIŞ",
+  "meaning": "Bir çocuk hayata dokunmak için eğiliyor; sahip olunamayana yönelen içgüdü."
+ },
+ {
+  "keyword": "HAM POTANSİYEL",
+  "meaning": "Henüz işlenmemiş parıltı; mücevher sabırlı zanaatkârını bekliyor."
+ },
+ {
+  "keyword": "AYNA KOMEDİSİ",
+  "meaning": "Açığa çıkaran taklit; taklitçi, kendimizde göremediğimizi bize gösteriyor."
+ },
+ {
+  "keyword": "ANLAMLI ÖZEN",
+  "meaning": "Niyetle taşınan besin; küçük bir eylem bile mesaja dönüşüyor."
+ },
+ {
+  "keyword": "İFADE BULAN İRADE",
+  "meaning": "Yetkinliğin başparmağı kalkmış; görünür hâle gelen onay."
+ },
+ {
+  "keyword": "BOŞLUKLA YÜZLEŞMEK",
+  "meaning": "Uçsuz bucaksız karanlığın önünde yaşlılık; bilinmeyenin karşısında dinginlik."
+ },
+ {
+  "keyword": "PAYLAŞILAN ZEVK",
+  "meaning": "Birlikte ziyafet çekmiş bedenler; suçluluk duymadan hatırlanan ortak keyif."
+ },
+ {
+  "keyword": "ÖRÜNTÜ ÇALIŞMASI",
+  "meaning": "İncelenen mandala; sabırlı bir bakışla çözülen kadim biçim."
+ },
+ {
+  "keyword": "FİLİZLENME",
+  "meaning": "Mikroskobik yaşam devasa olana doğru açılıyor; başlangıçlar tohumun içinde bütün sonlarını taşır."
+ },
+ {
+  "keyword": "KORUYUCU İÇGÜDÜ",
+  "meaning": "Tavuk yavruları için toprağı eşeliyor; ilksel sevgi olarak rızık."
+ },
+ {
+  "keyword": "KUTSAL BAĞ",
+  "meaning": "Törenle birleşen iki hayat; daha geniş alanın tanıklık ettiği bağlılık."
+ },
+ {
+  "keyword": "MÜZİKAL SUNU",
+  "meaning": "Su üzerinde taşınan şarkı; görünmeyen dinleyiciye armağan olarak ses."
+ },
+ {
+  "keyword": "YETENEKLİ İFADE",
+  "meaning": "Arya salonu dolduruyor; disiplinli bir coşkudan yapılmış ses."
+ },
+ {
+  "keyword": "BEKLEYEN KADIN",
+  "meaning": "Bakışları uzaklara dikili; ruh kendi kıyısında sabırla bekliyor."
+ },
+ {
+  "keyword": "KÜLTÜRLÜ ÇEVRE",
+  "meaning": "Sözcüklerin etrafında toplanmış zihinler; ortak ekmek gibi paylaşılan edebiyat."
+ },
+ {
+  "keyword": "BEKLENMEDİK BAĞ",
+  "meaning": "Beklenmedik biçimde birbirine bağlanan hayatlar; koşulların kurduğu minik bir toplum."
+ },
+ {
+  "keyword": "GÜCÜN İNİŞİ",
+  "meaning": "Kibirli benlik daha büyük bir güçle karşılaşıyor; irade daha derin bir otoriteye boyun eğiyor."
+ },
+ {
+  "keyword": "ÖZEL ZENGİNLİK",
+  "meaning": "Lüks bir odada paylaşılan sessiz bolluk; kendisiyle barışık refah."
+ },
+ {
+  "keyword": "YIKICI GÜÇ",
+  "meaning": "Doğanın bedel tanımadan kırdığı; hiçbir mimariye saygı duymayan fırtına."
+ },
+ {
+  "keyword": "DÜNYALARI AŞMAK",
+  "meaning": "Tanıştırılan iki soy; ayrı tutulanı karıştırmanın cesareti."
+ },
+ {
+  "keyword": "SEÇENEKLERİ TARTMAK",
+  "meaning": "Esin Perisi gelecek olanı ölçer; iki paralel olasılık arasında ince bir yargı."
+ },
+ {
+  "keyword": "MİRAS KİMLİK",
+  "meaning": "Devrimin torunu; kendinden daha eski bir geleneği taşımak."
+ },
+ {
+  "keyword": "SEFERBER GÜÇ",
+  "meaning": "Eyleme sevk edilen yaşamsal akım; fizyolojik bir olay olarak hırs."
+ },
+ {
+  "keyword": "BULAŞICI DERS",
+  "meaning": "Bir topluluğun bedeninde yayılan; öğretici olarak kolektif deneyim."
+ },
+ {
+  "keyword": "İKİNCİ ÇİÇEKLENME",
+  "meaning": "Emekliye ayrılmayı reddeden olgunluk; kendi zamanında ışıldayan olgun kadın."
+ },
+ {
+  "keyword": "GANİMETLER",
+  "meaning": "Sergilenen geçmiş fetihler; aşılan şeyler üzerine kurulu kimlik."
+ },
+ {
+  "keyword": "OYULMUŞ ZAMAN",
+  "meaning": "Sabırla biçimlenmiş taş; sanatçı olarak aşınmanın uzun emeği."
+ },
+ {
+  "keyword": "KUŞAK SINIRI",
+  "meaning": "İki çağ yüz yüze geliyor; gelenek ve yeni doğan dürüst bir alışverişte."
+ },
+ {
+  "keyword": "KOZMİK HARİTA",
+  "meaning": "Yazılı bir dil olarak takımyıldızlar; kutsal metin olarak gökyüzü."
+ },
+ {
+  "keyword": "DEVRİMCİ VİZYON",
+  "meaning": "Pratik olarak yayılan inanç; bulaşıcı bir eyleme dönüşen ideal."
+ },
+ {
+  "keyword": "ZANAAT OLARAK NEFES",
+  "meaning": "Bedenin havası güzel bir biçime dönüşüyor; iç çalgının disiplini."
+ },
+ {
+  "keyword": "ŞÜKRAN",
+  "meaning": "Gecenin yarattığının üzerinde gün ışığı; yeni gelmiş berraklığın armağanı."
+ },
+ {
+  "keyword": "KÖKLERDE OYUN",
+  "meaning": "Kadim ve sağlam bir şeyin taşıdığı neşe; yaşlı bir ağaçta hafif bir yürek."
+ },
+ {
+  "keyword": "YETİŞKİN KEYFİ",
+  "meaning": "Kendi keyiflerine dalmış yetişkinler; geri kazanılan eğlencenin onuru."
+ },
+ {
+  "keyword": "DÜŞÜNCELİ HUZUR",
+  "meaning": "Evinde dinlenen yolcu; geniş anılar sessiz bir dinginliğe dönüşür."
+ },
+ {
+  "keyword": "BEDENLENİŞ",
+  "meaning": "Bedene uzanan ruh; maddeyle buluşma hevesi."
+ },
+ {
+  "keyword": "HALK GÖSTERİSİ",
+  "meaning": "Gösteri kılığına girmiş ritüel; topluluk aracılığıyla işlenen sembolik imge."
+ },
+ {
+  "keyword": "TAZELİK",
+  "meaning": "Fırtınadan sonra berraklık; hava kendi iznini veriyor."
+ },
+ {
+  "keyword": "ADANMIŞ SES",
+  "meaning": "Daha büyük bir şeye sunulan şarkı; ortak bir ezgide hizmet."
+ },
+ {
+  "keyword": "PAYLAŞILAN YÖNTEM",
+  "meaning": "Elle gösterilen bilgi; eşlik edilen deneyle öğrenmek."
+ },
+ {
+  "keyword": "YÜZEN NEŞE",
+  "meaning": "Kıyıdan yola çıkan keyif; karaya bağlı olmayan kutlama."
+ },
+ {
+  "keyword": "KUTSAL RİTÜEL",
+  "meaning": "Topluluk kaynağına sesleniyor; kozmosu yakına çeken kadim bir jest."
+ },
+ {
+  "keyword": "DÜZENSİZ OYUN",
+  "meaning": "Plansız neşe; kendi özgürlüğüyle sarhoş olmuş ruh."
+ },
+ {
+  "keyword": "SADIK TAŞIYICI",
+  "meaning": "Sadık haberci varıyor; mesafeler boyunca korunan güven."
+ },
+ {
+  "keyword": "SANATKÂRANE CÜRET",
+  "meaning": "Nefes kesici hâle gelen beceri; kesinliğe dönüşen kırılganlık."
+ },
+ {
+  "keyword": "İÇ ODAK",
+  "meaning": "Tüm enerji içe çekilmiş; öyle bütün bir adanmışlık ki dış hayatla dengeyi hatırlamak gerekir."
+ },
+ {
+  "keyword": "DAYANIKLILIK",
+  "meaning": "Sabırlı hayvan çorak toprakları geçiyor; kurak uzantılar boyunca süren irade."
+ },
+ {
+  "keyword": "UZLAŞMA",
+  "meaning": "Yağmurdan sonra tayfa kırılan ışık; bütün renklerin bütünleşmesi."
+ },
+ {
+  "keyword": "ŞAFAK",
+  "meaning": "Kendi takvimiyle gelen ışık; eylem gerektirmeyen bir vaat."
+ },
+ {
+  "keyword": "ORTAK SESLER",
+  "meaning": "Tek bir daldan yükselen pek çok küçük şarkı; düzenlemeden önce gelen koro."
+ },
+ {
+  "keyword": "DÖNÜŞÜM",
+  "meaning": "Biçim değiştirmeye hazır bir varlık; insan kıyısında başkalaşım."
+ },
+ {
+  "keyword": "POTANSİYEL",
+  "meaning": "Henüz açılmamış bir mesaj; bekleyen şeyi beklentinin kendisi tutuyor."
+ },
+ {
+  "keyword": "İDEALLEŞTİRME",
+  "meaning": "Portre daha iyi hâlini taşıyor; nazik bir baskı olarak özlem."
+ },
+ {
+  "keyword": "YALNIZ İNANÇ",
+  "meaning": "Geniş bir manzarada tek başına duran sembol; yalnızlıkla sarsılmayan inanç."
+ },
+ {
+  "keyword": "İLAHİ KORUMA",
+  "meaning": "Nöbetteki görünmez koruyucular; evren sessiz bir yardım düzenliyor."
+ },
+ {
+  "keyword": "ORTAK OYUN",
+  "meaning": "Neşe içinde karışan bedenler, ırklar, kimlikler; çocukluğun kendiliğinden bütünleşmesi."
+ },
+ {
+  "keyword": "İNCE ALGI",
+  "meaning": "Görünmeyene uyanmak; görünenin etrafındaki alan fark edilir hâle geliyor."
+ },
+ {
+  "keyword": "RİTMİK DÖNÜŞ",
+  "meaning": "Atlıkarınca turu; tekrarlanan bir neşe olarak varoluş."
+ },
+ {
+  "keyword": "DUYUSAL BULUŞMA",
+  "meaning": "Tek bir çatı altında pek çok güzellik; tek bir odada çokluk."
+ },
+ {
+  "keyword": "İLK BİÇİM",
+  "meaning": "Yeni bir hareketi öğrenen yeni bir beden; her sanatın ilk dersi."
+ },
+ {
+  "keyword": "ÖNCÜ SANAT",
+  "meaning": "Dilinden önce gelen biçim; sanatçı, geleceği henüz adı konmadan çiziyor."
+ },
+ {
+  "keyword": "BÜTÜNLEŞMİŞ GÖRÜŞ",
+  "meaning": "Engelin ötesine uzanan farkındalık; gölgeye rağmen görmek."
+ },
+ {
+  "keyword": "YANSITILAN VAAT",
+  "meaning": "Bir ebeveynin özlemiyle biçimlenen çocuk; umut yoluyla miras alınan kimlik."
+ },
+ {
+  "keyword": "AÇIĞA ÇIKIŞ",
+  "meaning": "İsteğe karşın kaldırılan örtüler; kutsal olanın çok erken görünür hâle gelmesi."
+ },
+ {
+  "keyword": "SARSILMAZ HÂKİMİYET",
+  "meaning": "Sakin bir otoriteyle karşılanan kriz; tek bir sessiz merkezin emdiği kitlesel histeri."
+ },
+ {
+  "keyword": "SOY",
+  "meaning": "Akrabalık ağacı çiziliyor; hikâyeye kök salmış kimlik."
+ },
+ {
+  "keyword": "NARİN GÜZELLİK",
+  "meaning": "Süs olarak incelik; gündelik olanı misafirperver kılan küçük sanat."
+ },
+ {
+  "keyword": "İLKSEL MERAK",
+  "meaning": "Çocuklar kökene daha yakın bir varlıkla tanışıyor; türler arası biyolojik tanışıklık."
+ },
+ {
+  "keyword": "ANİ BOŞALIM",
+  "meaning": "Uzun süre bastırılmış güç patlıyor; gezegen taşıdığını dışa vuruyor."
+ },
+ {
+  "keyword": "GİZLİ SORGU",
+  "meaning": "Dolaylı yoldan sorulan soru; görünmeyen seslere danışmak."
+ },
+ {
+  "keyword": "REKABETÇİ AKIŞ",
+  "meaning": "Tek bir elementin içinde yarışan bedenler; ortak bir ritim olarak çaba."
+ },
+ {
+  "keyword": "GÖÇ",
+  "meaning": "Daha iyi bir geleceğe doğru ilerleyen kervan; lojistiğe dönüşen kolektif umut."
+ },
+ {
+  "keyword": "TAKIM RUHU",
+  "meaning": "Uyum içindeki genç enerji; ortak kuralların açtığı ortak neşe."
+ },
+ {
+  "keyword": "AYRICALIK",
+  "meaning": "Sembole işlenmiş miras; süsleme yoluyla görünür kılınan kimlik."
+ },
+ {
+  "keyword": "KORKUSUZ HÂKİMİYET",
+  "meaning": "Vahşi olan üzerinde otorite; dişlerin önünde bile kendi soğukkanlılığına güven."
+ },
+ {
+  "keyword": "MASUMİYET",
+  "meaning": "Çocuk ve kuzu bir arada; yumuşaklık kendi benzerini tanıyor."
+ },
+ {
+  "keyword": "TOPLUMSAL YAS",
+  "meaning": "Resmî olarak kabul edilen kayıp; topluluk bunu idrak etmek için duraksıyor."
+ },
+ {
+  "keyword": "RİTÜEL YARDIMI",
+  "meaning": "Genç yardımcı buhurdanı tutuyor; kutsal törende hizmet."
+ },
+ {
+  "keyword": "İNCELİKLİ BOŞ ZAMAN",
+  "meaning": "Çay başında yaşlı bir zarafet; ağır akan öğleden sonralarının tadını çıkaran medeniyet."
+ },
+ {
+  "keyword": "ELE GEÇİRİLEN GÜÇ",
+  "meaning": "Başı açık bir otorite; tacı umursamayan bir hükmediş."
+ },
+ {
+  "keyword": "EZOTERİK ÖĞRENİM",
+  "meaning": "Eski bir metin aracılığıyla gizli bilgi; gizli bir aktarıma giriş."
+ },
+ {
+  "keyword": "ODAKLI ÇALIŞKANLIK",
+  "meaning": "Dikkati dağılmadan yapılan acil iş; ahlaki bir eylem olarak dikkat."
+ },
+ {
+  "keyword": "KUSURSUZ BİÇİM",
+  "meaning": "Kırılgan olan tam olarak korunmuş; incelenmek üzere iğnelenmiş güzellik."
+ },
+ {
+  "keyword": "DÖNÜŞTÜRME",
+  "meaning": "Daha yüce bir ışık daha alçak olanın yerini alıyor; türün ruhsal yükselişi."
+ },
+ {
+  "keyword": "TAZE ALGI",
+  "meaning": "Her sabah dünya yabancıdır; şaşırabilmenin armağanı."
+ },
+ {
+  "keyword": "RUH ÇEMBERİ",
+  "meaning": "Ateşin etrafında toplanmış genç yürekler; sessiz bir devrim olarak birliktelik."
+ },
+ {
+  "keyword": "GİZLİ BİLGİ",
+  "meaning": "Dünyalar arasında öğretilen içsel hakikat; yeni bir çağın gizli müfredatı."
+ },
+ {
+  "keyword": "GERÇEKLEŞEN DÜŞ",
+  "meaning": "Biçime dönüşüp billurlaşan vizyon; hayal edilen artık maddede var."
+ },
+ {
+  "keyword": "KORUYUCU SEVGİ",
+  "meaning": "En küçüğe bile gösterilen özen; zarara karşı tetikte bekleyen şefkat."
+ },
+ {
+  "keyword": "İÇ ATEŞ",
+  "meaning": "Yoklukta korunan sıcaklık; kimse bakmasa bile yanmaya devam eden."
+ },
+ {
+  "keyword": "ONURLANDIRILAN USTALIK",
+  "meaning": "Üç usta tek bir duvarı paylaşıyor; soya kendi sessiz türbesi verilmiş."
+ },
+ {
+  "keyword": "GÜVENLİ GEÇİŞ",
+  "meaning": "Hırçın akıntılarda sakin bir dümen; seni kıyıya ulaştıran soğukkanlılık."
+ },
+ {
+  "keyword": "ÖZENLİ ÖĞRETİM",
+  "meaning": "Öğrenenlere gösterilen dikkatli ilgi; dersi ayarlayan bakış."
+ },
+ {
+  "keyword": "IŞIĞA DÖNÜŞ",
+  "meaning": "Yeraltından yükselen işçiler; uzun emek gökyüzüyle ödüllendiriliyor."
+ },
+ {
+  "keyword": "SÜREN OYUN",
+  "meaning": "Süzülen sabun köpükleri; kırılgan güzelliğin meditasyonu."
+ },
+ {
+  "keyword": "DİNLENME",
+  "meaning": "Çabanın doruğunda verilen mola; durgunluğun aklıselimi."
+ },
+ {
+  "keyword": "BİTMEYEN DÖNÜŞ",
+  "meaning": "Kendi üzerine dönen yol; tekrarın ruhsal armağanı."
+ },
+ {
+  "keyword": "ONARIM",
+  "meaning": "Hasar yeniden inşayla karşılanıyor; fırtına, yapının nerede özene ihtiyaç duyduğunu gösteriyor."
+ },
+ {
+  "keyword": "GÖZLEMCİ DİNLENME",
+  "meaning": "Emekli kaptanın bakışı; bilge bir seyre dönüşen ustalık."
+ },
+ {
+  "keyword": "DURDURULAN EYLEM",
+  "meaning": "Daha büyük bir güçle durdurulan hareket; sistem kendini yeniden dayatıyor."
+ },
+ {
+  "keyword": "SAKLANMA",
+  "meaning": "Gözden uzak tutulan güç; sabırla gizli tutulan planlar."
+ },
+ {
+  "keyword": "TÖREN YÖNETİMİ",
+  "meaning": "Yerine getirilen kutsal rol; adanmış bir riayetle gelen otorite."
+ },
+ {
+  "keyword": "KALABALIK",
+  "meaning": "Ortak bir kıyıda toplanmış bedenler; paylaşılan mekânın çekim gücü."
+ },
+ {
+  "keyword": "SUNULAN ŞEFKAT",
+  "meaning": "Türler arası masum bir paylaşım; çocuğun besleme içgüdüsü."
+ },
+ {
+  "keyword": "UYANIŞ SESİ",
+  "meaning": "Horozun sesi günü başlatıyor; uykuyu sona erdiren berraklık."
+ },
+ {
+  "keyword": "FAZLADAN GÜÇ",
+  "meaning": "Belki dengeyi bozan ek bir yeti; simetriyi bozan büyüme."
+ },
+ {
+  "keyword": "GEÇİCİ GÜZELLİK",
+  "meaning": "Düşen tek bir yaprak bütün döngüyü gösterir; küçük bir imge büyük bir gizemi açar."
+ },
+ {
+  "keyword": "KUTUPLARIN KAYNAŞMASI",
+  "meaning": "Kartal ve güvercin birbirine dönüşüyor; zıtlar ortak özlerini açığa vuruyor."
+ },
+ {
+  "keyword": "YÜKSEK BAKIŞ",
+  "meaning": "Engelsiz gökyüzünde bir uçak; yükten arınmış perspektif."
+ },
+ {
+  "keyword": "AYDINLIĞIN DÖNÜŞÜ",
+  "meaning": "Zor bir dönemden sonra ışık geri gelir: açık kalabilen kişinin çevresinde destek ve berraklık toplanır."
+ },
+ {
+  "keyword": "AKTARILAN BİLGELİK",
+  "meaning": "Bayrak yarışı olarak medeniyet; her kuşak bir koşucu."
+ },
+ {
+  "keyword": "FELSEFİ KATMANLAR",
+  "meaning": "İç dağın katmanları; filozofun tabakalı zihni."
+ },
+ {
+  "keyword": "DOLAYLI DENEYİM",
+  "meaning": "Pencerelerden göz atılan hayatlar; seyirci olarak öğrenmek."
+ },
+ {
+  "keyword": "KAYIP",
+  "meaning": "Kırılgan bir şey kırılmış; içinde tutulan dökülüyor."
+ },
+ {
+  "keyword": "KOLEKTİF KALDIRIŞ",
+  "meaning": "Komşular yapıyı birlikte yükseltiyor; mimari olarak topluluk."
+ },
+ {
+  "keyword": "TAŞINAN IŞIK",
+  "meaning": "Karanlık bir salondan geçirilen adanmışlık; alevle sunulan inanç."
+ },
+ {
+  "keyword": "KALICI GÜÇ",
+  "meaning": "Boyun eğmeyen kıyı; saldırıdan daha uzun yaşayan inanç."
+ },
+ {
+  "keyword": "ARZU HÜCUMU",
+  "meaning": "Kök söktürecek kadar güçlü bir istek; her saplantının metaforu olarak altın."
+ },
+ {
+  "keyword": "DERİNLİK ÇALIŞMASI",
+  "meaning": "Derin deniz dalgıcı iniyor; görünmeyen bir ağırlığın bastırdığı bilinç."
+ },
+ {
+  "keyword": "YANSIYAN IŞIK",
+  "meaning": "Durgun suyun üzerinde ay; ruhun imgesi kendine geri dönüyor."
+ },
+ {
+  "keyword": "İNCE ÖZEN",
+  "meaning": "Düzeltilmesi gerekene sabırlı ve usta bir emek; başkalarının hizmetinde incelik."
+ },
+ {
+  "keyword": "YENİDEN BULUŞMA",
+  "meaning": "Yeniden bir araya gelen eski yoldaşlar; zamanla solmayan sadakat."
+ },
+ {
+  "keyword": "KURTARIŞ",
+  "meaning": "Boğulmakta olana uzatılan el; acil durum bir başkası tarafından karşılanıyor."
+ },
+ {
+  "keyword": "RESMÎ ALIŞVERİŞ",
+  "meaning": "Dans eşliğinde yürütülen devlet işleri; kutlama kılığına girmiş diplomasi."
+ },
+ {
+  "keyword": "YARATICI DENEY",
+  "meaning": "Tezgâha konan hipotez; düşündüğümüz, denediğimiz şeye dönüşüyor."
+ },
+ {
+  "keyword": "İLETİŞİM ALTYAPISI",
+  "meaning": "Dünyalar arasına çekilen hatlar; bağlantı kapasitesi kelimenin tam anlamıyla inşa ediliyor."
+ },
+ {
+  "keyword": "AŞAMALI ÖĞRENME",
+  "meaning": "Beş küçük pratik tümseği; ustalık çocukluk oyununda birikir."
+ },
+ {
+  "keyword": "İÇ IŞIK",
+  "meaning": "Bir yüz ışıldamaya başlıyor; bir düğme gibi sevgi."
+ },
+ {
+  "keyword": "İÇSEL YARADILIŞ",
+  "meaning": "Ruhun kendisi tarafından döllenmek; yaratıcı gücün başlamak için bir başkasına ihtiyacı yok."
+ },
+ {
+  "keyword": "DÖNGÜNÜN GÜZELLİĞİ",
+  "meaning": "Doygun renkleriyle sonbahar ormanı; çiçeklenme olarak yaşlanmak."
+ },
+ {
+  "keyword": "YANKILANAN BİLGELİK",
+  "meaning": "Papağan anlamadan aktarıyor; anlamsızca karşıya geçen sözcükler."
+ },
+ {
+  "keyword": "İNİSİYASYON",
+  "meaning": "İç tapınağa açılan aralanmış perdeler; ruh içeriye davet ediliyor."
+ },
+ {
+  "keyword": "AHLAKİ RET",
+  "meaning": "Vicdan emri geçersiz kılıyor; bütünlüğünü koruyan asker."
+ },
+ {
+  "keyword": "PEŞİNE DÜŞMEK",
+  "meaning": "Güzelliğin kıyısındaki avcılar; sınırını henüz bilmeyen iştah."
+ },
+ {
+  "keyword": "BAŞKALAŞIM",
+  "meaning": "Dünyevi olan eterik hâle geliyor; küçük olan algı yoluyla büyüye dönüşüyor."
+ },
+ {
+  "keyword": "İLHAMLI TOPLULUK",
+  "meaning": "İlham dolu olana çekilen kalabalıklar; pek çoğunu bir araya getiren tek bir ses."
+ },
+ {
+  "keyword": "İÇİNİ GÖRMEK",
+  "meaning": "Işıkla açığa çıkan iç mimari; opak olan şeffaflaşıyor."
+ },
+ {
+  "keyword": "YENİ TOPRAK",
+  "meaning": "Kabile alışılmadık bir toprakta yuva kuruyor; henüz hiçbir haritanın götürmediği yerde yerleşmek."
+ },
+ {
+  "keyword": "GURURLU İLAN",
+  "meaning": "Sokaklara yayılan müzik; geçit töreni olarak kendini ortaya koymak."
+ },
+ {
+  "keyword": "BÜYÜLÜ VARIŞ",
+  "meaning": "Periler kralı kendi diyarına ulaşıyor; ince âlem hükümdarını karşılıyor."
+ },
+ {
+  "keyword": "ANNELİK SAVUNUCULUĞU",
+  "meaning": "Küçükler için yalvarmak; konuşamayanın yırtıcı savunusu."
+ },
+ {
+  "keyword": "OYUNBAZ YARAMAZLIK",
+  "meaning": "Kostümlü çocuklar yetişkinlere şaka yapıyor; karnavalın izin verilen kaosu."
+ },
+ {
+  "keyword": "GAZİLER BİRLİKTELİĞİ",
+  "meaning": "Ateşin ışığında yaşlı askerler; hayatta kalmış bir kardeşlik."
+ },
+ {
+  "keyword": "ÇALKANTILI YÜZEY",
+  "meaning": "Beyaz köpüklerle kaplı deniz; çalkalanmış bilinçdışı."
+ },
+ {
+  "keyword": "STRATEJİK DÜŞÜNCE",
+  "meaning": "Sabırlı bir savaşta iki zihin; karşıtlık içinde kendini inceltip arıtan akıl."
+ },
+ {
+  "keyword": "İLK ADIMLAR",
+  "meaning": "Küçük çocuk yürüyor; yeni bir yeti kendini deniyor."
+ },
+ {
+  "keyword": "BİLGE GÖZLEM",
+  "meaning": "Uzun süre izlemiş baykuş; yüksek bir tünekte sessiz bilgelik."
+ },
+ {
+  "keyword": "ADİL OYUN",
+  "meaning": "Üzerinde uzlaşılmış bir yapı içindeki beceri; zanaat olarak rekabet."
+ },
+ {
+  "keyword": "DAVET",
+  "meaning": "Korunmasız bir kapıyı çalan aşk; kalbin açılması isteniyor."
+ },
+ {
+  "keyword": "İÇ SİMYA",
+  "meaning": "Derin yerlerde oluşan yeni elementler; mahremiyette süren dönüşüm."
+ },
+ {
+  "keyword": "REHBERLİ İLERLEYİŞ",
+  "meaning": "Çocuğuna tırmanmayı öğreten anne; daha büyük bir özenin desteklediği yükseliş."
+ },
+ {
+  "keyword": "KİŞİLEŞEN TALİH",
+  "meaning": "Fırsat kendi yüzünü takınıyor; karşılaştığın şans hep yoldaydı."
+ },
+ {
+  "keyword": "BEDENLENMİŞ İÇGÖRÜ",
+  "meaning": "Kandil şakakta yanıyor; bedende yer bulan farkındalık."
+ },
+ {
+  "keyword": "DEĞİŞEN SEMBOLLER",
+  "meaning": "Uçuşun ortasında biçim değiştiren anlam; sabit sandığımız şey akışkan olduğunu gösteriyor."
+ },
+ {
+  "keyword": "GEÇMİŞİN AÇIĞA ÇIKIŞI",
+  "meaning": "Gizlenen yüzeye çıkıyor; eski hikâyeler yeniden incelenmek üzere beliriyor."
+ },
+ {
+  "keyword": "KALICI MEDENİYET",
+  "meaning": "Piramitler ve Sfenks; insanın zamandan daha uzun yaşama girişimi."
+ },
+ {
+  "keyword": "TANINMA",
+  "meaning": "Dağ sıçanı gölgesiyle karşılaşıyor; kendini bilmek bir karşılaşmadır."
+ },
+ {
+  "keyword": "FIRSATÇI UÇUŞ",
+  "meaning": "Gemiyi izleyen martılar; mevcut nimeti okuyan zekâ."
+ },
+ {
+  "keyword": "DİRİLİŞ",
+  "meaning": "Paskalya şafak ayini; sonların dönüşeceğine duyulan inanç."
+ },
+ {
+  "keyword": "KORUNAN MASUMİYET",
+  "meaning": "Mütevazı giysiler içinde küçük çocuklar; korunarak açılış."
+ },
+ {
+  "keyword": "ZORUNLU GÖÇ",
+  "meaning": "İnsan kullanımıyla yerinden edilen yaban hayatı; daha yeni topraklar arayan pelikanlar."
+ },
+ {
+  "keyword": "SAKLANAN YAŞAM",
+  "meaning": "Yaz için kesilen buz; bir mevsimin hasadı bir başkası için."
+ },
+ {
+  "keyword": "ÖDÜNÇ MERCEK",
+  "meaning": "İkinci el gözlüklerle çocuk ve köpek; türler arası paylaşılan algı."
+ },
+ {
+  "keyword": "GÜNDELİK EMEK",
+  "meaning": "Çinli çamaşırhanesi; törensiz yapılan onurlu iş."
+ },
+ {
+  "keyword": "VARIŞ",
+  "meaning": "Yeni bir yurda geçiş; sınırda mühürlenen taze bir başlangıç."
+ },
+ {
+  "keyword": "HOŞ GELDİN İŞARETİ",
+  "meaning": "Eşiğine gelen küçük bir iyi haber; kapıyı hafifçe çalan neşe."
+ },
+ {
+  "keyword": "COŞKULU HAYAL GÜCÜ",
+  "meaning": "Oyuncak atın üzerindeki oğlan; gerçek bir yolculuk olarak hayalî binicilik."
+ },
+ {
+  "keyword": "İNANÇ",
+  "meaning": "Başkaları savaşırken anlamı yüksekte tutmak; bir davayı taşımanın cesareti."
+ },
+ {
+  "keyword": "BİÇİMLENİŞ",
+  "meaning": "Yontulan vizyon billurlaşıyor; ruhu maddeye dönüştürme emeği."
+ },
+ {
+  "keyword": "KALICI BAĞ",
+  "meaning": "Zamanla aşınıp pürüzsüzleşmiş bir geçit; kurucularından uzun yaşayan yapılar."
+ },
+ {
+  "keyword": "EVCİMEN ÇALIŞKANLIK",
+  "meaning": "Çimleri biçen oğlan; sessiz bir onura kavuşan küçük sorumluluk."
+ },
+ {
+  "keyword": "KUTSAMA",
+  "meaning": "Toplananlara aktarılan lütuf; yüceltmek için kullanılan ruhsal otorite."
+ },
+ {
+  "keyword": "KABİLENİN ONAYI",
+  "meaning": "Topluluğun verdiği liderlik; ortak rızaya dayanan otorite."
+ },
+ {
+  "keyword": "DAYANIKLI KUTSAL",
+  "meaning": "Üç pencere, biri savaşta hasar görmüş; şiddetten sağ çıkan ilahi olan."
+ },
+ {
+  "keyword": "BEDENLENME ARZUSU",
+  "meaning": "Bedene hevesli ruh; maddeye uzanan tin."
+ },
+ {
+  "keyword": "ORTAK YOLCULUK",
+  "meaning": "Tek bir kanoya binen topluluk; derin sular üzerinde birlikte ilerlemek."
+ },
+ {
+  "keyword": "SAVAŞ VE SANAT",
+  "meaning": "İç içe geçmiş savaşçılar ve dansçılar; dövüş ile ritüel arasındaki çizgi."
+ },
+ {
+  "keyword": "BEKLEYEN GEÇİT",
+  "meaning": "Kemerin altında hazır bekleyen kütükler; eşikte saklanan gelecekteki kullanım."
+ },
+ {
+  "keyword": "KEHANET SESİ",
+  "meaning": "Gücün ele geçirdiği peçeli peygamber; bir kanal olarak insan."
+ },
+ {
+  "keyword": "EVDEKİ AHENK",
+  "meaning": "Evin içinde şakıyan kuşlar; rahat ettirilmiş vahşi olan."
+ },
+ {
+  "keyword": "İLAHİ HUZUR",
+  "meaning": "Arplı melek; ince âlemler yaklaşıyor."
+ },
+ {
+  "keyword": "GÜVEN",
+  "meaning": "Bir insan elinden yiyen vahşi bir canlı; türler arası bir tanışıklık."
+ },
+ {
+  "keyword": "BEREKETLİ ALAN",
+  "meaning": "Malikânedeki sülünler; güvenli bir çitin içinde korunan yaban hayatı."
+ },
+ {
+  "keyword": "AYDINLATAN ÖĞRETİ",
+  "meaning": "Doğa hocası gizli yanları açığa çıkarıyor; yeni bir algı olarak bilgi."
+ },
+ {
+  "keyword": "İLKSEL ADANMIŞLIK",
+  "meaning": "Kaynağın başındaki ateşe tapan; nihai gerçekle sade bir alevde buluşmak."
+ },
+ {
+  "keyword": "KADİM TANIK",
+  "meaning": "Kültürden uzun yaşayan kabartma; taşın tanıklığı."
+ },
+ {
+  "keyword": "OYUNLA ŞEFKAT",
+  "meaning": "İhtiyaç duyulan yerlere taşınan hafiflik; bir iyilik biçimi olarak oyun."
+ },
+ {
+  "keyword": "TOPLU HAREKET",
+  "meaning": "Birlikte çalıştırılan bedenler; bir pratik olarak kolektif bedenleniş."
+ },
+ {
+  "keyword": "GERİ KAZANILAN ÖZGÜRLÜK",
+  "meaning": "Kendini tutan bir benlik açık havayla buluşur; rahatlığı geri getiren bir serbestlik."
+ },
+ {
+  "keyword": "KURUMSAL BEYAN",
+  "meaning": "Sancağını yükselten yeni bir güç; kuvvetle ilan edilen kimlik."
+ },
+ {
+  "keyword": "ERKEN SORUMLULUK",
+  "meaning": "Büyük bir torba taşıyan küçük çocuk; boyundan büyük bir kapasite."
+ },
+ {
+  "keyword": "GİZLİ ADANMIŞLIK",
+  "meaning": "Ayin sırasında gizli koro; görünmeyen ama duyulan kutsal."
+ },
+ {
+  "keyword": "TAKIM İVMESİ",
+  "meaning": "Bayrak yarışı; pek çok kişi boyunca ileriye aktarılan çaba."
+ },
+ {
+  "keyword": "ZARİF YENİLGİ",
+  "meaning": "Kaybı onurla kabul eden general; olgun bir eylem olarak teslimiyet."
+ },
+ {
+  "keyword": "ONURLANDIRILAN CESARET",
+  "meaning": "Resmen tanınan yiğitlik; hakkı herkesin önünde verilen cesaret."
+ },
+ {
+  "keyword": "ADANMA",
+  "meaning": "Manastır onu sahipleniyor; daha büyük bir kutsala verilen yemin."
+ },
+ {
+  "keyword": "KÜLTÜREL HAZİNE",
+  "meaning": "Ticaretle canlı tutulan miras; elden ele geçen güzellik."
+ },
+ {
+  "keyword": "DOĞA RUHU",
+  "meaning": "Serpinti ve ışıkta bir anlığına görünen bir doğa varlığı; görmenin sınırındaki bir varlık."
+ },
+ {
+  "keyword": "KUTSAL YÜKSELİŞ",
+  "meaning": "Dağ hac yolculuğu; fiziksel hâle gelen ruhsal arayış."
+ },
+ {
+  "keyword": "KORUNAN SESLER",
+  "meaning": "Kuşhanede pek çok kanat; ses uğruna korunan biyolojik çeşitlilik."
+ },
+ {
+  "keyword": "FAL",
+  "meaning": "Okunan çay yaprakları; kâhin olarak gündelik yüzey."
+ },
+ {
+  "keyword": "ÖZEL MECLİS",
+  "meaning": "Gözlerden uzakta danışan liderler; güven içinde, sessizce eşgüdüm kuran güç."
+ },
+ {
+  "keyword": "YENİDEN ANLAM KAZANAN TARİH",
+  "meaning": "Yeni bir anlam verilen eski bir misyon; şimdiye dönüşen geçmiş."
+ },
+ {
+  "keyword": "SARSINTI",
+  "meaning": "Ani hava dengeyi bozuyor; ruh fırtınayla karşılaşıyor."
+ },
+ {
+  "keyword": "TERK EDİLEN GÖREV",
+  "meaning": "Asker kaçağı; kendisine verilen ordudan ayrılan ruh."
+ },
+ {
+  "keyword": "MİRAS BİLGELİK",
+  "meaning": "Modern hayatlara sunulan köklü bir özen geleneği; soy yoluyla korunan bilgi."
+ },
+ {
+  "keyword": "ATALARIN VARLIĞI",
+  "meaning": "Genç liderliği destekleyen eski meclis; bugünün içinde etkin olan soy."
+ },
+ {
+  "keyword": "RİTÜEL GÖSTERİ",
+  "meaning": "Açılan bir gizem oyunu; maske ve sahne verilmiş arketipler."
+ },
+ {
+  "keyword": "OLAĞANDIŞI DOĞUM",
+  "meaning": "Beklenmedik bir yoldan gelen başlangıç; alışılmadık ama gerçek bir doğuş."
+ },
+ {
+  "keyword": "İŞLENMİŞ İDEALLER",
+  "meaning": "Zarifçe giydirilmiş balmumu figürler; biçime dönüştürülmüş ideal."
+ },
+ {
+  "keyword": "BAŞKALAŞAN SEMBOL",
+  "meaning": "Kartala dönüşen bayrak; canlanan sembol."
+ },
+ {
+  "keyword": "HAYAL KIRIKLIĞIYLA YÜZLEŞME",
+  "meaning": "Rolün benlik olmadığını fark etmek; kostüm çıkarılıyor."
+ },
+ {
+  "keyword": "İLHAM SAATİ",
+  "meaning": "Yeni bir yönü sessizce almak; durgunlukta gelen içsel yönlendirme."
+ },
+ {
+  "keyword": "KADEMELİ BİLİNÇ",
+  "meaning": "Tiplerden oluşan bir merdiven; insan olasılıklarının yelpazesi gözler önünde."
+ },
+ {
+  "keyword": "ÖLÇÜM",
+  "meaning": "Barometre; ince basıncı izleyen iç alet."
+ },
+ {
+  "keyword": "İÇE İNİŞ",
+  "meaning": "Tünele giren tren; gerekli karanlık dönemi."
+ },
+ {
+  "keyword": "PAYLAŞILAN NEŞE",
+  "meaning": "Yan yana şarkı söyleyen iki yoldaş; şarkıya dökülen birliktelik."
+ },
+ {
+  "keyword": "DÜNYEVİ GÜÇ",
+  "meaning": "Gündelik bir ritüel olarak ticaret; büyük işlerin istikrarla yürütülmesi."
+ },
+ {
+  "keyword": "KORUYUCULUK",
+  "meaning": "Görev yerindeki bekçi köpeği; bir çağrı olarak sadakat."
+ },
+ {
+  "keyword": "KAMUYA İFŞA",
+  "meaning": "Gizli niyetlerin maskesi düşüyor; yeraltında olan yüzeye çıkarılıyor."
+ },
+ {
+  "keyword": "EŞGÜDÜMLÜ SAVUNMA",
+  "meaning": "Her şeyle mücadele edilen orman yangını; krize kolektif yanıt."
+ },
+ {
+  "keyword": "HABERCİ",
+  "meaning": "Haber getiren barış; yumuşak kanatlarla gelen yüce bir işaret."
+ },
+ {
+  "keyword": "BOŞLUKLA YÜZLEŞMEK",
+  "meaning": "Hayal kırıklığına uğramış kadın yerinde duruyor; çöküşün ardından var olabilmenin cesareti."
+ },
+ {
+  "keyword": "SUNULAN OYUN ALANI",
+  "meaning": "Büyüklerin küçüklere oyun için yer açması; armağan olarak alan."
+ },
+ {
+  "keyword": "ALICI GÜÇ",
+  "meaning": "El sallayan büyük ayı; oyunbazlığını ifade eden güç."
+ },
+ {
+  "keyword": "DENEYİMLİ ÖĞRETMEN",
+  "meaning": "Tutkularını bırakmış usta; yaşayıp geçmiş olmaktan gelen bilgelik."
+ },
+ {
+  "keyword": "ASİMETRİ",
+  "meaning": "Bir yanı diğerinden daha gelişmiş; eşit olmayan büyümenin dürüst tarifi."
+ },
+ {
+  "keyword": "İNCE SINAMA",
+  "meaning": "Hidrometreyle kontrol edilen akü; görünmeyene uygulanan kesinlik."
+ },
+ {
+  "keyword": "KORUNAN GÜZELLİK",
+  "meaning": "Taze menekşelerle dolu eski çömlek; kadim kapta yeni çiçek."
+ },
+ {
+  "keyword": "KIŞ HAZIRLIĞI",
+  "meaning": "Yakacak için kesilen ağaç; öngörüyle kazanılan hayatta kalma."
+ },
+ {
+  "keyword": "ORTAYA ÇIKIŞ",
+  "meaning": "Kelebek kozasından çıkıyor; dönüşüm herkesin gözü önünde."
+ },
+ {
+  "keyword": "BEREKETLİ TARLA",
+  "meaning": "Çiçek açmış efsanevi bir çayır; sergilenen engin bir üretkenlik."
+ },
+ {
+  "keyword": "PAZAR YERİ",
+  "meaning": "Çeşitliliğin kalabalık alışverişi; tüm canlılığıyla toplumsal ortak alan."
+ },
+ {
+  "keyword": "İÇGÜDÜSEL SAKLANMA",
+  "meaning": "Avcıları sezen sincap; geri çekilerek korunmak."
+ },
+ {
+  "keyword": "KADİM DURGUNLUK",
+  "meaning": "Taşlaşmış orman; zamanla billurlaşmış yaşam."
+ },
+ {
+  "keyword": "DARBOĞAZ",
+  "meaning": "Dar bir şerit üzerinde yoğun trafik; tıkanma noktasını yaratan kısıt."
+ },
+ {
+  "keyword": "ORTAK GİRİŞİM",
+  "meaning": "Kilise kermesi; iç içe geçmiş inanç ve ekonomi."
+ },
+ {
+  "keyword": "RESMÎ TÖREN",
+  "meaning": "Tüm görkemiyle sergilenen düzen; görünür ve gururlu kılınan yapı."
+ },
+ {
+  "keyword": "VAHİY",
+  "meaning": "Deniz sisinin içinden aydınlanan haç; atmosferin içinde örtüsü kalkan kutsal."
+ },
+ {
+  "keyword": "TAZE İLAN",
+  "meaning": "Genç bir sesin çaldığı berrak bir nota; yüksek sesle duyurulan yeni bir açıklık."
+ },
+ {
+  "keyword": "ODAKLI HIRS",
+  "meaning": "İleri doğru mahmuzlayan jokey; tek bir noktaya bilenmiş irade."
+ },
+ {
+  "keyword": "YALNIZ YÜKSELİŞ",
+  "meaning": "Bulutların arasındaki pilot; kendi arazisinin üzerindeki ruh."
+ },
+ {
+  "keyword": "IŞIĞI ARAMAK",
+  "meaning": "Aydınlanmanın peşindeki insanlar; yukarıya çekilen topluluk."
+ },
+ {
+  "keyword": "İNİSİYASYON EŞİĞİ",
+  "meaning": "Eşikte bir duraklama; içeri adım atmadan önce hazır oluş toplanır."
+ },
+ {
+  "keyword": "EMEKLİYE AYRILAN ARAÇ",
+  "meaning": "Pek çok savaştan kalma kılıç müzede; tarihe dönüşen silah."
+ },
+ {
+  "keyword": "ZENGİNLİK GÖSTERİSİ",
+  "meaning": "Bedene yakın taşınan lüks; kimlik olarak gösteriş."
+ },
+ {
+  "keyword": "YÖNLENDİRİLMİŞ ENERJİ",
+  "meaning": "Askerlerini bilgilendiren subay; eylemden önce aktarılan hazırlık."
+ },
+ {
+  "keyword": "YARATICI İLHAM",
+  "meaning": "İşin aktığı sessiz çalışma odası; alıcı bir yalnızlığı ziyaret eden armağan."
+ },
+ {
+  "keyword": "DİRİLİŞ GEZİNTİSİ",
+  "meaning": "Yenilenmişlerin Paskalya geçidi; baharın kamusal yüzü."
+ },
+ {
+  "keyword": "DİNÎ TİYATRO",
+  "meaning": "Ünlü vaizin gösterisi; pek çok kişi için sahnelenen inanç."
+ },
+ {
+  "keyword": "AKTARIM",
+  "meaning": "Müridine öğreten usta; yüz yüze aktarılan soy."
+ },
+ {
+  "keyword": "HAZIRLANMIŞ BİRLİKTELİK",
+  "meaning": "Birazdan toplanacaklar için kurulmuş yerler; paylaşılan bir sofraya hazırlık."
+ },
+ {
+  "keyword": "KORUNAN MASUMİYET",
+  "meaning": "Kuzuyla kızı izleyen hizmetkâr; sessiz bir otoritenin güvende tuttuğu şefkat."
+ },
+ {
+  "keyword": "YENİ YASA",
+  "meaning": "Yere indirilen temel hakikat; bir halka verilen ilkeler."
+ },
+ {
+  "keyword": "MEDYUMLUK",
+  "meaning": "Seans maddeleşiyor; ince âlem odanın içine geçiyor."
+ },
+ {
+  "keyword": "YAŞANAN ALAN",
+  "meaning": "Halkın yerleştiği ada; sınırlı olan evcilleşiyor."
+ },
+ {
+  "keyword": "ROTA DÜZELTME",
+  "meaning": "Arındırılan rahiplik; kemikleşmiş parçalarından temizlenen kurumlar."
+ },
+ {
+  "keyword": "İLERLE",
+  "meaning": "Yeni ay eyleme işaret ediyor; planlar için yeşil ışık anı."
+ },
+ {
+  "keyword": "GEÇ OLGUNLUK",
+  "meaning": "Sonbaharın üzerinde hasat ayı; herkesin görebileceği olgunlaşma."
+ },
+ {
+  "keyword": "BEREKETLİ SÜKUNET",
+  "meaning": "Dolunayın altındaki bahçe; nazik, üretken bir gece."
+ },
+ {
+  "keyword": "KIRILMA",
+  "meaning": "Prizmadan geçen ışık; beyaz hakikat renklerini gösteriyor."
+ },
+ {
+  "keyword": "BİÇİMLENEN ÖZLEM",
+  "meaning": "Kaya yüzüne dönüşerek büyüyen oğlan; seçilmiş idealin biçimlendirdiği kimlik."
+ }
+]

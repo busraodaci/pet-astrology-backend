@@ -1,0 +1,75 @@
+{
+ "single": {
+  "label": "Hızlı Kart",
+  "positions": [
+   {
+    "meaning": "Bu sorunun kartı"
+   }
+  ]
+ },
+ "three_card": {
+  "label": "Geçmiş · Şimdi · Gelecek",
+  "positions": [
+   {
+    "meaning": "Geride bıraktığın"
+   },
+   {
+    "meaning": "Şu an durduğun yer"
+   },
+   {
+    "meaning": "Ortaya çıkmakta olan"
+   }
+  ]
+ },
+ "deep": {
+  "label": "Derin Okuma",
+  "positions": [
+   {
+    "meaning": "Sorunun kalbi"
+   },
+   {
+    "meaning": "Doğmakta olan"
+   },
+   {
+    "meaning": "Öğrenilmekte olan"
+   },
+   {
+    "meaning": "Bırakılmakta olan"
+   },
+   {
+    "meaning": "Verilmekte olan"
+   }
+  ]
+ },
+ "compass": {
+  "label": "Dört Yön",
+  "positions": [
+   {
+    "meaning": "Başlangıç — doğmakta olan"
+   },
+   {
+    "meaning": "İncelme — öğrenilmekte olan"
+   },
+   {
+    "meaning": "Dönüşüm — bırakılmakta olan"
+   },
+   {
+    "meaning": "Sunuş — verilmekte olan"
+   }
+  ]
+ },
+ "mirror": {
+  "label": "Ayna — Ben · Öteki · Bağ",
+  "positions": [
+   {
+    "meaning": "Getirdiğin enerji"
+   },
+   {
+    "meaning": "Seni karşılayan enerji"
+   },
+   {
+    "meaning": "Aranızdaki alan"
+   }
+  ]
+ }
+}

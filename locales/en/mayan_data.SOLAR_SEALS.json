@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Red Dragon",
+  "essence": "primal trust",
+  "power": "birth",
+  "action": "to nurture",
+  "theme": "The original mother — primordial waters. The seed of all becoming."
+ },
+ {
+  "name": "White Wind",
+  "essence": "breath, spirit",
+  "power": "communicate",
+  "action": "to inspire",
+  "theme": "Spirit moving through you. Truth-speaking, the unseen current."
+ },
+ {
+  "name": "Blue Night",
+  "essence": "intuition, dream",
+  "power": "abundance",
+  "action": "to dream",
+  "theme": "The cosmic abundance held inside the dark. Inner sanctuary."
+ },
+ {
+  "name": "Yellow Seed",
+  "essence": "awareness, awakening",
+  "power": "flowering",
+  "action": "to target",
+  "theme": "Patient germination. What is planted with care will flower in its time."
+ },
+ {
+  "name": "Red Serpent",
+  "essence": "life force, kundalini",
+  "power": "instinct",
+  "action": "to survive",
+  "theme": "The body's wisdom. Sensual intelligence, vital current."
+ },
+ {
+  "name": "White World-Bridger",
+  "essence": "opportunity, letting go",
+  "power": "equalise",
+  "action": "to surrender",
+  "theme": "The threshold. Worlds end and begin in your hands."
+ },
+ {
+  "name": "Blue Hand",
+  "essence": "knowing, accomplishment",
+  "power": "healing",
+  "action": "to know",
+  "theme": "Skilled knowing. The hand that mends, makes, completes."
+ },
+ {
+  "name": "Yellow Star",
+  "essence": "harmony, beauty",
+  "power": "elegance",
+  "action": "to beautify",
+  "theme": "The 8-pointed star. Art, harmony, deliberate elegance."
+ },
+ {
+  "name": "Red Moon",
+  "essence": "universal water",
+  "power": "purify",
+  "action": "to flow",
+  "theme": "The body of remembering. Tides of feeling, deep cleansing."
+ },
+ {
+  "name": "White Dog",
+  "essence": "loyalty, heart",
+  "power": "love",
+  "action": "to guide",
+  "theme": "Faithful guide between worlds. Heart-knowledge, unconditional love."
+ },
+ {
+  "name": "Blue Monkey",
+  "essence": "playful magic",
+  "power": "illusion",
+  "action": "to play",
+  "theme": "The trickster artist. Sacred play that reveals the unreal."
+ },
+ {
+  "name": "Yellow Human",
+  "essence": "free will, wisdom",
+  "power": "influence",
+  "action": "to choose",
+  "theme": "The wisdom road. Conscious choice, the gift of the human."
+ },
+ {
+  "name": "Red Skywalker",
+  "essence": "exploration, prophecy",
+  "power": "wakefulness",
+  "action": "to explore",
+  "theme": "The pillar between earth and sky. Pioneer of new spaces."
+ },
+ {
+  "name": "White Wizard",
+  "essence": "timelessness, magic",
+  "power": "enchantment",
+  "action": "to enchant",
+  "theme": "The receptive shaman. Stillness deeper than thought."
+ },
+ {
+  "name": "Blue Eagle",
+  "essence": "vision, mind",
+  "power": "create",
+  "action": "to envision",
+  "theme": "The high view. Pattern across vast horizons."
+ },
+ {
+  "name": "Yellow Warrior",
+  "essence": "intelligence, courage",
+  "power": "questioning",
+  "action": "to question",
+  "theme": "Fearless inquiry. The brave mind that walks through fear."
+ },
+ {
+  "name": "Red Earth",
+  "essence": "evolution, synchronicity",
+  "power": "navigation",
+  "action": "to evolve",
+  "theme": "The living planet. Synchronistic guidance, evolutionary pulse."
+ },
+ {
+  "name": "White Mirror",
+  "essence": "endlessness, reflection",
+  "power": "discernment",
+  "action": "to reflect",
+  "theme": "The flawless mirror. What is, exactly as it is."
+ },
+ {
+  "name": "Blue Storm",
+  "essence": "transformation, catalysis",
+  "power": "self-generation",
+  "action": "to catalyse",
+  "theme": "The cleansing storm. Friction that births the new."
+ },
+ {
+  "name": "Yellow Sun",
+  "essence": "enlightenment, life",
+  "power": "ascend",
+  "action": "to enlighten",
+  "theme": "The completed flame. Source-light, full presence."
+ }
+]

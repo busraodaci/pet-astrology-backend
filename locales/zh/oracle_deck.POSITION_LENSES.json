@@ -1,0 +1,74 @@
+{
+ "past": {
+  "lens": "正在被释放的事物",
+  "voice": "{tone_name}{seal_name}一直守护着你此刻正在告别的事物。",
+  "verb_phase": "已完成了它的使命",
+  "invitation": "感谢它给予你的一切。不带悲伤地放手。"
+ },
+ "present": {
+  "lens": "能量此刻栖居之处",
+  "voice": "{tone_name}{seal_name}今天在你之内鲜活跃动。",
+  "verb_phase": "此刻正流经你",
+  "invitation": "与这张牌此刻提出的问题静静相处。"
+ },
+ "future": {
+  "lens": "正在靠近的事物",
+  "voice": "{tone_name}{seal_name}是正朝你而来的礼物。",
+  "verb_phase": "正在途中",
+  "invitation": "准备好以好奇而非控制去迎接它。"
+ },
+ "east": {
+  "lens": "正在诞生的事物",
+  "voice": "从东方——开端的殿堂——{tone_name}{seal_name}宣告它的到来。",
+  "verb_phase": "是正被点燃的火花",
+  "invitation": "在形状尚未明朗之前就开始。"
+ },
+ "north": {
+  "lens": "正在学习的事物",
+  "voice": "从北方——清明的殿堂——{tone_name}{seal_name}带来它的功课。",
+  "verb_phase": "是正在你身边成形的教导",
+  "invitation": "放慢脚步，好接住那想被知晓的。"
+ },
+ "west": {
+  "lens": "正在被焚尽的事物",
+  "voice": "从西方——内在炼金的殿堂——{tone_name}{seal_name}伫立在门槛上。",
+  "verb_phase": "是净化的火焰",
+  "invitation": "让正在结束的结束。形式回归它的本源。"
+ },
+ "south": {
+  "lens": "正在被给予的事物",
+  "voice": "从南方——奉献的殿堂——{tone_name}{seal_name}是你此刻结出的果实。",
+  "verb_phase": "是你被邀请献出的东西",
+  "invitation": "在你自己还需要它之前，就把这份礼物分享出去。"
+ },
+ "centre": {
+  "lens": "问题的核心",
+  "voice": "在牌阵的中心，{tone_name}{seal_name}守着你所问之事的核心。",
+  "verb_phase": "是其他牌围绕旋转的静止轴心",
+  "invitation": "若其他任何一张牌触动了你，就回到这张牌。它是问题给自己的答案。"
+ },
+ "self": {
+  "lens": "你带来的能量",
+  "voice": "{tone_name}{seal_name}是你正在散发的频率。",
+  "verb_phase": "是你送入场域的东西",
+  "invitation": "留意此刻你身上最响亮的那一部分——那正是别人最先遇见的你。"
+ },
+ "other": {
+  "lens": "迎面而来的能量",
+  "voice": "{tone_name}{seal_name}是出现在你对面的事物。",
+  "verb_phase": "是正迎上你目光的东西",
+  "invitation": "聆听对方没说出口的话。"
+ },
+ "bond": {
+  "lens": "你们之间的场域",
+  "voice": "在你们两人之间，{tone_name}{seal_name}形成了第三种存在。",
+  "verb_phase": "是你们共同编织的能量",
+  "invitation": "照料这个场域。它会成为什么，你们两人都有责任。"
+ },
+ "card": {
+  "lens": "牌给出的答案",
+  "voice": "{tone_name}{seal_name}是牌组为此刻给出的牌。",
+  "verb_phase": "是此刻正在说话的能量",
+  "invitation": "与所到来的静静相处。牌组会回应你所问之事。"
+ }
+}

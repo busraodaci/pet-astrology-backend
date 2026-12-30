@@ -1,0 +1,254 @@
+[
+ {
+  "face": "The Pioneer",
+  "theme": "The first spark — pure beginning. Where most people hesitate, the Pioneer steps forward with a courage that is innocent rather than calculated. They are at home with the unknown and uncomfortable with the well-trodden.",
+  "shadow": "Acts before listening; mistakes impulse for truth.",
+  "gift": "Initiates what no one else dares to begin.",
+  "pet_resonance": "Pets sharing this decan often arrive in a person's life precisely when courage is needed. They will literally lead — into rooms, onto paths, toward strangers."
+ },
+ {
+  "face": "The Champion",
+  "theme": "Confident expression of will. The Pioneer's spark grown into a flame that warms others. Natural performers, leaders, athletes — people whose presence makes a room sit up. They radiate self-trust.",
+  "shadow": "Mistakes audience for affirmation; performance over presence.",
+  "gift": "Embodies the courage others are still finding.",
+  "pet_resonance": "These pets are showy — proud walkers, dramatic stretchers, the ones that pose. They teach their humans to take up space."
+ },
+ {
+  "face": "The Lover-Warrior",
+  "theme": "Where Mars meets Venus. Fierce in love, tender in battle. The Lover-Warrior fights for what they care about and brings warmth into hard things. Passionate, sensual, protective.",
+  "shadow": "Confuses intensity with intimacy; collateral damage in the name of love.",
+  "gift": "Loves with the whole body; protects without conditions.",
+  "pet_resonance": "Fierce loyalty paired with deep affection. Rescuers and snugglers in one."
+ },
+ {
+  "face": "The Builder",
+  "theme": "Patient, methodical, embodied. The Builder makes things last — homes, gardens, friendships, careers. They trust slow time. Where others rush, they shape stone.",
+  "shadow": "Stubborn against necessary change; mistakes inertia for stability.",
+  "gift": "Creates what outlasts them.",
+  "pet_resonance": "The pet that claims one specific spot and makes it sacred."
+ },
+ {
+  "face": "The Cultivator",
+  "theme": "Tending what the Builder began. The Cultivator nurtures, prunes, feeds — they read what each thing needs and give it. Often deeply connected to plants, food, animals, the body.",
+  "shadow": "Over-tends; loves a thing into smothering.",
+  "gift": "Grows people, projects, and creatures into their fullness.",
+  "pet_resonance": "These pets bloom under attention — and visibly wilt without it."
+ },
+ {
+  "face": "The Steward",
+  "theme": "The disciplined keeper. The Steward holds the lineage, the recipe, the inherited wisdom. They take responsibility for what was given to them and pass it on intact. Quiet authority.",
+  "shadow": "Hoards out of fear; refuses to release what is finished.",
+  "gift": "Transmits across generations; faithful to what matters.",
+  "pet_resonance": "Older souls. Pets who 'feel like' ancestors returning."
+ },
+ {
+  "face": "The Messenger",
+  "theme": "The bridge between worlds. The Messenger carries information, words, signals — they see connections others miss and translate them. Witty, curious, in motion.",
+  "shadow": "Trades depth for breadth; never settles long enough to integrate.",
+  "gift": "Translates across languages — literal, emotional, cosmic.",
+  "pet_resonance": "Vocal, expressive pets. Cats that hold conversations; dogs that 'tell stories'."
+ },
+ {
+  "face": "The Twin",
+  "theme": "Embodiment of polarity. The Twin holds both sides — light and shadow, mind and feeling, inside and outside — without choosing. Comfortable with paradox; suspicious of forced clarity.",
+  "shadow": "Splits; presents one face to one person, another to another.",
+  "gift": "Sees through false dichotomies; bridges what others polarise.",
+  "pet_resonance": "Pets with two distinct moods or 'modes'. Often paired companions."
+ },
+ {
+  "face": "The Witness",
+  "theme": "The neutral observer. The Witness sees without taking sides, names without judging. A natural listener, journalist, therapist. Their attention itself is a gift.",
+  "shadow": "Observes from a safe distance; avoids being seen back.",
+  "gift": "Attention so clear that others find themselves in its mirror.",
+  "pet_resonance": "The pet who watches. The one whose gaze undoes you."
+ },
+ {
+  "face": "The Mother",
+  "theme": "Primal nourishment. The Mother feeds — bodies, hearts, projects. They make safety, hold space, remember everyone's birthday. The original sanctuary.",
+  "shadow": "Gives until empty; expects gratitude as currency.",
+  "gift": "Creates the safety in which other beings can become themselves.",
+  "pet_resonance": "Pets who 'mother' their humans — bringing offerings, keeping watch, offering comfort."
+ },
+ {
+  "face": "The Vessel",
+  "theme": "Container of feeling. The Vessel holds emotion — their own and others' — without spilling. They are the friend others come to in crisis, the room where things get processed.",
+  "shadow": "Holds too much; becomes a sponge that never wrings out.",
+  "gift": "Transmutes others' pain by simply containing it.",
+  "pet_resonance": "Sensitive pets; absorb their human's mood like weather."
+ },
+ {
+  "face": "The Tide",
+  "theme": "The rhythm of feeling. The Tide moves in cycles — coming close, drawing back, returning. Their inner weather is honest, never manufactured. They teach others the wisdom of cycles.",
+  "shadow": "Mistakes mood for personality; rides waves into spirals.",
+  "gift": "Lives by inner rhythm rather than outer schedule.",
+  "pet_resonance": "Pets with strong daily/seasonal rhythms. The ones who teach you nap time."
+ },
+ {
+  "face": "The Sovereign",
+  "theme": "Self-rule. The Sovereign answers only to their own inner authority. Not arrogant — actually responsible. They know what they're for and live accordingly. Magnetic without effort.",
+  "shadow": "Mistakes control for sovereignty; rules where they should witness.",
+  "gift": "Embodies authority that doesn't need to be granted.",
+  "pet_resonance": "Pets who choose their human, not the other way around."
+ },
+ {
+  "face": "The Radiant",
+  "theme": "Generous shine. The Radiant lights up rooms because they don't hold back. Their joy is contagious. They give credit easily, share spotlight, lift others into their own warmth.",
+  "shadow": "Performs warmth instead of feeling it; runs on validation.",
+  "gift": "Permission for others to also shine.",
+  "pet_resonance": "The pet everyone meets at parties. Charisma in fur."
+ },
+ {
+  "face": "The Player",
+  "theme": "Sacred play. The Player remembers the game. They make creative fire from anything — boredom, grief, joy, problems. Imagination as native medium.",
+  "shadow": "Avoids depth via constant performance; tires others out.",
+  "gift": "Reminds the world that joy is not optional.",
+  "pet_resonance": "The puppy that never quite grew up. Toys, zoomies, mischief."
+ },
+ {
+  "face": "The Analyst",
+  "theme": "Precision attention. The Analyst notices what most miss — patterns, details, small wrongs and small rights. Often quietly behind the scenes making things actually work.",
+  "shadow": "Critical for criticism's sake; sees flaws faster than gifts.",
+  "gift": "Attention that finds the fix before the breakage.",
+  "pet_resonance": "Pets who notice EVERYTHING — every change in routine, every new smell."
+ },
+ {
+  "face": "The Healer",
+  "theme": "Loving attention to the small daily things. The Healer mends — homes, habits, friendships, broken systems. They believe in the small daily act and the long arc of repair.",
+  "shadow": "Identifies as savior; needs the broken to feel useful.",
+  "gift": "Restores what others have written off.",
+  "pet_resonance": "Pets drawn to caregivers; comfort animals; the pets that 'know'."
+ },
+ {
+  "face": "The Seer",
+  "theme": "Pattern recognition at its most refined. The Seer reads the field — social, energetic, systemic — and names what's actually happening. Not psychic, just unusually accurate.",
+  "shadow": "Sees so clearly they isolate; loneliness of the analytical mind.",
+  "gift": "Tells the truth that everyone already half-felt.",
+  "pet_resonance": "Pets who 'know things' — alert to visitors, weather, the mood of the house."
+ },
+ {
+  "face": "The Diplomat",
+  "theme": "Smoothing the divide. The Diplomat reads the room and finds the words that let opposing parties hear each other. Charm in service of actual connection.",
+  "shadow": "Avoids conflict to the point of betraying their own truth.",
+  "gift": "Builds bridges where others see only walls.",
+  "pet_resonance": "Peace-keeper pets. Mediates between household members."
+ },
+ {
+  "face": "The Mirror",
+  "theme": "Reflection of the other. The Mirror shows people who they actually are — sometimes accidentally, sometimes deliberately. Relationships are their primary classroom.",
+  "shadow": "Becomes whoever they're with; loses the original self.",
+  "gift": "In their presence, others meet themselves more fully.",
+  "pet_resonance": "Pets who reflect their owner's mood with uncanny precision."
+ },
+ {
+  "face": "The Mediator",
+  "theme": "Wider truth. The Mediator zooms out until both sides are visible from above — and the conflict reveals itself as a smaller version of a bigger pattern. Wise without preaching.",
+  "shadow": "Gives the right answer to questions no one asked.",
+  "gift": "Holds the whole picture.",
+  "pet_resonance": "Calm in chaos. The pet that lowers the temperature of a room."
+ },
+ {
+  "face": "The Diver",
+  "theme": "The descent into depth. The Diver does not stop at surface; they follow the question down. Comfortable with shadow, secrets, the uncomfortable real.",
+  "shadow": "Mistakes intensity for truth; addicted to the depths.",
+  "gift": "Brings back from the bottom what others won't fetch.",
+  "pet_resonance": "Pets who hold their humans' grief. Often arrive in dark seasons."
+ },
+ {
+  "face": "The Alchemist",
+  "theme": "Transformation as native medium. The Alchemist turns one thing into another — pain into art, anger into action, grief into wisdom. Their suffering is rarely wasted.",
+  "shadow": "Romanticizes suffering; mistakes pain for meaning.",
+  "gift": "Models that change is possible at any depth.",
+  "pet_resonance": "Pets adopted from rescue or hardship who become beacons."
+ },
+ {
+  "face": "The Phoenix",
+  "theme": "Endings and renewals. The Phoenix has let go many times in one life — of old selves, old loves, old certainties. Each ending made them more themselves. They no longer fear endings.",
+  "shadow": "Burns bridges as ritual; keeps starting over.",
+  "gift": "Lives proof that endings are doorways.",
+  "pet_resonance": "Pets who outlived a major chapter and witnessed the rebirth."
+ },
+ {
+  "face": "The Archer",
+  "theme": "Aimed wisdom. The Archer's questions are always pointed — they ask what no one else dares, and the question itself moves things. Curious without being shallow.",
+  "shadow": "Aims and forgets to follow through; loves the question, not the work.",
+  "gift": "The right question at the right time.",
+  "pet_resonance": "Pets who pull at the leash, eager toward horizons."
+ },
+ {
+  "face": "The Pilgrim",
+  "theme": "Journey of meaning. The Pilgrim seeks — across cultures, books, teachers, mountains. They believe truth is found by going. Often moves countries, traditions, identities.",
+  "shadow": "Always going; never arrives; mistakes restlessness for path.",
+  "gift": "Returns from the journey changed and useful to others.",
+  "pet_resonance": "The road-trip pet. Adapts anywhere."
+ },
+ {
+  "face": "The Teacher",
+  "theme": "Disciplined truth. The Teacher has done the journey and now transmits. Not a guru — a guide. They explain hard things without making them easy.",
+  "shadow": "Teaches when listening would serve better; certainty becomes prison.",
+  "gift": "Their words land because their lives back them up.",
+  "pet_resonance": "Old-soul pets. Ones who 'school' their humans."
+ },
+ {
+  "face": "The Architect",
+  "theme": "Vision into form. The Architect designs — buildings, businesses, lives, futures. They think in decades. What looks like ambition is actually devotion to a long arc.",
+  "shadow": "Builds the wrong castle perfectly; forgets to check the foundation.",
+  "gift": "Realises what others only sketched.",
+  "pet_resonance": "The reliable pet. Predictable, steady, the foundation of routines."
+ },
+ {
+  "face": "The Mountain",
+  "theme": "Endurance. The Mountain stays. Through storms, seasons and changes. Their slowness is not laziness — it is geology. What they decide to be, they become permanently.",
+  "shadow": "Refuses to bend; turns to stone where flow was needed.",
+  "gift": "A presence others can lean on without warning.",
+  "pet_resonance": "The pet who survived everything and is still there."
+ },
+ {
+  "face": "The Elder",
+  "theme": "Sovereign wisdom earned the long way. The Elder has been broken, rebuilt, and broken again — and now offers what they know without needing it received. Authority without anxiety.",
+  "shadow": "Gatekeeper of what they paid for; refuses to let others find shortcuts.",
+  "gift": "Permission to age, fail, and rise again.",
+  "pet_resonance": "Senior pets. The ones whose silence teaches more than chatter could."
+ },
+ {
+  "face": "The Visionary",
+  "theme": "Beauty of the new. The Visionary sees what is possible long before it is plausible. Dismissed in their time, vindicated later. They tune into a frequency most aren't picking up yet.",
+  "shadow": "Lives in the future at the cost of the present; isolates.",
+  "gift": "Pulls forward what was waiting to arrive.",
+  "pet_resonance": "Quirky pets. Unusual breeds, eccentric behaviors, unique souls."
+ },
+ {
+  "face": "The Liberator",
+  "theme": "Breaking patterns. The Liberator notices the unspoken cage and names it. Not rebellion — clear seeing. They free others by refusing to participate in what is unjust.",
+  "shadow": "Breaks things and walks away; mistakes disruption for liberation.",
+  "gift": "Permission for others to also leave the cage.",
+  "pet_resonance": "Independent pets. Ones who refuse to be 'trained' but train you."
+ },
+ {
+  "face": "The Oracle",
+  "theme": "Collective dream. The Oracle picks up what the group is feeling before the group does. They speak for the unconscious of the room. Often artists, healers, or mystics.",
+  "shadow": "Channels constantly; can't tell their own thoughts from the room's.",
+  "gift": "Says the thing that lets the field shift.",
+  "pet_resonance": "Pets who 'know' before things happen — visitors, storms, a change in the mood of the house."
+ },
+ {
+  "face": "The Mystic",
+  "theme": "Disciplined surrender. The Mystic dissolves the small self in service of something larger. Prayer, art, devotion, deep presence. Their depth is not chaos — it is practice.",
+  "shadow": "Dissolves into others; loses the boundary that protects the gift.",
+  "gift": "Touches the sacred and makes it ordinary.",
+  "pet_resonance": "Pets who feel like beings of light. Quiet, devotional, soothing."
+ },
+ {
+  "face": "The Compassionate",
+  "theme": "Ocean of feeling. The Compassionate holds everyone's pain in their own body and somehow does not break. They love what is hard to love. Their tenderness is a force.",
+  "shadow": "Drowns in others' pain; mistakes empathy for action.",
+  "gift": "Holds the unholdable.",
+  "pet_resonance": "Pets who comfort the inconsolable. Therapy animals incarnate."
+ },
+ {
+  "face": "The Dreamer",
+  "theme": "Passionate vision. The Dreamer brings back from sleep, trance, imagination what is needed in the world. They carry dreams literally — for themselves, for others, for the collective.",
+  "shadow": "Lives in dreams instead of building them; habitual escape.",
+  "gift": "Plants seeds in the soil of imagination.",
+  "pet_resonance": "Sleepy, soft pets. The ones whose dreams seem to spill out."
+ }
+]

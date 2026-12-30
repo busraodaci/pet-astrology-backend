@@ -1,0 +1,9 @@
+# Allowed phrases for test_content_policy.py — one Python regex per line,
+# matched (case-insensitive) against the sentence that contains a flagged
+# term. Keep this list SHORT: every line is a deliberate exception.
+#
+# Disclaimers that point people to real professionals are the right tone:
+not (a substitute for |a replacement for )?(professional |medical |veterinary )+(advice|care|diagnosis)
+(talk to|ask|consult) (your|a) (vet|veterinarian|doctor)
+# Identifier-like strings that are never shown as prose:
+^[a-z_]+$

@@ -1,0 +1,1663 @@
+{
+ "Sun": {
+  "Aries": {
+   "title": "Koç Burcunda Güneş",
+   "text": "Kimliğin saf bir başlatma enerjisiyle ifade bulur. Bir şeyleri başlatırken parlarsın — ilk adımı atan, ilk konuşan, ilk riski alan sensin. Büyüme alanın, gerektiğinde kalmayı da öğrenmek.",
+   "keywords": [
+    "öncü",
+    "cesaret",
+    "dolaysızlık",
+    "girişimci"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Güneş",
+   "text": "Kimliğin bedende, duyularda ve kalıcı olanda kök salar. Yavaş ve sağlam inşa ettiğinde parlarsın — bahçeler, sesler, yuvalar, güven veren bir varlık. Senin olan sana yetsin; acele ettirilmeyi reddetmen de armağanının bir parçası.",
+   "keywords": [
+    "bedensel",
+    "sabırlı",
+    "duyusal",
+    "güvenilir"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Güneş",
+   "text": "Kimliğin merak ve sohbetten örülür. Çevikliğinle parlarsın — dünyalar arasında tercümanlık ederek, birden çok gerçeği aynı anda taşıyarak, başka türlü asla karşılaşmayacak insanları buluşturarak. Asıl iş, genişliğin yanında derinliği de seçmek.",
+   "keywords": [
+    "meraklı",
+    "konuşkan",
+    "çok yönlü",
+    "bağ kurucu"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Güneş",
+   "text": "Kimliğin aidiyet, hafıza ve şefkat etrafında şekillenir. İnsanlara kendilerini güvende hissettirdiğinde parlarsın — kurduğun yuvayla, pişirdiğin yemekle, herkesin doğum gününü hatırlayışınla. Koruyucu kabuğun altında narin bir öz saklıdır.",
+   "keywords": [
+    "besleyici",
+    "sezgisel",
+    "koruyucu",
+    "duygusal"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Güneş",
+   "text": "Kimliğin sıcak bir ışıltı olarak ifade bulur. Görüldüğünde ve başkalarına da cömertçe görüldüklerini hissettirdiğinde parlarsın. Asıl iş, ışığının alkıştan değil, içinden gelmesine izin vermek.",
+   "keywords": [
+    "ışıltılı",
+    "cömert",
+    "yaratıcı",
+    "asil"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Güneş",
+   "text": "Kimliğin hizmet ve titizlikle incelir. İyi yapılmış küçük gündelik işlerde parlarsın — tam zamanında ulaşan e-posta, özenle beslenen beden. Büyüme alanın, kusursuz olmayı beklemeden sevilmeye izin vermek.",
+   "keywords": [
+    "adanmış",
+    "titiz",
+    "alçakgönüllü",
+    "faydalı"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Güneş",
+   "text": "Kimliğin insanlar arasındaki alanda biçimlenir. Zarafetle, adaletle ve iki tarafı birden kucaklayabilme yeteneğinle parlarsın. Asıl iş, yalnızken de bir benliğe sahip olmak — ortamın havasını okumadan önce kendi tercihini seçmek.",
+   "keywords": [
+    "diplomatik",
+    "estetik",
+    "adil",
+    "ilişkisel"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Güneş",
+   "text": "Kimliğin derinlik ve dönüşümle dövülür. Çoğu insanın bakışını kaçırdığı yerde parlarsın — tabular, yoğunluklar, şeylerin görünmeyen karanlık yüzü. Güç, neyi bırakacağını öğrenmekten gelir; sadakat senin kutsal bağındır.",
+   "keywords": [
+    "yoğun",
+    "keskin algılı",
+    "dönüştürücü",
+    "sadık"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Güneş",
+   "text": "Kimliğin anlama ve ufka yönelir. Yolculuklarla parlarsın — fiziksel, zihinsel, ruhsal — ve ardından gelen hakikati dile getirişinle. Asıl iş, durmadan ilerlemek yerine yaşadıklarını sindirecek kadar uzun kalmak.",
+   "keywords": [
+    "arayışçı",
+    "dürüst",
+    "geniş ufuklu",
+    "felsefi"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Güneş",
+   "text": "Kimliğin uzun soluklu emeklerle inşa edilir. Sabırla kurduğun şeylerle parlarsın — kariyerler, aileler, yaşatılmaya değer gelenekler. Büyüme alanın, neşenin ve şefkatin de bu yapının bir parçası olmasına izin vermek.",
+   "keywords": [
+    "disiplinli",
+    "hırslı",
+    "istikrarlı",
+    "sorumlu"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Güneş",
+   "text": "Kimliğin vizyon ve toplum etrafında örgütlenir. Henüz var olmayanı görüp onu ileriye çektiğinde parlarsın — bazen zamanının ötesinde. Asıl iş, daha büyük bütüne hizmet ederken kendi kalbinle bağını koparmamak.",
+   "keywords": [
+    "vizyoner",
+    "insancıl",
+    "bağımsız",
+    "yenilikçi"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Güneş",
+   "text": "Kimliğin daha büyük bir denizde çözülür — ve yine de bir şekilde kendisi olarak kalır. Şefkatle, sanatla ve başkalarını bütünüyle hissetmeni sağlayan geçirgenliğinle parlarsın. Asıl iş, var olmayı sürdürecek kadar sağlam bir sınır korumak.",
+   "keywords": [
+    "şefkatli",
+    "hayal gücü zengin",
+    "ruhani",
+    "geçirgen"
+   ]
+  }
+ },
+ "Moon": {
+  "Aries": {
+   "title": "Koç Burcunda Ay",
+   "text": "Duyguları hızlı yaşar, onları eylemle işlersin. Duygusal güvenliğin hareket edebilmekten gelir; duygularla baş başa oturabilmek sonradan öğrenilen bir beceridir. Armağanın: başkalarını şaşırtan bir cesaret ve darbelerden çabucak toparlanma.",
+   "keywords": [
+    "dürtüsel duygular",
+    "çabuk öfkelenen, çabuk affeden",
+    "özerklik ihtiyacı"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Ay",
+   "text": "Kendini en güvende bedeninde hissedersin — karnın tok, için sıcak, tanıdığın bir yerdeyken. İstikrar senin için lüks değil, ihtiyaç. Gölge yanın: değişim, kişisel olmadığında bile kişiselmiş gibi gelir.",
+   "keywords": [
+    "ayakları yere basan",
+    "sadık",
+    "konfor arayan",
+    "zor değişen"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Ay",
+   "text": "Duygularını konuşarak işlersin; bazen ne hissettiğini bilmeden önce. İçinde aynı anda birden çok duygusal akıntı yaşar; bu hafiflik değil, yalnızca hareketli bir iç dünya. Okumak ve yazmak senin için duygusal öz bakımdır.",
+   "keywords": [
+    "sözle hisseden",
+    "meraklı",
+    "çeşitlilik ihtiyacı",
+    "konuşarak düşünen"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Ay",
+   "text": "Ay kendi burcunda. Duyguların gelgit gibidir — güçlü, tekrar eden, derinden hatırlanan. Başkalarının duygularını kolayca taşırsın; ömür boyu süren işin, hangi duyguların sana ait olduğunu, hangilerini başkalarından emdiğini ayırt etmek.",
+   "keywords": [
+    "empatik",
+    "gelgitli",
+    "anılarla dolu",
+    "besleyici"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Ay",
+   "text": "Sıcak, dramatik ve cömertçe hissedersin. Duygusal güvenliğin görülmekten ve açık açık sevilmekten gelir. Gölge yanın: onay ihtiyacı, derinde gerçekten ne hissettiğini gizleyebilir.",
+   "keywords": [
+    "sıcak kalpli",
+    "sadık",
+    "takdir ihtiyacı",
+    "oyunbaz"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Ay",
+   "text": "Çözümleyerek hissedersin — duygular çözülmesi gereken sorulara dönüşür. Güvenlik, düzenden ve işe yarar olmaktan gelir. Büyüme alanın: duyguların her zaman düzeltilmeye ihtiyacı yoktur; bazen yalnızca eşlik edilmeyi beklerler.",
+   "keywords": [
+    "çözümleyici kalp",
+    "kendini geliştiren",
+    "hizmete yönelik",
+    "alçakgönüllü"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Ay",
+   "text": "İç havan, bulunduğun ortama göre değişir. Çatışma kötü hava gibi, uyum ise yuva gibi gelir. Asıl iş, memnun etmeye çalıştığın insanlardan ayrı, sana ait bir duygusal hayatın olması.",
+   "keywords": [
+    "ilişkisel",
+    "barış arayan",
+    "adil",
+    "insanlara duyarlı"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Ay",
+   "text": "Derinden hissedersin ve sığ sularla vakit kaybetmezsin. Duygusal yoğunluk senin doğal ortamın — başkaları seni fazla bulabilir, ama sen isabetlisin. Güven kutsaldır ve yavaş gelir.",
+   "keywords": [
+    "yoğun",
+    "sadık",
+    "ketum",
+    "dönüştürücü"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Ay",
+   "text": "Duygusal olarak dolaşabileceğin bir alana ihtiyacın var. Duyguların hareketle, öğrenmeyle, büyük resmin anlamıyla dengelenir. Gölge yanın: rahatsızlık, biraz fazla sık “Sadece biraz yolculuğa çıkmam lazım” kılığına bürünür.",
+   "keywords": [
+    "huzursuz kalp",
+    "felsefi",
+    "özgürlüğüne düşkün",
+    "dürüst"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Ay",
+   "text": "Görev ve düzen üzerinden hissedersin. Duygular gerçektir ama dümende onlar yoktur — yetkinlik senin güvenlik battaniyendir. Ömür boyu süren işin, yalnızca bakım veren olmak değil, kendine de bakılmasına izin vermek.",
+   "keywords": [
+    "ölçülü",
+    "sorumlu",
+    "kendine yeten",
+    "sadık"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Ay",
+   "text": "Duygularını bir adım geriden, uzaktan gözlemleyerek yaşarsın. Bu soğukluk değil — zamanla armağana dönüşmüş bir hayatta kalma uyumu. Büyüme alanın: duyguları yalnızca anlamakla kalmayıp onların karmaşasının içinde olmana izin vermek.",
+   "keywords": [
+    "mesafeli",
+    "insancıl",
+    "sıra dışı",
+    "nesnel"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Ay",
+   "text": "Her şeyi hissedersin — kendi duygularını, onlarınkini, odanın ve gezegenin duygusunu. Sınırlar hazır verilmez, öğrenilen bir beceridir. Armağanın: dokunduğunu iyileştirebilen bir duygusal zekâ.",
+   "keywords": [
+    "empatik",
+    "hayal gücü zengin",
+    "ruhani",
+    "sınırları geçirgen"
+   ]
+  }
+ },
+ "Mercury": {
+  "Aries": {
+   "title": "Koç Burcunda Merkür",
+   "text": "Hızlı düşünür, önce sen konuşursun. Dolaysız, bazen sert, ama her zaman canlı. Gölge yanın: dinlemeden konuşmak; armağanın: kısır döngüye girmiş sohbetleri tek bir net cümleyle yarıp geçmek.",
+   "keywords": [
+    "dolaysız",
+    "hızlı",
+    "kararlı",
+    "öncü zihin"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Merkür",
+   "text": "Yavaş ve bilinçli düşünürsün; bir yere vardığında orada kalırsın. Sözcükler söylenmeden önce tartılır. Başkaları buradaki derinliği küçümser — küçümsememeliler.",
+   "keywords": [
+    "tartarak düşünen",
+    "pratik",
+    "istikrarlı",
+    "duyularıyla düşünen"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Merkür",
+   "text": "Merkür kendi burcunda. Zihnin bağlantı kurmak üzere donatılmıştır — konular, diller ve disiplinler arasında örüntüler görür. Büyüme alanın: bir şeyi tam anlamıyla bilecek kadar uzun süre onunla kalmak.",
+   "keywords": [
+    "çok yönlü",
+    "esprili",
+    "meraklı",
+    "konuşkan"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Merkür",
+   "text": "Hissederek düşünürsün. Hafıza düşünceni biçimlendirir; konuşmaları kelimesi kelimesine hatırlarsın. İletişimin samimi, imgelerle dolu ve çoğu zaman bir hikâye gibi anlatılır.",
+   "keywords": [
+    "sezgisel düşünür",
+    "duygusal",
+    "imge yüklü",
+    "hikâye anlatıcısı"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Merkür",
+   "text": "Üslupla ve sıcaklıkla düşünürsün. Fikirlerin dramatik, hikâyeli, adeta sahnelenmiştir — küçük açıklamaların bile bir biçimi vardır. Gölge yanın: hedefi aşan kesinlik; armağanın: dinleyene kendisine özel hitap ediliyormuş hissi vermek.",
+   "keywords": [
+    "dışavurumcu",
+    "yaratıcı",
+    "kendinden emin",
+    "sahne insanı"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Merkür",
+   "text": "Merkür kendi burcunda. Kesinlik doğanda var — zihnin kusurları başkaları fark etmeden görür ve düzeltir. Büyüme alanın: doğru olan cümle uğruna kusursuz cümlenin söylenmeden kalmasına izin vermek.",
+   "keywords": [
+    "kesin",
+    "çözümleyici",
+    "ayırt edici",
+    "dile özenli"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Merkür",
+   "text": "Çiftler ve dengeler hâlinde düşünürsün — her görüşün bir karşıtı, her argümanın bir aynası vardır. Doğal olarak diplomatiksin. Asıl iş, gerçekten önemli olduğunda bir taraf seçebilmek.",
+   "keywords": [
+    "diplomatik",
+    "adil düşünen",
+    "uyumlaştırıcı",
+    "iki yönlü"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Merkür",
+   "text": "Alt akıntılarla düşünürsün — söyleneni, söylenmeyenin ışığında okursun. Araştırıcı, nüfuz eden, bazen ürkütücü. İncindiğinde sözcükler silaha dönüşmüş gibi gelir.",
+   "keywords": [
+    "araştırıcı",
+    "derin",
+    "sır saklayan",
+    "keskin"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Merkür",
+   "text": "Geniş manzaralar ve büyük kavisler hâlinde düşünürsün. Ayrıntı seni sıkar; anlam seni heyecanlandırır. Büyüme alanın: dipnotlar da önemlidir; hakikat panoramik olanda olduğu kadar kesin olanda da yaşar.",
+   "keywords": [
+    "felsefi",
+    "dürüst",
+    "vizyoner",
+    "büyük resme bakan"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Merkür",
+   "text": "Uzun zaman çizelgeleri ve somut adımlarla düşünürsün. Sözcükler araçtır — süs için değil, gerektiğinde kullanılır. Otorite sana doğal gelir, bazen fazla çabuk.",
+   "keywords": [
+    "stratejik",
+    "düzenli",
+    "pratik",
+    "otoriter"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Merkür",
+   "text": "Sistemlerle ve sistemler arasında düşünürsün. Fikirler hızlı gelir, çoğu zaman genel kabulün önünde. Gölge yanın: yanlış anlaşılacağından emin olmak; armağanın: geleceğin düşüncesini bugüne taşımak.",
+   "keywords": [
+    "sistemsel",
+    "yenilikçi",
+    "nesnel",
+    "zamanının ilerisinde"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Merkür",
+   "text": "İmgelerle, düşlerle ve çağrışım okyanuslarıyla düşünürsün. Mantıksal kanıtlar asıl meselenin dışında kalır gibi gelir. Asıl iş, sezdiklerini başkalarının izleyebileceği bir dile çevirmek.",
+   "keywords": [
+    "hayal gücü zengin",
+    "sezgisel",
+    "imgelerle düşünen",
+    "şiirsel"
+   ]
+  }
+ },
+ "Venus": {
+  "Aries": {
+   "title": "Koç Burcunda Venüs",
+   "text": "Dolaysızca, hevesle, bazen pervasızca seversin. Peşinden koşmak hazzın bir parçasıdır; karşılıklılık sonradan öğrenilir. Güzellik cesurdur — ana renkler, ilk öpücükler, keskin çizgiler.",
+   "keywords": [
+    "dolaysız aşk",
+    "tutkulu",
+    "kendiliğinden",
+    "aşkta öncü"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Venüs",
+   "text": "Venüs kendi burcunda. Duyularla sevmek — dokunuş, tat, varlık, ağır akan zaman. Sadıksın, çünkü gerçek yakınlığı kurmak yıllar alır. Güzellik: dokunsal, doğal, acelesiz.",
+   "keywords": [
+    "duyusal",
+    "sadık",
+    "sabırlı",
+    "köklü aşk"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Venüs",
+   "text": "Merak ve sohbet aracılığıyla seversin. Erotik organ zihindir; yastık sohbetleri ön sevişmedir. Büyüme alanın: derinlik ancak bir sonraki ilginç şeyi aramayı bıraktığında hayatta kalır.",
+   "keywords": [
+    "meraklı aşk",
+    "oyunbaz",
+    "iletişimci",
+    "zihinsel çekim"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Venüs",
+   "text": "Besleyerek seversin — doyurarak, sarılarak, hatırlayarak. Şefkat senin için seçenek değil, olmazsa olmazdır. Gölge yanın: ilgiyi kontrolle karıştırmak ya da artık aştığın birinin yanında fazla uzun kalmak.",
+   "keywords": [
+    "besleyici aşk",
+    "duygusal",
+    "yuva kuran",
+    "sadık"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Venüs",
+   "text": "Cömertçe seversin ve sevgini açıkça gösteren biri tarafından sevilmek istersin. Romantizm, en güzel anlamıyla tiyatrodur — jestler önemlidir. Güzellik: dramatik, sıcak, altın renkli, çekinmeyen.",
+   "keywords": [
+    "dramatik aşk",
+    "cömert",
+    "sadık",
+    "dışavurumcu"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Venüs",
+   "text": "Küçük özen eylemleriyle seversin — fark edilen ayrıntı, getirilen çay, hatırlanan bir tercih. Gölge yanın: eleştiri aşka sızar; armağanın: gürültüden çok daha uzun soluklu, sessiz bir bağlılık.",
+   "keywords": [
+    "adanmış",
+    "hizmetle seven",
+    "seçici",
+    "alçakgönüllü"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Venüs",
+   "text": "Venüs kendi burcunda. Sanat olarak ifade edilen aşk — zarafetle, ilgiyle, güzellikle biçimlenen ilişkiler. Asıl iş, barışı koruma isteğinden değil, kendi merkezinden sevmek.",
+   "keywords": [
+    "zarif aşk",
+    "uyumlaştırıcı",
+    "estetik",
+    "ortaklığa yönelik"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Venüs",
+   "text": "Ya derinlerden seversin ya hiç. Yoğunluk senin için seçenek değildir. Güven kutsaldır; ihanet kalıcıdır. Güzellik: karanlık, gizemli, canlı.",
+   "keywords": [
+    "yoğun aşk",
+    "sadık",
+    "dönüştürücü",
+    "ya hep ya hiç"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Venüs",
+   "text": "Sevdiğinin yanında özgürlüğünü de seversin — büyümeye devam etmene izin veren ilişkiyi. Uzak mesafeli, kültürler arası, felsefi aşklar sende yankı bulur. Büyüme alanın: kolay evre geçtikten sonra da kalabilmek.",
+   "keywords": [
+    "özgürlüğüne düşkün",
+    "maceracı",
+    "dürüst",
+    "geniş ufuklu"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Venüs",
+   "text": "Bağlılıkla ve uzun vadeye bakarak seversin. Aşkı ciddiye alırsın; ilk buluşmalar çoğu zaman birer iş görüşmesine benzer. Asıl iş, yapının içinde kendine yumuşaklık tanımak.",
+   "keywords": [
+    "bağlı",
+    "olgun aşk",
+    "sadık",
+    "başarı odaklı"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Venüs",
+   "text": "Önce dostlukla seversin — partnerlerin, sevgili olmadan önce yol arkadaşıdır. Alışılmadık bağlar, açık yapılar ve bağ kurmaya dair fikirler seni çeker. Asıl iş, yalnızca kavramda değil, sıcaklığın içinde de kalmak.",
+   "keywords": [
+    "dostluk temelli aşk",
+    "sıra dışı",
+    "insancıl",
+    "özgür"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Venüs",
+   "text": "Venüs yüceliminde. Mistik bir şekilde seversin — sevdiğin kişi aynı zamanda ilahi olana açılan bir kapıdır. Güzellik seni eritir. Gölge yanın: gerçek kişiyi gözden kaçıran idealleştirme; armağanın: dokunduğunu iyileştiren bir aşk.",
+   "keywords": [
+    "mistik aşk",
+    "şefkatli",
+    "romantik",
+    "sınırları geçirgen"
+   ]
+  }
+ },
+ "Mars": {
+  "Aries": {
+   "title": "Koç Burcunda Mars",
+   "text": "Mars kendi burcunda. Eylem doğanda var — önce harekete geçer, sonra sorarsın. Öfke temiz gelir ve çabuk dağılır. Büyüme alanın: önüne çıkan her savaşa girmek yerine savaşlarını seçmek.",
+   "keywords": [
+    "öncü eylem",
+    "dolaysız",
+    "cesur",
+    "hızlı"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Mars",
+   "text": "Yavaş hareket eder ve işi bitirirsin. Hızdan çok dayanıklılık. Öfken parlamaz, için için yanar — ama bir kez hedefe kilitlendi mi geri adım atmaz. Asıl iş, kendini hazır hissetmeden de başlayabilmek.",
+   "keywords": [
+    "dayanıklı",
+    "temkinli",
+    "inatçı",
+    "bedensel güç"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Mars",
+   "text": "Sözcüklerle eyleme geçersin. Kalem, tartışma, yerinde yapılmış bir telefon. Enerjin projeler arasında gezinir; tek birine bağlı kalmak senin disiplinindir. Sözlü atışmalar da senin için egzersiz sayılır.",
+   "keywords": [
+    "sözlü eylem",
+    "çevik",
+    "çok işi bir arada yürüten",
+    "ikna edici"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Mars",
+   "text": "Dolaylı yoldan hareket edersin — özenle, dolaylı etkiyle, sevdiklerini koruyarak. Öfken gözyaşı, geri çekilme ya da aileni hararetle savunma olarak ortaya çıkar. Asıl iş, istediğini açıkça istemek.",
+   "keywords": [
+    "koruyucu güç",
+    "dolaylı",
+    "azimli",
+    "duygusal savaşçı"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Mars",
+   "text": "Sahneye yaraşır bir güçle hareket edersin — ortada, sıcak, görmezden gelinmesi zor. Gurur çabanı besler; takdir dayanıklılığına yakıt olur. Gölge yanın: egoyu amaç sanmak; armağanın: bir odayı ısıtan liderlik.",
+   "keywords": [
+    "dramatik eylem",
+    "yaratıcı",
+    "sadık savaşçı",
+    "gururlu"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Mars",
+   "text": "Kesinlikle ve küçük ölçekte ustalıkla hareket edersin. Öfken eleştiri olarak gelir. Çaban sürekli, yöntemli ve mükemmeliyetçidir. Asıl iş, kusursuz olmadan da bitirebilmek.",
+   "keywords": [
+    "kesin eylem",
+    "hizmet odaklı",
+    "becerikli",
+    "seçici savaşçı"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Mars",
+   "text": "Adalet ve ortaklık adına harekete geçersin. Çatışma, sertleşmeden önce diplomatik bir hâl alır. Gölge yanın: doğrudan çatışma güvensiz geldiğinde pasif agresiflik; armağanın: bozulmuş sistemlere denge getirmek.",
+   "keywords": [
+    "adil mücadele",
+    "diplomatik eylem",
+    "ortaklık odaklı",
+    "dolaylı"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Mars",
+   "text": "Mars kendi burcunda (geleneksel yöneticilik). Yoğunlaşmış, dönüştürücü bir güçle hareket edersin. Derinde, ortaya çıktığında derine işleyen denetimli bir öfke vardır. Cinsellik, güç, dönüşüm — senin doğal alanın.",
+   "keywords": [
+    "yoğun eylem",
+    "stratejik",
+    "tutkulu",
+    "dönüştürücü güç"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Mars",
+   "text": "Anlamın peşinde harekete geçersin. Davalar, yolculuklar, inanca dayalı büyük projeler. Enerjin ufuklara doğru akar. Büyüme alanın: yeni bir yolculuğa başlamak yerine mevcut olanı tamamlamak.",
+   "keywords": [
+    "maceracı dürtü",
+    "dürüst",
+    "felsefi",
+    "geniş menzilli"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Mars",
+   "text": "Mars yüceliminde. Kusursuz disipline edilmiş eylem — uzun menzilli strateji, sabırlı uygulama, gözünü kırpmayan bir hırs. Öfke soğuk ve yöntemlidir. Asıl iş, plana insanlığı da dahil etmek.",
+   "keywords": [
+    "stratejik eylem",
+    "disiplinli",
+    "hırslı",
+    "dayanıklı"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Mars",
+   "text": "Toplum için ve adaletsiz yapılara karşı harekete geçersin. Reform senin mücadelendir. Öfken mesafeli, ilkeli ve çoğu zaman ani gelir. Asıl iş, tek bir davayla onu kazanacak kadar uzun süre kalmak.",
+   "keywords": [
+    "insancıl eylem",
+    "asi",
+    "ilkeli",
+    "yenilikçi"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Mars",
+   "text": "Hayal gücüyle ve dolaylı kanallardan harekete geçersin. Doğrudan yüzleşme sana kaba gelir; etrafından akıp geçmeyi tercih edersin. Gölge yanın: ruh hâli yüzünden ertelenen eylem; armağanın: tüm alanı değiştiren sanat ve şifa.",
+   "keywords": [
+    "hayalî eylem",
+    "şefkatli",
+    "yakalanması zor",
+    "sanatsal dürtü"
+   ]
+  }
+ },
+ "Jupiter": {
+  "Aries": {
+   "title": "Koç Burcunda Jüpiter",
+   "text": "Cesur girişimler ve risklerle büyürsün. İnancın, atlamayı göze aldığında genişler. Aşırılık pervasızlık olarak görünür, ama armağanın işleri başlatan bir coşkudur.",
+   "keywords": [
+    "öncü büyüme",
+    "cesur inanç",
+    "liderlik"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Jüpiter",
+   "text": "Dokunabildiklerinle büyürsün — bolluk, güzellik, yavaş birikim. İnancın maddi istikrardan gelir. Gölge yanın aşırılık ve inatçılık; armağanın cömert, bedende hissedilen bir bereket.",
+   "keywords": [
+    "bolluk",
+    "bedende kök salmış inanç",
+    "becerikli"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Jüpiter",
+   "text": "Öğrenerek ve sohbet ederek büyürsün. İnancın aynı anda birçok kanaldan genişler. Asıl iş derinlik — bilgelik, toplanmış bilgiden fazlasıdır.",
+   "keywords": [
+    "öğrenerek büyüme",
+    "konuşkan",
+    "çok bilgili"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Jüpiter",
+   "text": "Jüpiter yüceliminde. Derinden önemseyerek ve başkaları için güvenli alanlar yaratarak büyürsün. Aile, yuva ve soy, hayatının anlamını genişletir. Cömert, bazen taşan bir kalp.",
+   "keywords": [
+    "besleyerek büyüme",
+    "geniş yürek",
+    "bol şefkat"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Jüpiter",
+   "text": "Cömert bir kendini ifade etmeyle büyürsün. İnancın teatral bir tat taşır — hayat bir sahnedir ve sen spot ışığına güvenirsin. Gölge yanın: kibir; armağanın: başkalarını kendi ışıklarına çeken bir sıcaklık.",
+   "keywords": [
+    "cömert",
+    "yaratıcı büyüme",
+    "sıcak kalpli"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Jüpiter",
+   "text": "Hizmetle, çalışmayla ve gelişimle büyürsün. Anlam, küçük gündelik disiplinlerde yaşar. Asıl iş, büyüklüğe de yer açmak — hem faydalı hem de engin olabilirsin.",
+   "keywords": [
+    "hizmetle büyüme",
+    "seçici inanç",
+    "titiz"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Jüpiter",
+   "text": "İlişkiler ve güzellik yoluyla büyürsün. Ortaklık bir öğretmendir. İnancın, ötekiyle karşılaşmaktan doğar. Gölge yanın bağımlılık; armağanın birçok aynadan süzülen bilgelik.",
+   "keywords": [
+    "ilişkisel büyüme",
+    "diplomatik",
+    "estetik"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Jüpiter",
+   "text": "Derinlere dalışlar ve dönüşümlerle büyürsün. Anlam, şeylerin dibinde bulunur. İnancın yeniden doğuşlarla inşa edilir. Asıl iş güven — büyümenin yalnızca yoğunluktan değil, kolaylıktan da gelmesine izin vermek.",
+   "keywords": [
+    "dönüştürücü büyüme",
+    "derin inanç",
+    "araştırıcı"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Jüpiter",
+   "text": "Jüpiter kendi burcunda. Yolculuklar, felsefe ve hakikat arayışıyla büyürsün. Doğuştan iyimser, doğuştan öğretmensin. Büyüme alanın: hep daha fazlasına uzanmak yerine anda kalabilmek.",
+   "keywords": [
+    "arayışçı",
+    "felsefi büyüme",
+    "geniş vizyon"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Jüpiter",
+   "text": "Yapı, bağlılık ve sabırla büyürsün. İnanç, başarıyla kazanılır. Gölge yanın: anlamı başarıyla karıştırmak; armağanın: sağlam ve kalıcı başarılar.",
+   "keywords": [
+    "disiplinli büyüme",
+    "yapılandırılmış inanç",
+    "başarı"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Jüpiter",
+   "text": "Toplulukla, insani davalarla ve çığır açan fikirlerle büyürsün. İnancın, daha büyük bütüne hizmet ettikçe genişler. Geleceğe yönelik, bazen genel kabulün önünde.",
+   "keywords": [
+    "kolektif büyüme",
+    "yenilikçi inanç",
+    "insancıl"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Jüpiter",
+   "text": "Jüpiter kendi burcunda (geleneksel yöneticilik). Şefkat, sanat ve ruhsal pratikle büyürsün. İnancın, egonun sınırları çözüldükçe gelir. Mistik, şifacı, sanatçı.",
+   "keywords": [
+    "mistik büyüme",
+    "şefkatli inanç",
+    "hayal gücü zengin"
+   ]
+  }
+ },
+ "Saturn": {
+  "Aries": {
+   "title": "Koç Burcunda Satürn",
+   "text": "Cesarete uygulanan disiplin. Korkuya rağmen harekete geçmeyi, belirsizliğe rağmen başlamayı öğrenirsin. Kendinden şüphe ömür boyu süren rakibindir; ödül ise bütünlüktür.",
+   "keywords": [
+    "disiplinli cesaret",
+    "kendine hâkimiyet",
+    "sabırlı eylem"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Satürn",
+   "text": "Bedene ve kaynaklara uygulanan disiplin. Yavaş ve güvenli inşa edersin. Asıl iş, kurduğun şeyin kaygısızca tadını çıkarmana izin vermek.",
+   "keywords": [
+    "bedensel disiplin",
+    "sabırlı inşacı",
+    "kaynak ustalığı"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Satürn",
+   "text": "Düşünceye ve söze uygulanan disiplin. Titizlikle düşünmeyi, özenle yazmayı, sözcüklerini seçmeyi öğrenirsin. Gölge yanın aşırı düşünmek; armağanın başkalarının ödünç aldığı bir berraklık.",
+   "keywords": [
+    "disiplinli zihin",
+    "yapılandırılmış söz",
+    "titiz"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Satürn",
+   "text": "Duygulara ve aileye uygulanan disiplin. Kendi kendinin ebeveyni olarak büyümüş olabilirsin; asıl iş, şefkati kabul etmeyi öğrenmek. Zamanla başkalarının yaslandığı güvenli büyük olursun.",
+   "keywords": [
+    "duygusal yapı",
+    "kendi ebeveynliğini yapma",
+    "sadık"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Satürn",
+   "text": "Yaratıcılığa ve kendini ifadeye uygulanan disiplin. Işığını erken yaşta bastırmış, sonra bilinçli olarak yeniden inşa etmiş olabilirsin. Otorite varsayılmaz, kazanılır.",
+   "keywords": [
+    "disiplinli yaratıcılık",
+    "kazanılmış otorite",
+    "alçakgönüllülük"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Satürn",
+   "text": "Disiplinin kendisine uygulanan disiplin. Ayrıntıya bakan zihin, yapısal düşünceyle buluşur. Öz bakım, zanaat, pratik ustalık. Gölge yanın, mükemmeliyetçiliğin donup felce dönüşmesi.",
+   "keywords": [
+    "titiz ustalık",
+    "becerikli hizmet",
+    "pratik"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Satürn",
+   "text": "Satürn yüceliminde. İlişkilere ve adalete uygulanan disiplin. Bağlılığı, adaleti, karşılaşmanın etiğini öğrenirsin. Aşkta geç açan bir çiçeksin, ama kalıcı olanı inşa edersin.",
+   "keywords": [
+    "ilişkisel disiplin",
+    "adalet",
+    "bağlı ortaklık"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Satürn",
+   "text": "Derinliğe ve güce uygulanan disiplin. Tükenmeden yoğunluğu taşımayı öğrenirsin. Güven yavaş gelir; ihanet sana yapıyı öğretir. Cinsellik, para, dönüşüm — hepsi emekle kazanılır.",
+   "keywords": [
+    "derinlik ustalığı",
+    "denetimli yoğunluk",
+    "dönüştürücü disiplin"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Satürn",
+   "text": "İnanca ve anlama uygulanan disiplin. Dünya görüşünü sınayarak inşa edersin. Otoriten, emekle kazanılmış felsefi derinlikten gelir. Gölge yanın: dogmayı bir teselli olarak kullanmak.",
+   "keywords": [
+    "disiplinli inanç",
+    "felsefi ustalık",
+    "sınanmış inanç"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Satürn",
+   "text": "Satürn kendi burcunda. Disiplin doğanda var — hayat uzun bir yay ve sen uzun yayları anlarsın. Otorite sana doğal gelir, bazen fazla erken. Ömür boyu süren bir ustalık; asıl iş gevşeyebilmek.",
+   "keywords": [
+    "doğal disiplin",
+    "hırs",
+    "yapısal ustalık"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Satürn",
+   "text": "Satürn kendi burcunda (geleneksel yöneticilik). Sistemlere ve topluluğa uygulanan disiplin. Kolektif yapılar kurarsın — bireylerden daha uzun yaşayan kurumlar. Sabırlı bir reformcu.",
+   "keywords": [
+    "sistemsel disiplin",
+    "sabırlı reform",
+    "topluluk kurucu"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Satürn",
+   "text": "Çözülüşe uygulanan disiplin. Ruh için yapı kurmayı öğrenirsin — pratik, adanmışlık, sanat. Gölge yanın biçimsiz olan karşısındaki katılık; armağanın ayakları yere basan bir mistisizm.",
+   "keywords": [
+    "ruhsal disiplin",
+    "yapılandırılmış hayal gücü",
+    "ayakları yere basan mistik"
+   ]
+  }
+ },
+ "Uranus": {
+  "Aries": {
+   "title": "Koç Burcunda Uranüs",
+   "text": "Başlangıcın kurallarını yıkan bir kuşak. Yerinde duramayan bir bireysellik, ani kendini ortaya koyuşlar. Kişisel düzeyde: kimliğin kendisinde hızlı değişime göre donatılmış olarak doğdun.",
+   "keywords": [
+    "öncü kırılma",
+    "bireysellik"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Uranüs",
+   "text": "Neye değer verdiğimizi — parayı, bedeni, sahipliği — yeniden yazan bir kuşak. Kişisel düzeyde: güvenlik sandığın şeyde ani değişimler; sıkı sıkıya değil, hafifçe tutmayı öğren.",
+   "keywords": [
+    "değerlerde sarsılma",
+    "bedende değişim"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Uranüs",
+   "text": "İletişim biçimimizi kıran bir kuşak. Kişisel düzeyde: başkalarının kaçırdığı sinyalleri yakalayan bir zihin; çeşitlilikle beslenen, hızla konudan konuya geçen huzursuz bir zihin.",
+   "keywords": [
+    "zihinsel yenilik",
+    "iletişim devrimi"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Uranüs",
+   "text": "Aileyi ve yuvayı yeniden yazan bir kuşak. Kişisel düzeyde: alışılmadık kökler, şaşırtıcı duygusal değişimler, yakınlığın içinde de özgürlük ihtiyacı.",
+   "keywords": [
+    "ailede sarsılma",
+    "duygusal bağımsızlık"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Uranüs",
+   "text": "Parlama biçimimizi kıran bir kuşak. Kişisel düzeyde: yaratıcı ifaden sahici kalmalı — sahte bir gösteri dayanılmaz hâle gelir.",
+   "keywords": [
+    "yaratıcı isyan",
+    "sahici ışıltı"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Uranüs",
+   "text": "İşi, iyi oluşu ve hizmeti sarsan bir kuşak. Kişisel düzeyde: gündelik sistemlerde yenilik; içi boş rutine tahammülsüzlük.",
+   "keywords": [
+    "işte yenilik",
+    "sistem eleştirisi"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Uranüs",
+   "text": "İlişki sözleşmelerini yeniden yazan bir kuşak. Kişisel düzeyde: alışılmadık ortaklıklar; aşkın içinde özerklik ihtiyacı.",
+   "keywords": [
+    "ilişki reformu",
+    "alışılmadık ortaklık"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Uranüs",
+   "text": "Cinsellik, bitişler ve güç etrafındaki tabuları yıkan bir kuşak. Kişisel düzeyde: ani dönüşümler; söylenmesi gereken sırları saklamayı reddetmek.",
+   "keywords": [
+    "tabu yıkımı",
+    "şimşek gibi dönüşüm"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Uranüs",
+   "text": "İnancı ve eğitimi devrimci biçimde dönüştüren bir kuşak. Kişisel düzeyde: kurulan ve yeniden kurulan inançlar; dogmayı reddeden bir öğretmen.",
+   "keywords": [
+    "inanç devrimi",
+    "özgür düşünür"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Uranüs",
+   "text": "Kurumsal yapıları kıran bir kuşak. Kişisel düzeyde: gelenek ile yenilik arasında gerilim; ya yeni yapılar kurarsın ya da eskileri reddedersin.",
+   "keywords": [
+    "yapısal kırılma",
+    "reformcu"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Uranüs",
+   "text": "Uranüs kendi burcunda. Kendi doğal frekansını bedenleyen bir kuşak. Kişisel düzeyde: kolektif vizyon doğanda var; gelecek bazen davetsizce senin aracılığınla gelir.",
+   "keywords": [
+    "doğuştan vizyoner",
+    "kolektif uyanış"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Uranüs",
+   "text": "Dünyalar arasındaki sınırları kıran bir kuşak. Kişisel düzeyde: mistik içgörüler aniden gelir; ruhsal paradigmalar habersizce değişir.",
+   "keywords": [
+    "mistik atılım",
+    "sınırların çözülüşü"
+   ]
+  }
+ },
+ "Neptune": {
+  "Aries": {
+   "title": "Koç Burcunda Neptün",
+   "text": "Kuşak düzeyinde: cesur bir idealizmin içinde çözülüş. Kişisel düzeyde: ilk olmanın düşleri; kullandıkça büyüyen ruhsal cesaret.",
+   "keywords": [
+    "öncü düş",
+    "ruhsal cesaret"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Neptün",
+   "text": "Kuşak düzeyinde: maddi bir idealizmin içinde çözülüş. Kişisel düzeyde: bedende hissedilen güzelliğe özlem; fiziksel dünya bir geçit olarak.",
+   "keywords": [
+    "bedenlenmiş vizyon",
+    "duyusal mistisizm"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Neptün",
+   "text": "Kuşak düzeyinde: fikirler ve bilgi aracılığıyla çözülüş. Kişisel düzeyde: şiirsel bir zihin; dilde gerçek ile kurmaca birbirine karışır.",
+   "keywords": [
+    "şiirsel zihin",
+    "zihinsel mistisizm"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Neptün",
+   "text": "Kuşak düzeyinde: aile mitinin içinde çözülüş. Kişisel düzeyde: duygusal geçirgenlik; atalarının düşleri uykuna konuk olur.",
+   "keywords": [
+    "atalardan gelen düş",
+    "duygu okyanusu"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Neptün",
+   "text": "Kuşak düzeyinde: yaratıcı gösteri aracılığıyla çözülüş. Kişisel düzeyde: adanmışlık olarak sanatsal ifade; dua olarak sahne.",
+   "keywords": [
+    "yaratıcı vizyon",
+    "sanatsal adanmışlık"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Neptün",
+   "text": "Kuşak düzeyinde: hizmetin içinde çözülüş. Kişisel düzeyde: gündelik zanaat yoluyla maneviyat; şefkatli, adanmış emek; yeterince iyi olma yönünde kalıcı bir istek.",
+   "keywords": [
+    "hizmet mistisizmi",
+    "ayrıntıda şifa"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Neptün",
+   "text": "Kuşak düzeyinde: ideal ilişkinin içinde çözülüş. Kişisel düzeyde: romantik idealizm; ruhsal bir yol olarak aşk; yansıtma riski.",
+   "keywords": [
+    "romantik mistisizm",
+    "ilişki düşü"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Neptün",
+   "text": "Kuşak düzeyinde: derinliklerin içinde çözülüş. Kişisel düzeyde: psişik algı; teslimiyet yoluyla dönüşüm; derin bir birleşme.",
+   "keywords": [
+    "derinlik mistisizmi",
+    "dönüştürücü çözülüş"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Neptün",
+   "text": "Kuşak düzeyinde: geniş bir vizyonun içinde çözülüş. Kişisel düzeyde: ruhsal arayışçı; vizyoner; bir guruya körü körüne bağlanma riski.",
+   "keywords": [
+    "geniş düş",
+    "ruhsal arayışçı"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Neptün",
+   "text": "Kuşak düzeyinde: idealleştirilmiş yapının içinde çözülüş. Kişisel düzeyde: ruhsal disiplin; biçimi olan bir mistisizm; dua olarak gelenek.",
+   "keywords": [
+    "yapılandırılmış mistisizm",
+    "disiplinli düş"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Neptün",
+   "text": "Kuşak düzeyinde: kolektif idealizmin içinde çözülüş. Kişisel düzeyde: insancıl vizyon; ruhsal bir araç olarak teknoloji; sangha, yani ruhsal yoldaşlık olarak topluluk.",
+   "keywords": [
+    "kolektif düş",
+    "insancıl mistisizm"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Neptün",
+   "text": "Neptün kendi burcunda. Kuşak düzeyinde: okyanus gibi bir farkındalığın içinde çözülüş. Kişisel düzeyde: doğuştan mistik; doğumdan itibaren geçirgen sınırlar; şifa veren bir varlık.",
+   "keywords": [
+    "doğuştan mistik",
+    "okyanus farkındalığı"
+   ]
+  }
+ },
+ "Pluto": {
+  "Aries": {
+   "title": "Koç Burcunda Plüton",
+   "text": "Kuşak düzeyinde: kimliğin kendisini dönüştürdü. Kişisel düzeyde: derin bir kendini yenileme ihtiyacı; iradenin erken sınanması.",
+   "keywords": [
+    "kimlik dönüşümü",
+    "irade gücü"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Plüton",
+   "text": "Kuşak düzeyinde: değeri nasıl tuttuğumuzu dönüştürdü. Kişisel düzeyde: sahiplik, beden ve güvenlikle derin mücadeleler — ve bu alanlarda derin bir ustalık.",
+   "keywords": [
+    "değer dönüşümü",
+    "bedensel güç"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Plüton",
+   "text": "Kuşak düzeyinde: nasıl düşündüğümüzü ve iletişim kurduğumuzu dönüştürdü. Kişisel düzeyde: güçlü bir zihin; sözcükler yaralayabilir de iyileştirebilir de; zihinsel gölge çalışması.",
+   "keywords": [
+    "zihinsel güç",
+    "iletişimin gölgesi"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Plüton",
+   "text": "Kuşak düzeyinde: aileyi ve ulusu dönüştürdü. Kişisel düzeyde: etkin atasal yaralar; anne soyunun şifası; duygusal güç.",
+   "keywords": [
+    "atasal güç",
+    "duygusal dönüşüm"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Plüton",
+   "text": "Kuşak düzeyinde: kendini ifade etmeyi ve otoriteyi dönüştürdü. Kişisel düzeyde: derin bir yaratıcı güç; gurur, amaca dönüştürülmeli.",
+   "keywords": [
+    "yaratıcı güç",
+    "ego dönüşümü"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Plüton",
+   "text": "Kuşak düzeyinde: işi ve gündelik bakımı dönüştürdü. Kişisel düzeyde: derin bir onarma kapasitesi; gölge olarak mükemmeliyetçilik; güç olarak hizmet.",
+   "keywords": [
+    "şifa gücü",
+    "hizmet dönüşümü"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Plüton",
+   "text": "Kuşak düzeyinde: ilişkileri dönüştürdü. Kişisel düzeyde: derin karşılaşmalar; ilişkilerde güç dinamikleri; dönüşüm olarak aşk.",
+   "keywords": [
+    "ilişkisel dönüşüm",
+    "aşkın gücü"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Plüton",
+   "text": "Plüton kendi burcunda. Kuşak düzeyinde: tabunun kendisini dönüştürdü. Kişisel düzeyde: doğuştan derinlik işçisi; başkalarının taşıyamadığını taşıyabilirsin; cinsellik, bitişler ve güç senin doğal alanın.",
+   "keywords": [
+    "doğuştan derinlik",
+    "dönüştürücü güç"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Plüton",
+   "text": "Kuşak düzeyinde: inancı ve anlamı dönüştürdü. Kişisel düzeyde: güçlü bir arayışçı; dönüşüm olarak hakikat; inançlar hayatları yeniden şekillendirir.",
+   "keywords": [
+    "hakikatin gücü",
+    "inanç dönüşümü"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Plüton",
+   "text": "Kuşak düzeyinde: kurumları ve yapıları dönüştürüyor. Kişisel düzeyde: derin bir hırs; otorite kazanılmalı; eski güç çöküp yeniye yer açar.",
+   "keywords": [
+    "yapısal güç",
+    "otorite dönüşümü"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Plüton",
+   "text": "Kuşak düzeyinde: kolektifi ve teknolojiyi dönüştürüyor. Kişisel düzeyde: insancıl güç; gelecek senin kuşağın aracılığıyla yeniden kuruluyor.",
+   "keywords": [
+    "kolektif dönüşüm",
+    "geleceğin gücü"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Plüton",
+   "text": "Kuşak düzeyinde: ruhun kendisini dönüştürdü. Kişisel düzeyde: daha büyük bir bütünlüğün içinde çözülüş; mistik güç; eski dinsel biçimler çözülüp gider.",
+   "keywords": [
+    "ruhsal dönüşüm",
+    "mistik güç"
+   ]
+  }
+ },
+ "North Node": {
+  "Aries": {
+   "title": "Koç Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya kendin için, gerekirse tek başına harekete geçmeyi öğrenmeye geldin. Ruh düzeyindeki pratiğin: bağımsızlık, cesaret, ilk adımı atmak. Güney Ay Düğümü Terazi Burcunda: başkalarının onayına fazla yaslanmayı bırak.",
+   "keywords": [
+    "kendi liderliğin",
+    "cesaret",
+    "bireyleşme"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya bedende hissedilen bir istikrarı ve kendi kaynaklarına yaslanmayı öğrenmeye geldin. Ruh düzeyindeki pratiğin: sadelik, birikim, kendi değerlerin. Güney Ay Düğümü Akrep Burcunda: yoğunluğun içinde kaybolmayı bırak.",
+   "keywords": [
+    "bedenlenme",
+    "öz değer",
+    "sabır"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya yakın çevrene merak duymayı ve küçük sohbetleri öğrenmeye geldin. Ruh düzeyindeki pratiğin: soru sormak, birçok bakış açısı toplamak. Güney Ay Düğümü Yay Burcunda: tek bir büyük hakikati vaaz etmeyi bırak.",
+   "keywords": [
+    "merak",
+    "yakın çevre zihni",
+    "çok sesli bakış"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya hissetmeyi, ihtiyaç duymayı, ait olmayı öğrenmeye geldin. Ruh düzeyindeki pratiğin: yuva, aile, yumuşak sığınaklar. Güney Ay Düğümü Oğlak Burcunda: sevgiyi başarıyla kazanmaya çalışmayı bırak.",
+   "keywords": [
+    "şefkat almak",
+    "yumuşak aidiyet",
+    "hissetmek"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya kendi ışığınla parlamayı öğrenmeye geldin. Ruh düzeyindeki pratiğin: sahnenin ortasına çıkmak, yaratıcı otoriteni sahiplenmek. Güney Ay Düğümü Kova Burcunda: grubun arkasına saklanmayı bırak.",
+   "keywords": [
+    "kişisel ışıltı",
+    "yaratıcılığı sahiplenmek",
+    "neşe"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya işe yarayan bir kesinliğin sanatını öğrenmeye geldin. Ruh düzeyindeki pratiğin: pratik hizmet, gündelik disiplin. Güney Ay Düğümü Balık Burcunda: kurtarıcılık fantezisinin içinde erimeyi bırak.",
+   "keywords": [
+    "pratik hizmet",
+    "disiplin",
+    "ayırt etme"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya ortaklığı ve adil alışverişi öğrenmeye geldin. Ruh düzeyindeki pratiğin: gerçekten dinlemek, gerçekten uzlaşmak. Güney Ay Düğümü Koç Burcunda: her şeyi varsayılan olarak tek başına yapmayı bırak.",
+   "keywords": [
+    "ortaklık",
+    "adalet",
+    "dinlemek"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya derinliği, yakınlığı ve teslimiyeti öğrenmeye geldin. Ruh düzeyindeki pratiğin: gölge çalışması, gerçek bir birleşme. Güney Ay Düğümü Boğa Burcunda: konforun arkasına saklanmayı bırak.",
+   "keywords": [
+    "derinlik",
+    "yakınlık",
+    "dönüşüm"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya anlamı ve daha geniş bakışı öğrenmeye geldin. Ruh düzeyindeki pratiğin: seyahat, çalışma, büyük resmin hakikati. Güney Ay Düğümü İkizler Burcunda: ayrıntıların içinde boğulmayı bırak.",
+   "keywords": [
+    "anlam",
+    "vizyon",
+    "felsefe"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya otoriteyi, yapıyı ve sorumluluk almayı öğrenmeye geldin. Ruh düzeyindeki pratiğin: uzun vadeli bağlılık, ustalık. Güney Ay Düğümü Yengeç Burcunda: duygusal konfora fazla yaslanmayı bırak.",
+   "keywords": [
+    "otorite",
+    "yapı",
+    "uzun soluk"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya topluma hizmet etmeyi öğrenmeye geldin. Ruh düzeyindeki pratiğin: topluluk, vizyon, gelecek. Güney Ay Düğümü Aslan Burcunda: bireysel takdir için sahne almayı bırak.",
+   "keywords": [
+    "kolektif",
+    "vizyon",
+    "topluluk"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Kuzey Ay Düğümü",
+   "text": "Buraya teslimiyeti ve adanmışlığı öğrenmeye geldin. Ruh düzeyindeki pratiğin: sanat, ruh, bırakabilmek. Güney Ay Düğümü Başak Burcunda: mükemmeliyetçiliği bırak.",
+   "keywords": [
+    "teslimiyet",
+    "adanmışlık",
+    "güven"
+   ]
+  }
+ },
+ "Chiron": {
+  "Aries": {
+   "title": "Koç Burcunda Kiron",
+   "text": "Yara: “Ben fazlayım / yeterli değilim.” Şifa armağanı: başkalarının korkusunu karşılayan bir cesaret.",
+   "keywords": [
+    "kimlik yarası",
+    "cesur şifacı"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Kiron",
+   "text": "Yara: değer ve kaynaklar etrafında. Şifa armağanı: başkalarının kendi değerleriyle buluşmasına yardım etmek.",
+   "keywords": [
+    "değer yarası",
+    "değer şifacısı"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Kiron",
+   "text": "Yara: ses, öğrenme ve kardeşlik alanında. Şifa armağanı: başkalarının kendi sözlerini bulmasına yardım eden bir dil.",
+   "keywords": [
+    "ses yarası",
+    "iletişim şifacısı"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Kiron",
+   "text": "Yara: aile, annelik ve aidiyet alanında. Şifa armağanı: başkalarının hiç tanımadığı bir güveni yaratmak.",
+   "keywords": [
+    "aile yarası",
+    "güven şifacısı"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Kiron",
+   "text": "Yara: görülmek ve parlamak etrafında. Şifa armağanı: başkalarını kendi ışıklarını sahiplenmeye güçlendirmek.",
+   "keywords": [
+    "görünürlük yarası",
+    "yaratıcı şifacı"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Kiron",
+   "text": "Yara: “Kusurluyum, değersizim, yetersizim.” Şifa armağanı: başkalarının bedenine ve zanaatine nazik, özenli bir bakım.",
+   "keywords": [
+    "yetersizlik yarası",
+    "hizmet şifacısı"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Kiron",
+   "text": "Yara: ortaklık, adalet ve çekicilik alanında. Şifa armağanı: başkalarının dile getirilmesi güç ilişki gerçeklerine alan tutmak.",
+   "keywords": [
+    "ilişki yarası",
+    "ortaklık şifacısı"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Kiron",
+   "text": "Yara: güven, yakınlık ve güç alanında. Şifa armağanı: başkalarına kendi yeraltı dünyalarında yol arkadaşlığı etmek.",
+   "keywords": [
+    "güven yarası",
+    "derinlik şifacısı"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Kiron",
+   "text": "Yara: inanç, anlam ve bir geleneğe ait olma alanında. Şifa armağanı: başkalarının kendi hakikatlerini bulmasına yardım etmek.",
+   "keywords": [
+    "inanç yarası",
+    "anlam şifacısı"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Kiron",
+   "text": "Yara: otorite, başarı ve ciddiye alınmak alanında. Şifa armağanı: başkalarının hırslarını şefkatle sahiplenmek.",
+   "keywords": [
+    "otorite yarası",
+    "başarı şifacısı"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Kiron",
+   "text": "Yara: bir topluluğa ait olmak / farklı olmak alanında. Şifa armağanı: başka yabancılara da yer açmak.",
+   "keywords": [
+    "aidiyet yarası",
+    "topluluk şifacısı"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Kiron",
+   "text": "Yara: inanç, çözülüş ve kaybolmuşluk deneyimi alanında. Şifa armağanı: başkalarının kendi kayboluşlarında yanlarında olabilmek.",
+   "keywords": [
+    "ruhsal yara",
+    "şefkat şifacısı"
+   ]
+  }
+ },
+ "Ascendant": {
+  "Aries": {
+   "title": "Koç Burcunda Yükselen",
+   "text": "Dünyayla dolaysız karşılaşırsın. İnsanlar önce enerjini, açık sözlülüğünü ve başlamaya hazır halini görür; çoğu zaman açıklamadan önce harekete geçersin. Gelişim alanın: başkalarının sana yetişmesine fırsat tanımak.",
+   "keywords": [
+    "dolaysız",
+    "hızlı başlangıç",
+    "cesur ilk izlenim"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Yükselen",
+   "text": "Dünyayla sakin ve dengeli karşılaşırsın. İnsanlar önce sıcaklığını, sabrını ve onları rahatlatan acelesiz varlığını görür. Gelişim alanın: değişim kapıyı çaldığında açık kalabilmek.",
+   "keywords": [
+    "dengeli",
+    "sakin varlık",
+    "sıcak"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Yükselen",
+   "text": "Dünyayla merakla karşılaşırsın. İnsanlar önce hızlı zihnini, hazır sorularını ve hafif, sosyal tavrını görür. Gelişim alanın: bir sohbetin derinleşmesine izin vermek.",
+   "keywords": [
+    "meraklı",
+    "sosyal",
+    "hazırcevap"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Yükselen",
+   "text": "Dünyayla özenle ve biraz temkinle karşılaşırsın. İnsanlar önce yumuşaklığını ve dikkatini görür; bir odaya girmeden önce oranın havasını okursun. Gelişim alanın: kendi ihtiyaçlarının da görülmesine izin vermek.",
+   "keywords": [
+    "şefkatli",
+    "koruyucu",
+    "dikkatli"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Yükselen",
+   "text": "Dünyayla sıcak ve görünür biçimde karşılaşırsın. İnsanlar önce özgüvenini, cömertliğini ve doğal varlık gücünü görür. Gelişim alanın: devam etmek için alkışa ihtiyaç duymadan parlamak.",
+   "keywords": [
+    "sıcak",
+    "ışıltılı",
+    "cömert"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Yükselen",
+   "text": "Dünyayla düşünceli biçimde karşılaşırsın. İnsanlar önce alçakgönüllü, gözlemci ve yardımsever tavrını, ayrıntıyı yakalayan gözünü görür. Gelişim alanın: işe yaramadan önce de hoş karşılandığına güvenmek.",
+   "keywords": [
+    "gözlemci",
+    "yardımsever",
+    "titiz"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Yükselen",
+   "text": "Dünyayla zarafetle karşılaşırsın. İnsanlar önce çekiciliğini, inceliğini ve adalete, uyuma yönelik sezgini görür. Gelişim alanın: huzuru biraz bozabilecek olsa bile ne istediğini söylemek.",
+   "keywords": [
+    "zarif",
+    "diplomatik",
+    "uyum kuran"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Yükselen",
+   "text": "Dünyayla sessiz bir yoğunlukla karşılaşırsın. İnsanlar önce derinliğini, odağını ve pek az şeyi kaçıran varlığını sezer. Gelişim alanın: güveni sınamadan önce büyümesine izin vermek.",
+   "keywords": [
+    "yoğun",
+    "sezgili",
+    "mahremiyetine düşkün"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Yükselen",
+   "text": "Dünyayla açıklık ve coşkuyla karşılaşırsın. İnsanlar önce iyimserliğini, mizah duygunu ve büyük resme olan sevgini görür. Gelişim alanın: büyük bir hevesle başladığın şeyleri sonuna kadar götürmek.",
+   "keywords": [
+    "açık",
+    "iyimser",
+    "maceracı"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Yükselen",
+   "text": "Dünyayla soğukkanlı ve amaçlı biçimde karşılaşırsın. İnsanlar önce ciddiyetini, güvenilirliğini ve sessiz hırsını görür; sıcaklığın güven kazanıldıkça ortaya çıkar. Gelişim alanın: kendine bazen hafif olma izni vermek.",
+   "keywords": [
+    "soğukkanlı",
+    "güvenilir",
+    "amaçlı"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Yükselen",
+   "text": "Dünyayla özgün biri olarak karşılaşırsın. İnsanlar önce bağımsızlıkla harmanlanmış dostluğunu ve zamanının biraz ötesindeki fikirlerini görür. Gelişim alanın: insanların sana hayranlık duymanın yanında yakınlaşmasına da izin vermek.",
+   "keywords": [
+    "özgün",
+    "bağımsız",
+    "dostça"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Yükselen",
+   "text": "Dünyayla yumuşak ve sezgisel biçimde karşılaşırsın. İnsanlar önce nezaketini, hayal gücünü ve alıcı, empatik tavrını sezer. Gelişim alanın: başkalarına uyumlanırken kendi biçimini korumak.",
+   "keywords": [
+    "nazik",
+    "sezgisel",
+    "empatik"
+   ]
+  }
+ },
+ "Midheaven": {
+  "Aries": {
+   "title": "Koç Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun inisiyatif ister. Alanında liderlik ettiğinde, öncü olduğunda ve ilk adımı attığında en iyi halinle görülürsün.",
+   "keywords": [
+    "öncü kariyer",
+    "liderlik",
+    "inisiyatif"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun sabırla inşa etmeyi ister. Güvenilirliğin, değer duygun ve kalıcı işlerinle tanınırsın.",
+   "keywords": [
+    "istikrarlı kariyer",
+    "değer",
+    "zanaat"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun sözcüklerden ve bağlantılardan geçer. İletişim kurduğunda, öğrettiğinde, yazdığında ya da insanları ve fikirleri birbirine bağladığında en iyi halinle görülürsün.",
+   "keywords": [
+    "iletişim",
+    "çok yönlülük",
+    "ağlar"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun özen ister. Güven ortamı yaratman, insanlara göz kulak olman ve yuva gibi hissettiren bir şey kurmanla tanınırsın.",
+   "keywords": [
+    "şefkatli rol",
+    "koruma",
+    "aidiyet"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun görünür olmayı ister. Yarattığında, sahneye çıktığında, yürekle liderlik ettiğinde ve işinin senin imzanı taşımasına izin verdiğinde en iyi halinle görülürsün.",
+   "keywords": [
+    "yaratıcı görünürlük",
+    "liderlik",
+    "yürek"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun beceri ve hizmet ister. Titizliğin, işe yararlığın ve işleri iyi yapmak için gösterdiğin özenle tanınırsın.",
+   "keywords": [
+    "becerili hizmet",
+    "titizlik",
+    "iyileştirme"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun ortaklıktan ve adaletten geçer. Arabuluculuk yaptığında, tasarladığında, denge getirdiğinde ya da başkalarıyla yakından çalıştığında en iyi halinle görülürsün.",
+   "keywords": [
+    "ortaklık",
+    "adalet",
+    "estetik"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun derinlik ister. Başkalarının kaçındığı konulardaki cesaretinle tanınırsın: araştırma, dönüşüm, güven ve gizli kaynaklar.",
+   "keywords": [
+    "derinlik çalışması",
+    "dönüşüm",
+    "güven"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun anlam ister. Öğrettiğinde, keşfettiğinde, yayımladığında ya da başkaları için daha geniş ufuklar açtığında en iyi halinle görülürsün.",
+   "keywords": [
+    "öğretmek",
+    "keşif",
+    "vizyon"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun ustalık ister. Sorumluluk duygun, yapı kurman ve alanında gerçek bir otoriteye doğru uzun tırmanışınla tanınırsın.",
+   "keywords": [
+    "ustalık",
+    "sorumluluk",
+    "uzun soluk"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun yenilik ister. Gelecek için, bir topluluk için ya da kuralları değiştiren fikirler için çalıştığında en iyi halinle görülürsün.",
+   "keywords": [
+    "yenilik",
+    "topluluk",
+    "gelecek"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Tepe Noktası (MC)",
+   "text": "Toplumsal yolun hayal gücü ve şefkat ister. Sanatın, özenin, maneviyatın ya da başkalarının anlaşıldığını hissetmesine yardım eden işlerinle tanınırsın.",
+   "keywords": [
+    "hayal gücü",
+    "şefkat",
+    "ilham"
+   ]
+  }
+ },
+ "South Node": {
+  "Aries": {
+   "title": "Koç Burcunda Güney Ay Düğümü",
+   "text": "Tek başına davranmak, hızlı karar vermek ve ilk adımı atmak sana zaten doğal gelir: eski, iyi bilinen bir beceri. Baskı altında ilk bu hamleye dönersin. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Terazi burcundaki Kuzey Ay Düğümü senden gerçek bir ortaklığın planı şekillendirmesine izin vermeni istiyor.",
+   "keywords": [
+    "kendine yaslanmak",
+    "hızlı eylem",
+    "tanıdık zemin"
+   ]
+  },
+  "Taurus": {
+   "title": "Boğa Burcunda Güney Ay Düğümü",
+   "text": "Tutunmak, işleri sabit tutmak ve rahat olanla kalmak sana kolay gelir: eski, iyi bilinen bir beceri. Hayat sarsıldığında topuklarını yere basarsın. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Akrep burcundaki Kuzey Ay Düğümü senden değişime izin vermeni ve başkalarıyla daha derine inmeni istiyor.",
+   "keywords": [
+    "istikrar",
+    "konfor",
+    "tutunmak"
+   ]
+  },
+  "Gemini": {
+   "title": "İkizler Burcunda Güney Ay Düğümü",
+   "text": "Bilgi toplamak, konuşarak düşünmek ve her seçeneği açık tutmak sana kolay gelir: eski, iyi bilinen bir beceri. Emin olamadığında bir fikir daha toplarsın. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Yay burcundaki Kuzey Ay Düğümü senden neye inandığını seçmeni ve onun peşinden gitmeni istiyor.",
+   "keywords": [
+    "çevik zihin",
+    "çok seçenek",
+    "bilgi"
+   ]
+  },
+  "Cancer": {
+   "title": "Yengeç Burcunda Güney Ay Düğümü",
+   "text": "Kollamak, korumak ve eve, aileye yakın kalmak sana kolay gelir: eski, iyi bilinen bir beceri. Dünya soğuk geldiğinde kabuğuna çekilirsin. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Oğlak burcundaki Kuzey Ay Düğümü senden dışarı adım atıp geniş dünyada kendine ait bir şey kurmanı istiyor.",
+   "keywords": [
+    "şefkat",
+    "aidiyet",
+    "güvenli kabuk"
+   ]
+  },
+  "Leo": {
+   "title": "Aslan Burcunda Güney Ay Düğümü",
+   "text": "Parlamak, odayı yönetmek ve yarattıklarınla sevilmek sana kolay gelir: eski, iyi bilinen bir beceri. Şüphe geldiğinde alkışa uzanırsın. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Kova burcundaki Kuzey Ay Düğümü senden ışığını bir topluluğun ve ortak bir geleceğin hizmetine koymanı istiyor.",
+   "keywords": [
+    "sıcaklık",
+    "kendini ifade",
+    "takdir görmek"
+   ]
+  },
+  "Virgo": {
+   "title": "Başak Burcunda Güney Ay Düğümü",
+   "text": "Düzeltmek, düzenlemek ve tam yerinde olmayanı fark etmek sana kolay gelir: eski, iyi bilinen bir beceri. Belirsizlik arttığında bir liste daha yaparsın. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Balık burcundaki Kuzey Ay Düğümü senden kontrol edemediğine güvenmeni ve bazı şeylerin kusurlu kalmasına izin vermeni istiyor.",
+   "keywords": [
+    "incelik",
+    "işe yararlık",
+    "düzen"
+   ]
+  },
+  "Libra": {
+   "title": "Terazi Burcunda Güney Ay Düğümü",
+   "text": "Barışı korumak, her tarafı görmek ve başkalarına uyum sağlamak sana kolay gelir: eski, iyi bilinen bir beceri. Bir anlaşmazlık belirdiğinde onu yumuşatırsın. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Koç burcundaki Kuzey Ay Düğümü senden ne istediğini bilmeni ve bunu ilk sen söylemeni istiyor.",
+   "keywords": [
+    "diplomasi",
+    "uyum",
+    "uyum sağlamak"
+   ]
+  },
+  "Scorpio": {
+   "title": "Akrep Burcunda Güney Ay Düğümü",
+   "text": "Yoğunluk, gizli olanı okumak ve kriz boyunca dayanmak sana kolay gelir: eski, iyi bilinen bir beceri. Sakinlik şüpheli geldiğinde derinlik aramaya çıkarsın. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Boğa burcundaki Kuzey Ay Düğümü senden basit, istikrarlı keyiflere güvenmeni ve huzurun yeterli olmasına izin vermeni istiyor.",
+   "keywords": [
+    "derinlik",
+    "yoğunluk",
+    "kontrol"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Yay Burcunda Güney Ay Düğümü",
+   "text": "Büyük fikirler, sağlam inançlar ve başka bir yerde olma isteği sana kolay gelir: eski, iyi bilinen bir beceri. Ayrıntılar biriktiğinde büyük resme sıçrarsın. Onu bir saklanma yeri değil, bir kaynak olarak kullan; İkizler burcundaki Kuzey Ay Düğümü senden dinlemeni, soru sormanı ve karşındaki insana merakla bakmanı istiyor.",
+   "keywords": [
+    "vizyon",
+    "inanç",
+    "özgürlük"
+   ]
+  },
+  "Capricorn": {
+   "title": "Oğlak Burcunda Güney Ay Düğümü",
+   "text": "Sorumluluk, öz denetim ve emekle saygı kazanmak sana kolay gelir: eski, iyi bilinen bir beceri. Duygular kabardığında göreve sarılırsın. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Yengeç burcundaki Kuzey Ay Düğümü senden ihtiyaç duymana, dinlenmene ve ilgi görmene izin vermeni istiyor.",
+   "keywords": [
+    "görev",
+    "yetkinlik",
+    "öz denetim"
+   ]
+  },
+  "Aquarius": {
+   "title": "Kova Burcunda Güney Ay Düğümü",
+   "text": "Mesafeli kalmak, grup için düşünmek ve biraz kenarda durmak sana kolay gelir: eski, iyi bilinen bir beceri. İşler kişiselleştiğinde geri çekilip izlersin. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Aslan burcundaki Kuzey Ay Düğümü senden öne çıkmanı, sahneye adım atmanı ve kalbinin görünmesine izin vermeni istiyor.",
+   "keywords": [
+    "nesnellik",
+    "bağımsızlık",
+    "grup"
+   ]
+  },
+  "Pisces": {
+   "title": "Balık Burcunda Güney Ay Düğümü",
+   "text": "Havayı sezmek, hayal kurmak ve başkalarının ihtiyaçlarında erimek sana kolay gelir: eski, iyi bilinen bir beceri. Dünya netlik istediğinde akıntıya kapılırsın. Onu bir saklanma yeri değil, bir kaynak olarak kullan; Başak burcundaki Kuzey Ay Düğümü senden şefkatine bir biçim vermeni: günlük rutinler, net sınırlar, işe yarar emek istiyor.",
+   "keywords": [
+    "empati",
+    "hayal gücü",
+    "sürüklenmek"
+   ]
+  }
+ }
+}

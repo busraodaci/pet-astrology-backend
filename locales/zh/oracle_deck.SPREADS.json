@@ -1,0 +1,75 @@
+{
+ "single": {
+  "label": "快速一张牌",
+  "positions": [
+   {
+    "meaning": "这个问题的牌"
+   }
+  ]
+ },
+ "three_card": {
+  "label": "过去 · 现在 · 未来",
+  "positions": [
+   {
+    "meaning": "你正在离开的"
+   },
+   {
+    "meaning": "你此刻所站之处"
+   },
+   {
+    "meaning": "正在浮现的"
+   }
+  ]
+ },
+ "deep": {
+  "label": "深度解读",
+  "positions": [
+   {
+    "meaning": "问题的核心"
+   },
+   {
+    "meaning": "正在诞生的"
+   },
+   {
+    "meaning": "正在学习的"
+   },
+   {
+    "meaning": "正在释放的"
+   },
+   {
+    "meaning": "正在给予的"
+   }
+  ]
+ },
+ "compass": {
+  "label": "四方位",
+  "positions": [
+   {
+    "meaning": "启程——正在诞生的"
+   },
+   {
+    "meaning": "精炼——正在学习的"
+   },
+   {
+    "meaning": "转化——正在释放的"
+   },
+   {
+    "meaning": "奉献——正在给予的"
+   }
+  ]
+ },
+ "mirror": {
+  "label": "镜像——自己 · 对方 · 连结",
+  "positions": [
+   {
+    "meaning": "你带来的能量"
+   },
+   {
+    "meaning": "迎面而来的能量"
+   },
+   {
+    "meaning": "你们之间的场域"
+   }
+  ]
+ }
+}

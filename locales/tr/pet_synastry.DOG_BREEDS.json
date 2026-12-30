@@ -1,0 +1,541 @@
+{
+ "Mixed Breed Dog": {
+  "description": "Çeşitli kişiliklere sahip eşsiz karışımlar — çoğu zaman harika uyum sağlarlar",
+  "traits": [
+   "eşsiz",
+   "uyumlu",
+   "dirençli",
+   "sadık",
+   "şaşırtıcı",
+   "dayanıklı"
+  ]
+ },
+ "Street Dog / Stray": {
+  "description": "Vahşi bir bilgeliğe sahip, sokakta doğmuş hayatta kalanlar — güven kazanıldığında sadık",
+  "traits": [
+   "hayatta kalan",
+   "temkinli",
+   "bağ kurunca sadık",
+   "bağımsız",
+   "sokak zekâlı",
+   "dirençli"
+  ]
+ },
+ "Chihuahua": {
+  "description": "Minicik ama güçlü — sadık, cüretkâr ve insanına tutkuyla bağlı",
+  "traits": [
+   "cesur",
+   "sadık",
+   "cüretkâr",
+   "tetikte",
+   "bağlı",
+   "atak"
+  ]
+ },
+ "French Bulldog": {
+  "description": "Büyük kişilikli, oyuncu, uyumlu ve sevecen yol arkadaşları",
+  "traits": [
+   "oyuncu",
+   "uyumlu",
+   "sevecen",
+   "çekici",
+   "kolay huylu",
+   "komik"
+  ]
+ },
+ "Pomeranian": {
+  "description": "Pofuduk, canlı ve gözü kara özgüvenli minik aslanlar",
+  "traits": [
+   "cesur",
+   "canlı",
+   "zeki",
+   "tetikte",
+   "kendinden emin",
+   "dışa dönük"
+  ]
+ },
+ "Yorkshire Terrier": {
+  "description": "Zarif, atak ve boyuna göre şaşırtıcı derecede cesur",
+  "traits": [
+   "atak",
+   "yürekli",
+   "zarif",
+   "canlı",
+   "sevecen",
+   "teriyer inadı"
+  ]
+ },
+ "Shih Tzu": {
+  "description": "Sevecen, sokulgan ve şımartılmak için doğmuş",
+  "traits": [
+   "sevecen",
+   "sokulgan",
+   "nazik",
+   "oyuncu",
+   "güvenen",
+   "sadık"
+  ]
+ },
+ "Dachshund": {
+  "description": "Meraklı, cesur ve şaşırtıcı derecede inatçı minik av köpekleri",
+  "traits": [
+   "meraklı",
+   "yürekli",
+   "inatçı",
+   "akıllı",
+   "bağlı",
+   "cesur"
+  ]
+ },
+ "Pug": {
+  "description": "Çekici, yaramaz ve sevgi dolu palyaçolar",
+  "traits": [
+   "çekici",
+   "yaramaz",
+   "sevgi dolu",
+   "girişken",
+   "oyuncu",
+   "dengeli mizaçlı"
+  ]
+ },
+ "Beagle": {
+  "description": "Dost canlısı, meraklı ve burnunun peşinden giden kâşifler",
+  "traits": [
+   "dost canlısı",
+   "meraklı",
+   "şen",
+   "kararlı",
+   "nazik",
+   "sürü ruhlu"
+  ]
+ },
+ "Cocker Spaniel": {
+  "description": "Mutlu, nazik ve memnun etmeye hevesli aile köpekleri",
+  "traits": [
+   "mutlu",
+   "nazik",
+   "memnun etmeye hevesli",
+   "güvenen",
+   "oyuncu",
+   "hassas"
+  ]
+ },
+ "Border Collie": {
+  "description": "Parlak zekâlı, enerjik ve işkolik çoban köpekleri",
+  "traits": [
+   "parlak zekâlı",
+   "enerjik",
+   "yoğun",
+   "sadık",
+   "işkolik",
+   "duyarlı"
+  ]
+ },
+ "Australian Shepherd": {
+  "description": "Akıllı, işe odaklı ve coşkulu çoban köpekleri",
+  "traits": [
+   "kafası çalışan",
+   "coşkulu",
+   "işe odaklı",
+   "sadık",
+   "koruyucu",
+   "atletik"
+  ]
+ },
+ "Bulldog (English)": {
+  "description": "Sakin, cesur ve dost canlısı koltuk sevdalıları",
+  "traits": [
+   "sakin",
+   "cesaretli",
+   "dost canlısı",
+   "ağırbaşlı",
+   "inatçı",
+   "sadık"
+  ]
+ },
+ "Boxer": {
+  "description": "Eğlenceyi seven, sadık ve hep yavru köpek gibi kalan atletler",
+  "traits": [
+   "eğlenceyi seven",
+   "sadık",
+   "oyuncu",
+   "sabırlı",
+   "koruyucu",
+   "enerjik"
+  ]
+ },
+ "Golden Retriever": {
+  "description": "Dost canlısı, güvenilir ve bağlı aile arkadaşları",
+  "traits": [
+   "dost canlısı",
+   "güven veren",
+   "bağlı",
+   "zeki",
+   "memnun etmeye hevesli",
+   "nazik"
+  ]
+ },
+ "Labrador Retriever": {
+  "description": "Sokulgan, hareketli ve dost canlısı, her işe uygun aile köpekleri",
+  "traits": [
+   "sokulgan",
+   "hareketli",
+   "dost canlısı",
+   "güvenen",
+   "nazik",
+   "atletik"
+  ]
+ },
+ "German Shepherd": {
+  "description": "Sadık, kendinden emin ve cesur çalışan köpekler",
+  "traits": [
+   "sadık",
+   "kendinden emin",
+   "cesaretli",
+   "kafası çalışan",
+   "koruyucu",
+   "çok yönlü"
+  ]
+ },
+ "Rottweiler": {
+  "description": "Yumuşak bir yanı olan sadık, kendinden emin ve güçlü koruyucular",
+  "traits": [
+   "sadık",
+   "kendinden emin",
+   "güçlü",
+   "sakin",
+   "koruyucu",
+   "bağlı"
+  ]
+ },
+ "Doberman Pinscher": {
+  "description": "Sadık, korkusuz ve zarif atletik yol arkadaşları",
+  "traits": [
+   "sadık",
+   "korkusuz",
+   "zarif",
+   "tetikte",
+   "zeki",
+   "atletik"
+  ]
+ },
+ "Great Dane": {
+  "description": "Nazik devler — dost canlısı, güvenilir ve sabırlı",
+  "traits": [
+   "nazik",
+   "dost canlısı",
+   "güvenilir",
+   "sabırlı",
+   "ölçülü enerji",
+   "tatlı"
+  ]
+ },
+ "Siberian Husky": {
+  "description": "Sokulgan, yaramaz ve özgür ruhlu maceracılar",
+  "traits": [
+   "sokulgan",
+   "yaramaz",
+   "özgür ruhlu",
+   "dost canlısı",
+   "maceracı",
+   "sürü ruhlu"
+  ]
+ },
+ "Alaskan Malamute": {
+  "description": "Güçlü, bağımsız ve sadık sürü çalışanları",
+  "traits": [
+   "güçlü",
+   "bağımsız",
+   "sadık",
+   "ağırbaşlı",
+   "çalışkan",
+   "sürü ruhlu"
+  ]
+ },
+ "Bernese Mountain Dog": {
+  "description": "İyi huylu, sakin ve güçlü aile köpekleri",
+  "traits": [
+   "iyi huylu",
+   "sakin",
+   "kuvvetli",
+   "sevecen",
+   "sadık",
+   "çok yönlü"
+  ]
+ },
+ "Saint Bernard": {
+  "description": "Sabırları ve özenli bakışlarıyla bilinen nazik devler",
+  "traits": [
+   "nazik",
+   "sabırlı",
+   "gözcü",
+   "dost canlısı",
+   "sakin",
+   "sadık"
+  ]
+ },
+ "Standard Poodle": {
+  "description": "Zeki, hareketli ve zarif atletler",
+  "traits": [
+   "zeki",
+   "hareketli",
+   "zarif",
+   "gururlu",
+   "atletik",
+   "memnun etmeye hevesli"
+  ]
+ },
+ "Jack Russell Terrier": {
+  "description": "Korkusuz, enerjik ve akıllı minik avcılar",
+  "traits": [
+   "korkusuz",
+   "enerjik",
+   "akıllı",
+   "atletik",
+   "cesur",
+   "teriyer inadı"
+  ]
+ },
+ "Bull Terrier": {
+  "description": "Oyuncu, çekici ve yaramaz palyaçolar",
+  "traits": [
+   "oyuncu",
+   "çekici",
+   "yaramaz",
+   "cesaretli",
+   "tatlı",
+   "hareketli"
+  ]
+ },
+ "Scottish Terrier": {
+  "description": "Bağımsız, kendinden emin ve ağırbaşlı minik savaşçılar",
+  "traits": [
+   "bağımsız",
+   "kendinden emin",
+   "ağırbaşlı",
+   "canlı",
+   "sadık",
+   "tetikte"
+  ]
+ },
+ "West Highland White Terrier": {
+  "description": "Dost canlısı, kendinden emin ve eğlendirici minik yol arkadaşları",
+  "traits": [
+   "dost canlısı",
+   "kendinden emin",
+   "eğlendirici",
+   "tetikte",
+   "dayanıklı",
+   "neşeli"
+  ]
+ },
+ "Akita": {
+  "description": "Ağırbaşlı, cesur ve derinden sadık koruyucular",
+  "traits": [
+   "ağırbaşlı",
+   "cesaretli",
+   "sadık",
+   "bağımsız",
+   "güçlü",
+   "sessiz"
+  ]
+ },
+ "Shiba Inu": {
+  "description": "Tetikte, hareketli ve kedi gibi bağımsız ruhlar",
+  "traits": [
+   "tetikte",
+   "hareketli",
+   "bağımsız",
+   "cesur",
+   "canlı",
+   "kedi gibi"
+  ]
+ },
+ "Corgi (Pembroke Welsh)": {
+  "description": "Akıllı, tetikte ve sevecen minik çoban köpekleri",
+  "traits": [
+   "kafası çalışan",
+   "tetikte",
+   "sevecen",
+   "cesur",
+   "atletik",
+   "güdü içgüdüsü"
+  ]
+ },
+ "Cavalier King Charles Spaniel": {
+  "description": "Nazik, zarif ve sevecen kucak köpekleri",
+  "traits": [
+   "nazik",
+   "zarafetli",
+   "sevecen",
+   "girişken",
+   "uyumlu",
+   "tatlı"
+  ]
+ },
+ "Miniature Schnauzer": {
+  "description": "Dost canlısı, akıllı ve söz dinleyen yol arkadaşları",
+  "traits": [
+   "dost canlısı",
+   "kafası çalışan",
+   "söz dinleyen",
+   "tetikte",
+   "canlı",
+   "uyumlu"
+  ]
+ },
+ "Dalmatian": {
+  "description": "Atletik, dışa dönük ve benekleriyle ünlü — insanlarıyla dolu dolu bir günü seven sosyal bir koşucu",
+  "traits": [
+   "atletik",
+   "enerjik",
+   "dost canlısı",
+   "oyuncu",
+   "sadık",
+   "girişken"
+  ]
+ },
+ "Kangal (Anatolian Shepherd)": {
+  "description": "Anadolu'nun sakin, tetikte sürü koruyucusu — bağımsız, ailesine bağlı ve baskı altında soğukkanlı",
+  "traits": [
+   "koruyucu",
+   "gözcü",
+   "sakin",
+   "sadık",
+   "bağımsız",
+   "ağırbaşlı"
+  ]
+ },
+ "Maltese": {
+  "description": "İpeksi beyaz tüylü, nazik ve neşeli küçük dost — sana yakın olmayı çok ister",
+  "traits": [
+   "nazik",
+   "oyuncu",
+   "sevecen",
+   "neşeli",
+   "çekici",
+   "bağlı"
+  ]
+ },
+ "Cane Corso": {
+  "description": "Kendinden emin, sakin İtalyan koruyucu — ailesine sevecen, yabancılara karşı sessizce tetikte",
+  "traits": [
+   "kendinden emin",
+   "koruyucu",
+   "sadık",
+   "sakin",
+   "zeki",
+   "güçlü"
+  ]
+ },
+ "Bichon Frise": {
+  "description": "Neşeli, pofuduk ve sosyal — herkesi bir dost gibi karşılayan güler yüzlü bir arkadaş",
+  "traits": [
+   "şen",
+   "neşeli",
+   "oyuncu",
+   "sevecen",
+   "nazik",
+   "girişken"
+  ]
+ },
+ "Toy / Miniature Poodle": {
+  "description": "Zeki, canlı ve öğrenmeye hevesli — oyunları ve insanları çok seven küçük bir kaniş",
+  "traits": [
+   "zeki",
+   "hareketli",
+   "oyuncu",
+   "memnun etmeye hevesli",
+   "tetikte",
+   "zarif"
+  ]
+ },
+ "Belgian Malinois": {
+  "description": "Tutkulu, çevik ve bağlı bir çalışma köpeği — bir görevi ve her gün birlikte yapılan eğitimi sever",
+  "traits": [
+   "yoğun",
+   "atletik",
+   "sadık",
+   "duyarlı",
+   "işe odaklı",
+   "tetikte"
+  ]
+ },
+ "Shetland Sheepdog": {
+  "description": "Hassas, zeki çoban dostu — ailesine karşı nazik, yabancılara biraz mesafeli",
+  "traits": [
+   "hassas",
+   "zeki",
+   "nazik",
+   "sadık",
+   "tetikte",
+   "duyarlı"
+  ]
+ },
+ "Vizsla": {
+  "description": "Sevecen, atletik Macar av köpeği — koşmayı da sarılmayı da aynı derecede seven yakın bir dost",
+  "traits": [
+   "sevecen",
+   "atletik",
+   "enerjik",
+   "nazik",
+   "sadık",
+   "hassas"
+  ]
+ },
+ "Weimaraner": {
+  "description": "Zarif, enerjik av dostu — ailenin yaptığı her şeyin parçası olmak ister",
+  "traits": [
+   "enerjik",
+   "atletik",
+   "sadık",
+   "zeki",
+   "zarafetli",
+   "tetikte"
+  ]
+ },
+ "Samoyed": {
+  "description": "Gülümseyen, cana yakın Arktik spitz — sosyal, konuşkan ve kalabalık bir ailede en mutlu",
+  "traits": [
+   "dost canlısı",
+   "oyuncu",
+   "girişken",
+   "neşeli",
+   "konuşkan",
+   "nazik"
+  ]
+ },
+ "Basset Hound": {
+  "description": "Rahat, nazik koku takipçisi — ünlü burnu ve sakin, dost canlısı yapısıyla",
+  "traits": [
+   "kolay huylu",
+   "nazik",
+   "dost canlısı",
+   "sabırlı",
+   "inatçı",
+   "sadık"
+  ]
+ },
+ "Newfoundland": {
+  "description": "Tatlı huylu, sabırlı nazik dev — suyu ve aile hayatını çok sever",
+  "traits": [
+   "tatlı",
+   "nazik",
+   "sabırlı",
+   "bağlı",
+   "sakin",
+   "suyu seven"
+  ]
+ },
+ "Papillon": {
+  "description": "Kelebek kulaklı, zeki küçük atlet — meraklı, çabuk öğrenen ve eğlence dolu",
+  "traits": [
+   "zeki",
+   "oyuncu",
+   "tetikte",
+   "dost canlısı",
+   "meraklı",
+   "hareketli"
+  ]
+ }
+}

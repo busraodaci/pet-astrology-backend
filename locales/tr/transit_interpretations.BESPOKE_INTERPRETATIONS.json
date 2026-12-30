@@ -1,0 +1,66 @@
+{
+ "Saturn|Conjunction|Sun": {
+  "title": "Satürn Güneş'inin Üzerinden Geçiyor",
+  "body": "Önümüzdeki aylar boyunca bir pekişme mevsimi. Bugün olduğun kişi, olmaya niyet ettiğin kişiyle tartılıyor: sınırlar sağlamlaşıyor, hedefler keskinleşiyor ve gelişigüzel rutinler artık yetmeyebilir. Şimdi gösterdiğin sabırlı ve düzenli çaba kalıcı bir şey inşa eder.",
+  "keywords": [
+   "olgunlaşma",
+   "sorumluluk",
+   "kimlik",
+   "sınırlar"
+  ]
+ },
+ "Saturn|Square|Moon": {
+  "title": "Satürn Kalbin Temellerini Sınıyor",
+  "body": "Bir süre eski duygusal kalıplar dürüstçe incelenmek istiyor. Kendini her zamankinden daha içe dönük hissedebilirsin; bu, gerçek olana yer açılması. Basit rutinler ve sana denge veren insanların yakınlığı iyi gelir.",
+  "keywords": [
+   "duygusal olgunluk",
+   "iç çalışma",
+   "sessiz zaman"
+  ]
+ },
+ "Saturn|Conjunction|Moon": {
+  "title": "Satürn Ay'la Buluşuyor",
+  "body": "Bir süreliğine duygularına bir ciddiyet yerleşiyor. Eskiden hafif gelen şey daha ağır, eskiden taşan şey daha dizginli hissedilebilir — kalp yapı kurmayı öğreniyor. Duygularına düzenli bir ritim ve duyulacakları bir alan tanı.",
+  "keywords": [
+   "duygusal yapı",
+   "dizginleme",
+   "dinginlik"
+  ]
+ },
+ "Jupiter|Trine|Sun": {
+  "title": "Jüpiter Güneş'ini Destekliyor",
+  "body": "Genişlemeye izin veren bir dönem. Fırsatlar zorlamadan gelebilir ve doğal yeteneklerin istekli bir karşılık bulur. Kolaylık kolayca harcanır — bu ek alanı nereye yönelteceğini sen seç.",
+  "keywords": [
+   "fırsat",
+   "doğal kolaylık",
+   "genişleme"
+  ]
+ },
+ "Pluto|Conjunction|Sun": {
+  "title": "Plüton Kimliğini Derinleştiriyor",
+  "body": "Kendini kim olarak gördüğünün yavaş ve derin bir yeniden yazımı; uzun bir mevsime yayılıyor. Artık sahici gelmeyen şey — iş, ilişkiler ya da kendine bakışında — gücünü yitiriyor. Hızla yeniden kurmana gerek yok; yeni biçime şekillenmesi için zaman tanı.",
+  "keywords": [
+   "dönüşüm",
+   "yenilenme",
+   "sahicilik"
+  ]
+ },
+ "Uranus|Conjunction|Moon": {
+  "title": "Uranüs Kalbi Uyandırıyor",
+  "body": "Duygusal manzaran değişiyor, bazen haber vermeden. Dün istediğin şey bugün seni etkilemeyebilir. Alışılmadık gelse de bu, özgürlüğe açılan bir alan. Yeni nabza güven.",
+  "keywords": [
+   "duygusal özgürlük",
+   "ani içgörü",
+   "dürüstlük"
+  ]
+ },
+ "Neptune|Square|Sun": {
+  "title": "Neptün Benliği Yumuşatıyor",
+  "body": "Uzun bir mevsim boyunca kimliğin daha az sağlam, kesinliklerin daha bulanık gelebilir. Bu kafa karıştırıcı olabilir; aynı zamanda seni kendinden daha büyük bir şeye de açabilir. İç manzaran yeniden düzenlenirken basit ve pratik rutinlere tutun ve önemli bilgileri iki kez kontrol et.",
+  "keywords": [
+   "çözülme",
+   "ruhsal açılım",
+   "topraklanma"
+  ]
+ }
+}

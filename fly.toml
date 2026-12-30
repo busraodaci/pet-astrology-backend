@@ -1,0 +1,65 @@
+# Fly.io configuration for the Pastrology backend.
+#
+# Quick deploy from your Mac:
+#   1. Install: brew install flyctl
+#   2. flyctl auth signup       # one-time, free
+#   3. cd Pastrology/backend
+#   4. flyctl launch --no-deploy --copy-config --name pastrology-api  # accepts this config
+#   5. flyctl secrets set MONGO_URL="mongodb+srv://..."
+#                          DB_NAME="pastrology"
+#                          JWT_SECRET="$(python3 -c 'import secrets; print(secrets.token_urlsafe(48))')"
+#                          RESEND_API_KEY="re_..."
+#                          RESEND_FROM_EMAIL="noreply@petastrology.com"
+#                          RESEND_FROM_NAME="Pastrology"
+#                          FREE_MODE="true"
+#                          REVENUECAT_WEBHOOK_AUTH="$(python3 -c 'import secrets; print(secrets.token_urlsafe(32))')"
+#                          CORS_ORIGINS="capacitor://localhost,https://localhost"
+#                          SOURCE_URL="https://github.com/<owner>/<public-repo>"
+#      (SOURCE_URL: AGPL-3.0 §13 source offer served at /api/source; must be
+#       https:// and not the example.invalid placeholder — set it BEFORE the
+#       next deploy or the new release won't boot)
+#      (the server refuses to start in production if a required secret is
+#       missing or unsafe: see security.validate_production_config)
+#   6. flyctl deploy
+
+app = "pastrology-api"           # change to your unique app name
+primary_region = "fra"           # Frankfurt — closest EU edge, low latency to TR
+kill_signal = "SIGINT"
+kill_timeout = "5s"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8080"
+  APP_ENV = "production"          # strict mode: config checks, no /docs, Fly-Client-IP
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"     # extra machines turn off when idle
+  auto_start_machines = true      # and spin back up on demand
+  # Keep one machine always on: a cold start (boot + Python imports + the
+  # first timezone lookup + Mongo connect) took several seconds and made the
+  # first screen, sign-up codes and password-reset requests time out in the
+  # app. One always-on shared-cpu-1x/512MB machine costs a few dollars a
+  # month on Fly; set back to 0 only if that cost matters more than latency.
+  min_machines_running = 1
+  processes = ["app"]
+
+  [http_service.concurrency]
+    type = "requests"
+    hard_limit = 200
+    soft_limit = 100
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 512                 # timezonefinder + swisseph + uvicorn; 256 risks OOM
+
+[[http_service.checks]]
+  grace_period = "20s"
+  interval = "30s"
+  method = "GET"
+  timeout = "5s"
+  path = "/api/"

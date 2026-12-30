@@ -1,0 +1,69 @@
+Pet Astrology — backend server
+==============================
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version. See the file LICENSE for the full text (AGPL-3.0).
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License for details.
+
+Network use (AGPL-3.0 section 13): users who interact with this server over a
+network can obtain its Corresponding Source at the URL returned by
+GET /api/source (environment variable SOURCE_URL).
+
+What the source covers: the server code and its built-in reading texts.
+It contains NO user data: people's and pets' birth details live on the user's
+phone, and the server computes readings without storing them. Secrets
+(database URLs, API keys, signing keys) are configuration, supplied through
+environment variables, and are not part of the source.
+
+
+Swiss Ephemeris
+---------------
+Astronomical calculations use the Swiss Ephemeris through pyswisseph.
+
+  Swiss Ephemeris — Copyright (C) 1997-2021 Astrodienst AG, Switzerland.
+  All rights reserved. https://www.astro.com/swisseph/
+  Distributed under the GNU Affero General Public License v3 (or, by separate
+  agreement, the Swiss Ephemeris Professional License). This program uses it
+  under the AGPL, which is why this program is itself licensed AGPL-3.0.
+
+  pyswisseph — Python extension to the Swiss Ephemeris,
+  Copyright (C) Stanislas Marquis and contributors. AGPL-3.0.
+  https://github.com/astrorigin/pyswisseph
+
+  The built-in Moshier ephemeris of the Swiss Ephemeris is used; no Swiss
+  Ephemeris data files (*.se1) are bundled.
+
+
+Other components (each under its own licence, all compatible with AGPL-3.0)
+---------------------------------------------------------------------------
+  fastapi ............... MIT
+  starlette ............. BSD-3-Clause
+  uvicorn ............... BSD-3-Clause
+  pydantic, pydantic-core MIT
+  email-validator ....... Unlicense
+  motor, pymongo ........ Apache-2.0
+  python-dotenv ......... BSD-3-Clause
+  requests .............. Apache-2.0
+  stripe ................ MIT
+  timezonefinder ........ MIT (code). Its bundled timezone boundary data comes
+                          from timezone-boundary-builder, derived from
+                          OpenStreetMap data, © OpenStreetMap contributors,
+                          Open Database License (ODbL) 1.0.
+  h3 .................... Apache-2.0
+  numpy ................. BSD-3-Clause (and bundled permissive licences)
+  cffi .................. MIT
+  pytz .................. MIT
+  tzdata ................ Apache-2.0 (IANA time zone data: public domain)
+  certifi ............... MPL-2.0
+  dnspython ............. ISC
+  idna, click ........... BSD-3-Clause
+  urllib3, anyio, h11, charset-normalizer, annotated-types ... MIT
+  typing-extensions ..... PSF-2.0
+
+The full licence texts of these components ship with each package (see its
+*.dist-info/licenses folder in the installed environment).

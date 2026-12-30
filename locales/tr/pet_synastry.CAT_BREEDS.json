@@ -1,0 +1,464 @@
+{
+ "Tekir (Tabby)": {
+  "description": "Klasik Türk sokak kedisi — bağımsız, sokağın dilinden anlayan, dirençli bir hayatta kalma ustası",
+  "traits": [
+   "sokak zekâlı",
+   "dirençli",
+   "bağımsız",
+   "becerikli",
+   "bölgesine düşkün",
+   "uyum sağlayan"
+  ]
+ },
+ "Calico": {
+  "description": "Canlı, cüretkâr, kendine has renkleriyle güçlü kişilikli",
+  "traits": [
+   "canlı",
+   "cüretkâr",
+   "bağımsız",
+   "iradeli",
+   "sevgisini kendi bildiği gibi gösteren",
+   "atak"
+  ]
+ },
+ "Tuxedo": {
+  "description": "Siyah-beyaz belirgin desenleriyle çekici, akıllı ve sokulgan kediler",
+  "traits": [
+   "çekici",
+   "akıllı",
+   "girişken",
+   "kendinden emin",
+   "oyuncu",
+   "duygularını belli eden"
+  ]
+ },
+ "Smoke": {
+  "description": "Gümüş uçlu tüyleriyle gizemli, zarif ve sessizce gözlemci",
+  "traits": [
+   "gizemli",
+   "gözlemci",
+   "sessiz",
+   "zarif",
+   "sezgili",
+   "seçici"
+  ]
+ },
+ "Tortoiseshell": {
+  "description": "Ateşliliği, sadakati ve dolu dolu kişiliğiyle ünlü — meşhur \"kaplumbağa tavrı\"yla bilinir",
+  "traits": [
+   "atak",
+   "sadık",
+   "fikir sahibi",
+   "tutkulu",
+   "konuşkan",
+   "tek kişinin kedisi"
+  ]
+ },
+ "Mixed Breed": {
+  "description": "Çeşitli kişiliklere sahip eşsiz karışımlar — her biri gerçekten tek",
+  "traits": [
+   "eşsiz",
+   "uyumlu",
+   "dirençli",
+   "çeşitli",
+   "şaşırtıcı",
+   "dayanıklı"
+  ]
+ },
+ "Domestic Shorthair": {
+  "description": "Dünyanın en yaygın kedisi — çok yönlü, kolay huylu ve sonsuz çeşitlilikte",
+  "traits": [
+   "çok yönlü",
+   "dayanıklı",
+   "uyumlu",
+   "dengeli",
+   "bağımsız",
+   "çeşit çeşit"
+  ]
+ },
+ "Domestic Longhair": {
+  "description": "Çeşitli kişiliklere sahip, pofuduk, nazik ve birbirinden farklı uzun tüylü kediler",
+  "traits": [
+   "nazik",
+   "pofuduk",
+   "çeşit çeşit",
+   "sevecen",
+   "sakin",
+   "güzel"
+  ]
+ },
+ "Unknown / Stray": {
+  "description": "Vahşi bir bilgeliğe sahip, sokakta doğmuş hayatta kalanlar — sabırla yaklaş, sarsılmaz bir sadakat kazan",
+  "traits": [
+   "hayatta kalan",
+   "temkinli",
+   "bağ kurunca sadık",
+   "bağımsız",
+   "vahşi bilgelik",
+   "dirençli"
+  ]
+ },
+ "Persian": {
+  "description": "Nazik, sessiz ve tatlı huylu kucak kedileri",
+  "traits": [
+   "sakin",
+   "nazik",
+   "sadık",
+   "sessiz",
+   "sevecen",
+   "rutin sever"
+  ]
+ },
+ "Maine Coon": {
+  "description": "Köpeği andıran kişilikleriyle nazik devler",
+  "traits": [
+   "dost canlısı",
+   "zeki",
+   "oyuncu",
+   "sadık",
+   "girişken",
+   "maceracı"
+  ]
+ },
+ "Siamese": {
+  "description": "Konuşkan, zeki ve derin bağ kuran yol arkadaşları",
+  "traits": [
+   "konuşkan",
+   "talepkâr",
+   "zeki",
+   "sadık",
+   "sosyal",
+   "meraklı"
+  ]
+ },
+ "British Shorthair": {
+  "description": "Sakin, kolay huylu ve ağırbaşlı yol arkadaşları",
+  "traits": [
+   "ağırbaşlı",
+   "sakin",
+   "bağımsız",
+   "sadık",
+   "çekingen",
+   "sabırlı"
+  ]
+ },
+ "Ragdoll": {
+  "description": "Uysal, sevecen ve rahat kucak kedileri",
+  "traits": [
+   "uysal",
+   "güvenen",
+   "sevecen",
+   "rahat tavırlı",
+   "nazik",
+   "bağlı"
+  ]
+ },
+ "Bengal": {
+  "description": "Atletik, enerjik ve vahşi görünümlü yol arkadaşları",
+  "traits": [
+   "atletik",
+   "enerjik",
+   "meraklı",
+   "zeki",
+   "vahşi",
+   "oyuncu"
+  ]
+ },
+ "Abyssinian": {
+  "description": "Hareketli, oyuncu ve son derece zeki kâşifler",
+  "traits": [
+   "meraklı",
+   "hareketli",
+   "zeki",
+   "oyuncu",
+   "sosyal",
+   "maceracı"
+  ]
+ },
+ "Scottish Fold": {
+  "description": "Tatlı huylu, uyumlu ve sevecen yol arkadaşları",
+  "traits": [
+   "tatlı",
+   "uyumlu",
+   "sadık",
+   "nazik",
+   "meraklı",
+   "sevecen"
+  ]
+ },
+ "Sphynx": {
+  "description": "Enerjik, sevecen ve ilgi bekleyen dışa dönükler",
+  "traits": [
+   "dışa dönük",
+   "sevecen",
+   "oyuncu",
+   "sıcak",
+   "sosyal",
+   "ilgi bekleyen"
+  ]
+ },
+ "Russian Blue": {
+  "description": "Nazik, utangaç ve tek bir kişiye bağlanan sadık kediler",
+  "traits": [
+   "utangaç",
+   "sadık",
+   "nazik",
+   "zeki",
+   "çekingen",
+   "bağlı"
+  ]
+ },
+ "Burmese": {
+  "description": "İnsan odaklı, oyuncu ve köpeği andıran yol arkadaşları",
+  "traits": [
+   "sosyal",
+   "oyuncu",
+   "sadık",
+   "enerjik",
+   "sevecen",
+   "köpek gibi"
+  ]
+ },
+ "Birman": {
+  "description": "Nazik, sessiz ve sevecen kutsal kediler",
+  "traits": [
+   "nazik",
+   "ruhani",
+   "sevecen",
+   "sessiz",
+   "bağlı",
+   "huzurlu"
+  ]
+ },
+ "Norwegian Forest Cat": {
+  "description": "Bağımsız, atletik ve nazik orman ruhları",
+  "traits": [
+   "bağımsız",
+   "atletik",
+   "nazik",
+   "sabırlı",
+   "doğal",
+   "dirençli"
+  ]
+ },
+ "Exotic Shorthair": {
+  "description": "Sakin, tatlı ve kolay huylu İran kedisi akrabaları",
+  "traits": [
+   "sakin",
+   "tatlı",
+   "oyuncu",
+   "sevecen",
+   "kolay huylu",
+   "sessiz"
+  ]
+ },
+ "Tonkinese": {
+  "description": "Sosyal, zeki ve yaramaz şovmenler",
+  "traits": [
+   "sosyal",
+   "zeki",
+   "yaramaz",
+   "sevecen",
+   "oyuncu",
+   "konuşkan"
+  ]
+ },
+ "Turkish Angora": {
+  "description": "Zarif, oyuncu ve kararlı doğal hazineler",
+  "traits": [
+   "zarif",
+   "oyuncu",
+   "kararlı",
+   "zeki",
+   "zarafetli",
+   "dik başlı"
+  ]
+ },
+ "Turkish Van": {
+  "description": "Enerjik, suyu seven ve son derece bağımsız Türk kedileri",
+  "traits": [
+   "enerjik",
+   "suyu seven",
+   "bağımsız",
+   "atletik",
+   "sadık",
+   "cesur"
+  ]
+ },
+ "Bombay": {
+  "description": "Sevecen, oyuncu ve köpeği andıran minik panterler",
+  "traits": [
+   "sevecen",
+   "oyuncu",
+   "zeki",
+   "sadık",
+   "ilgi bekleyen",
+   "sıcak"
+  ]
+ },
+ "Devon Rex": {
+  "description": "Peri gibi, oyuncu ve son derece sosyal palyaçolar",
+  "traits": [
+   "oyuncu",
+   "yaramaz",
+   "sevecen",
+   "zeki",
+   "palyaço ruhlu",
+   "sosyal"
+  ]
+ },
+ "Ragamuffin": {
+  "description": "Uysal, sabırlı ve son derece sevecen oyuncak ayılar",
+  "traits": [
+   "uysal",
+   "sabırlı",
+   "sevecen",
+   "güvenen",
+   "nazik",
+   "sevgi dolu"
+  ]
+ },
+ "American Shorthair": {
+  "description": "Kolay huylu, uyumlu ve aile dostu yol arkadaşları",
+  "traits": [
+   "uyumlu",
+   "dost canlısı",
+   "bağımsız",
+   "dayanıklı",
+   "kolay huylu",
+   "dengeli"
+  ]
+ },
+ "Himalayan": {
+  "description": "Tatlı, uysal ve bağlı İran-Siyam melezleri",
+  "traits": [
+   "tatlı",
+   "uysal",
+   "bağlı",
+   "sakin",
+   "nazik",
+   "güzel"
+  ]
+ },
+ "Somali": {
+  "description": "Hareketli, zeki, tilkiyi andıran uzun tüylü Habeş kedileri",
+  "traits": [
+   "hareketli",
+   "zeki",
+   "meraklı",
+   "oyuncu",
+   "tilki gibi",
+   "maceracı"
+  ]
+ },
+ "Chartreux": {
+  "description": "Sessiz, gözlemci ve gülümseyen Fransız yol arkadaşları",
+  "traits": [
+   "sessiz",
+   "gözlemci",
+   "sadık",
+   "nazik",
+   "zeki",
+   "sabırlı"
+  ]
+ },
+ "Oriental Shorthair": {
+  "description": "Konuşkan, zeki ve son derece sosyal Siyam akrabaları",
+  "traits": [
+   "konuşkan",
+   "zeki",
+   "sosyal",
+   "talepkâr",
+   "sadık",
+   "duygularını belli eden"
+  ]
+ },
+ "Cornish Rex": {
+  "description": "Atletik, maceracı ve hep yavru kedi gibi kalan",
+  "traits": [
+   "atletik",
+   "maceracı",
+   "oyuncu",
+   "meraklı",
+   "enerjik",
+   "akrobatik"
+  ]
+ },
+ "Aegean Cat": {
+  "description": "Ege kıyılarının sosyal, canlı ada kedisi — meraklı, oyuncu ve sudan hoşlanan bir dost",
+  "traits": [
+   "girişken",
+   "oyuncu",
+   "meraklı",
+   "uyumlu",
+   "suyu seven",
+   "zeki"
+  ]
+ },
+ "Anatolian Cat": {
+  "description": "Anadolu'nun dayanıklı, uyumlu kısa tüylüsü — bağımsız, oyuncu ve hiç nazlı değil",
+  "traits": [
+   "uyumlu",
+   "bağımsız",
+   "oyuncu",
+   "meraklı",
+   "dayanıklı",
+   "becerikli"
+  ]
+ },
+ "Siberian": {
+  "description": "Güçlü, sevecen orman kedisi — gür tüylü ve köpek gibi oyuncu bir yanı var",
+  "traits": [
+   "sevecen",
+   "oyuncu",
+   "atletik",
+   "köpek gibi",
+   "zeki",
+   "sadık"
+  ]
+ },
+ "British Longhair": {
+  "description": "British Shorthair'in peluş tüylü kuzeni — rahat ve sessizce sevecen",
+  "traits": [
+   "sakin",
+   "ağırbaşlı",
+   "kolay huylu",
+   "çekingen",
+   "sabırlı",
+   "nazik"
+  ]
+ },
+ "Egyptian Mau": {
+  "description": "Hızlı, benekli ve hassas — ailesine sıkıca bağlanan sadık bir kedi",
+  "traits": [
+   "atletik",
+   "sadık",
+   "hassas",
+   "oyuncu",
+   "zeki",
+   "seçici"
+  ]
+ },
+ "Korat": {
+  "description": "Tayland'ın gümüş mavisi nazik kedisi — sakin, bağlı ve en çok insanının yanında mutlu",
+  "traits": [
+   "nazik",
+   "bağlı",
+   "sessiz",
+   "zeki",
+   "sadık",
+   "hassas"
+  ]
+ },
+ "Ocicat": {
+  "description": "Vahşi görünümlü ama insan sever benekli kedi — dışa dönük, çabuk öğrenen ve enerji dolu",
+  "traits": [
+   "sokulgan",
+   "atletik",
+   "sosyal",
+   "oyuncu",
+   "zeki",
+   "kendinden emin"
+  ]
+ }
+}

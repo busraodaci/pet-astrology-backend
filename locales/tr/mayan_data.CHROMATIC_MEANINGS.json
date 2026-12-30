@@ -1,0 +1,27 @@
+{
+ "polar": {
+  "name": "Kutup Dünya Ailesi",
+  "function": "alıcı",
+  "theme": "Kutup kin'leri alır — yeni frekansı ilk onlar karşılar ve gezegenin eksenini belirleyen kutuplar gibi onu sabit tutar."
+ },
+ "cardinal": {
+  "name": "Kardinal Dünya Ailesi",
+  "function": "katalizör",
+  "theme": "Kardinal kin'ler harekete geçirir — işleri başlatır, gelen bir dürtüyü canlı bir başlangıca dönüştürürler."
+ },
+ "core": {
+  "name": "Çekirdek Dünya Ailesi",
+  "function": "kanal",
+  "theme": "Çekirdek kin'ler aktarır — ailenin kalbinde enerjiyi bir biçimden ötekine çevirir ve akışta tutarlar."
+ },
+ "signal": {
+  "name": "Sinyal Dünya Ailesi",
+  "function": "verici",
+  "theme": "Sinyal kin'leri yayar — anlamı başkaları için görünür kılan yayıncılar ve bağlantı kuruculardır."
+ },
+ "gateway": {
+  "name": "Geçit Dünya Ailesi",
+  "function": "açıcı",
+  "theme": "Geçit kin'leri açar — sıradakine yol açan eşik bekçileridir."
+ }
+}

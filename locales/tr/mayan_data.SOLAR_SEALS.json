@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Kırmızı Ejderha",
+  "essence": "ilksel güven",
+  "power": "doğum",
+  "action": "beslemek",
+  "theme": "Kadim ana — ilksel sular. Tüm oluşların tohumu."
+ },
+ {
+  "name": "Beyaz Rüzgâr",
+  "essence": "nefes, ruh",
+  "power": "iletişim",
+  "action": "ilham vermek",
+  "theme": "İçinden geçen ruh. Hakikati söylemek, görünmeyen akım."
+ },
+ {
+  "name": "Mavi Gece",
+  "essence": "sezgi, düş",
+  "power": "bolluk",
+  "action": "düş kurmak",
+  "theme": "Karanlığın içinde saklı kozmik bolluk. İçsel sığınak."
+ },
+ {
+  "name": "Sarı Tohum",
+  "essence": "farkındalık, uyanış",
+  "power": "çiçeklenme",
+  "action": "hedeflemek",
+  "theme": "Sabırlı filizlenme. Özenle ekilen, vakti gelince çiçek açar."
+ },
+ {
+  "name": "Kırmızı Yılan",
+  "essence": "yaşam gücü, kundalini",
+  "power": "içgüdü",
+  "action": "hayatta kalmak",
+  "theme": "Bedenin bilgeliği. Duyusal zekâ, canlı akım."
+ },
+ {
+  "name": "Beyaz Dünyalar Arası Köprü",
+  "essence": "fırsat, bırakış",
+  "power": "eşitleme",
+  "action": "teslim olmak",
+  "theme": "Eşik. Dünyalar senin ellerinde biter ve başlar."
+ },
+ {
+  "name": "Mavi El",
+  "essence": "bilmek, başarı",
+  "power": "şifa",
+  "action": "bilmek",
+  "theme": "Ustalıklı bilgi. Onaran, yapan, tamamlayan el."
+ },
+ {
+  "name": "Sarı Yıldız",
+  "essence": "uyum, güzellik",
+  "power": "zarafet",
+  "action": "güzelleştirmek",
+  "theme": "Sekiz köşeli yıldız. Sanat, uyum, bilinçli zarafet."
+ },
+ {
+  "name": "Kırmızı Ay",
+  "essence": "evrensel su",
+  "power": "arındırma",
+  "action": "akmak",
+  "theme": "Hatırlayan beden. Duygu gelgitleri, derin arınma."
+ },
+ {
+  "name": "Beyaz Köpek",
+  "essence": "sadakat, kalp",
+  "power": "sevgi",
+  "action": "rehberlik etmek",
+  "theme": "Dünyalar arasında sadık rehber. Kalbin bilgisi, koşulsuz sevgi."
+ },
+ {
+  "name": "Mavi Maymun",
+  "essence": "oyunbaz büyü",
+  "power": "yanılsama",
+  "action": "oynamak",
+  "theme": "Hilebaz sanatçı. Gerçek olmayanı açığa çıkaran kutsal oyun."
+ },
+ {
+  "name": "Sarı İnsan",
+  "essence": "özgür irade, bilgelik",
+  "power": "etki",
+  "action": "seçmek",
+  "theme": "Bilgelik yolu. Bilinçli seçim, insan olmanın armağanı."
+ },
+ {
+  "name": "Kırmızı Gök Gezgini",
+  "essence": "keşif, kehanet",
+  "power": "uyanıklık",
+  "action": "keşfetmek",
+  "theme": "Yer ile gök arasındaki sütun. Yeni alanların öncüsü."
+ },
+ {
+  "name": "Beyaz Büyücü",
+  "essence": "zamansızlık, büyü",
+  "power": "büyüleyicilik",
+  "action": "büyülemek",
+  "theme": "Alıcı şaman. Düşünceden daha derin bir dinginlik."
+ },
+ {
+  "name": "Mavi Kartal",
+  "essence": "vizyon, zihin",
+  "power": "yaratma",
+  "action": "öngörmek",
+  "theme": "Yüksekten bakış. Uçsuz bucaksız ufuklara yayılan örüntü."
+ },
+ {
+  "name": "Sarı Savaşçı",
+  "essence": "zekâ, cesaret",
+  "power": "sorgulama",
+  "action": "sorgulamak",
+  "theme": "Korkusuz arayış. Korkunun içinden yürüyen cesur zihin."
+ },
+ {
+  "name": "Kırmızı Dünya",
+  "essence": "evrim, eşzamanlılık",
+  "power": "yön bulma",
+  "action": "evrilmek",
+  "theme": "Yaşayan gezegen. Eşzamanlı rehberlik, evrimin nabzı."
+ },
+ {
+  "name": "Beyaz Ayna",
+  "essence": "sonsuzluk, yansıma",
+  "power": "ayırt etme",
+  "action": "yansıtmak",
+  "theme": "Kusursuz ayna. Olan, tam olduğu gibi."
+ },
+ {
+  "name": "Mavi Fırtına",
+  "essence": "dönüşüm, katalizör",
+  "power": "kendini yeniden üretme",
+  "action": "katalizlemek",
+  "theme": "Arındıran fırtına. Yeniyi doğuran sürtünme."
+ },
+ {
+  "name": "Sarı Güneş",
+  "essence": "aydınlanma, yaşam",
+  "power": "yükseliş",
+  "action": "aydınlatmak",
+  "theme": "Tamamlanmış alev. Kaynak ışığı, tam mevcudiyet."
+ }
+]

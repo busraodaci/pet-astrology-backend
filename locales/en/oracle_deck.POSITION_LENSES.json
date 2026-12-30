@@ -1,0 +1,74 @@
+{
+ "past": {
+  "lens": "what is being released",
+  "voice": "The {tone_name} {seal_name} watched over what you are now leaving behind.",
+  "verb_phase": "has done its work",
+  "invitation": "Honour what it gave you. Release without grief."
+ },
+ "present": {
+  "lens": "where the energy lives now",
+  "voice": "The {tone_name} {seal_name} is alive in you today.",
+  "verb_phase": "is moving through you now",
+  "invitation": "Sit with the question this card is asking right now."
+ },
+ "future": {
+  "lens": "what is approaching",
+  "voice": "The {tone_name} {seal_name} is the gift moving toward you.",
+  "verb_phase": "is on its way",
+  "invitation": "Prepare to meet it with curiosity, not control."
+ },
+ "east": {
+  "lens": "what is being born",
+  "voice": "From the East — the chamber of beginnings — the {tone_name} {seal_name} announces itself.",
+  "verb_phase": "is the spark being lit",
+  "invitation": "Begin before the shape is known."
+ },
+ "north": {
+  "lens": "what is being learned",
+  "voice": "From the North — the chamber of clarity — the {tone_name} {seal_name} brings its lesson.",
+  "verb_phase": "is the teaching forming around you",
+  "invitation": "Slow down enough to receive what wants to be known."
+ },
+ "west": {
+  "lens": "what is being burned away",
+  "voice": "From the West — the chamber of inner alchemy — the {tone_name} {seal_name} stands at the threshold.",
+  "verb_phase": "is the fire that purifies",
+  "invitation": "Let what is ending, end. The form returns to its source."
+ },
+ "south": {
+  "lens": "what is being given",
+  "voice": "From the South — the chamber of offering — the {tone_name} {seal_name} is the fruit you are now bearing.",
+  "verb_phase": "is what you are being asked to give",
+  "invitation": "Share the gift before you finish needing it for yourself."
+ },
+ "centre": {
+  "lens": "the heart of the question",
+  "voice": "At the centre of the spread, the {tone_name} {seal_name} holds the heart of what you asked.",
+  "verb_phase": "is the still axis around which the others turn",
+  "invitation": "Return to this card if any of the others stir you. It is the question's own answer to itself."
+ },
+ "self": {
+  "lens": "the energy you bring",
+  "voice": "The {tone_name} {seal_name} is the frequency you are emitting.",
+  "verb_phase": "is what you are sending into the field",
+  "invitation": "Notice the part of you that is loudest right now — that is what others meet first."
+ },
+ "other": {
+  "lens": "the energy meeting you",
+  "voice": "The {tone_name} {seal_name} is what is showing up across from you.",
+  "verb_phase": "is what is meeting your gaze",
+  "invitation": "Listen for what they are saying without saying it."
+ },
+ "bond": {
+  "lens": "the field between you",
+  "voice": "Between the two of you, the {tone_name} {seal_name} forms the third presence.",
+  "verb_phase": "is the energy you are weaving together",
+  "invitation": "Tend the field. Both of you are responsible for what it becomes."
+ },
+ "card": {
+  "lens": "the answer the cards offer",
+  "voice": "The {tone_name} {seal_name} is the card the deck offered for this moment.",
+  "verb_phase": "is the energy speaking now",
+  "invitation": "Sit with what arrives. The deck answers what is asked."
+ }
+}

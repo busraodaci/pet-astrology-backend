@@ -1,0 +1,27 @@
+{
+ "polar": {
+  "name": "Polar Earth Family",
+  "function": "receiver",
+  "theme": "Polar kins receive — they take in the new frequency first and hold it steady, like the poles that set the planet's axis."
+ },
+ "cardinal": {
+  "name": "Cardinal Earth Family",
+  "function": "catalyst",
+  "theme": "Cardinal kins catalyse — they set things in motion and turn a received impulse into a living start."
+ },
+ "core": {
+  "name": "Core Earth Family",
+  "function": "channel",
+  "theme": "Core kins transduce — at the heart of the family they translate energy from one form into another and keep it flowing."
+ },
+ "signal": {
+  "name": "Signal Earth Family",
+  "function": "transmitter",
+  "theme": "Signal kins transmit — they are the broadcasters and connectors who make meaning visible to others."
+ },
+ "gateway": {
+  "name": "Gateway Earth Family",
+  "function": "opener",
+  "theme": "Gateway kins open — they are the threshold-keepers who open the way for what comes next."
+ }
+}

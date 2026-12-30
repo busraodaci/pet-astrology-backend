@@ -1,0 +1,32 @@
+{
+ "1": {
+  "name": "Dönüşün Kırmızı Doğu Kalesi",
+  "direction": "Doğu",
+  "function": "doğum, kaynağa ulaşma, başlatma",
+  "theme": "Köken ateşi. Yeni kimliklerin, fikirlerin ve dürtülerin ilk kez tutuştuğu oda burası. Burada oturmak, başlangıçların kıvılcımını taşımaktır — şekil belli olmadan yola çıkabilme cesaretini."
+ },
+ "2": {
+  "name": "Geçişin Beyaz Kuzey Kalesi",
+  "direction": "Kuzey",
+  "function": "incelme, arınma, öğrenme",
+  "theme": "Bilgelik bekçilerinin odası. Doğu'nun ham ateşi burada sınanır, inceltilir, öğretilir. Bu kalede yaşamak, doğuştan bir öğrenci-öğretmen olmaktır — bilgiyi toplar, berraklığı aktarırsın."
+ },
+ "3": {
+  "name": "Yanışın Mavi Batı Kalesi",
+  "direction": "Batı",
+  "function": "dönüşüm, bırakma, bitip yeniden doğma",
+  "theme": "İçsel simyanın odası. Kuzey'de öğrenilen her şey burada özüne kadar yakılır. Burada oturmak, dönüşümü kendi doğal ortamın olarak tanımaktır — sonlar başarısızlık değil, kapıdır."
+ },
+ "4": {
+  "name": "Verişin Sarı Güney Kalesi",
+  "direction": "Güney",
+  "function": "olgunlaşma, ermek, sunmak",
+  "theme": "Meyve verme odası. Batı'da dövülüp biçimlenen şey burada olgunlaşır ve karşılıksız sunulur. Burada yaşamak, cömertliği en doğal hâlin olarak taşımaktır — ağaç daha farkına bile varmadan meyveyi paylaşmak."
+ },
+ "5": {
+  "name": "Büyünün Yeşil Merkez Kalesi",
+  "direction": "Merkez",
+  "function": "eşzamanlılık, büyü, bütünleşme",
+  "theme": "Gizli beşinci yön — dört yönün buluştuğu haçın merkezi. Burada zaman bükülür, büyü sıradanlaşır. Yeşil Kale'de oturmak, eşzamanlılığa yakın yaşamaktır; tüm yolculuğun derin bütünleşmesidir."
+ }
+}

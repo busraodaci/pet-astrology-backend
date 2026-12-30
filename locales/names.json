@@ -1,0 +1,38 @@
+{
+ "en": {
+  "planet": {"Sun":"Sun","Moon":"Moon","Mercury":"Mercury","Venus":"Venus","Mars":"Mars","Jupiter":"Jupiter","Saturn":"Saturn","Uranus":"Uranus","Neptune":"Neptune","Pluto":"Pluto","North Node":"North Node","South Node":"South Node","Chiron":"Chiron","Ascendant":"Ascendant","Midheaven":"Midheaven"},
+  "sign": {"Aries":"Aries","Taurus":"Taurus","Gemini":"Gemini","Cancer":"Cancer","Leo":"Leo","Virgo":"Virgo","Libra":"Libra","Scorpio":"Scorpio","Sagittarius":"Sagittarius","Capricorn":"Capricorn","Aquarius":"Aquarius","Pisces":"Pisces"},
+  "aspect": {"Conjunction":"Conjunction","Sextile":"Sextile","Square":"Square","Trine":"Trine","Opposition":"Opposition","Quincunx":"Quincunx","Semisextile":"Semisextile","Semisquare":"Semisquare","Sesquiquadrate":"Sesquiquadrate"},
+  "element": {"Fire":"Fire","Earth":"Earth","Air":"Air","Water":"Water"},
+  "modality": {"Cardinal":"Cardinal","Fixed":"Fixed","Mutable":"Mutable"},
+  "house": "House {n}",
+  "terms": {"natal_chart":"Natal Chart","sun_sign":"Sun Sign","moon_sign":"Moon Sign","rising":"Ascendant","retrograde":"Retrograde","transit":"Transit","synastry":"Synastry","sabian_symbol":"Sabian Symbol","decan":"Decan","galactic_signature":"Galactic Signature","kin":"Kin","galactic_tone":"Galactic Tone","solar_seal":"Solar Seal","oracle":"Oracle","life_map":"Life Map","life_cycles":"Life Cycles","pet_synastry":"Pet Synastry"}
+ },
+ "tr": {
+  "planet": {"Sun":"Güneş","Moon":"Ay","Mercury":"Merkür","Venus":"Venüs","Mars":"Mars","Jupiter":"Jüpiter","Saturn":"Satürn","Uranus":"Uranüs","Neptune":"Neptün","Pluto":"Plüton","North Node":"Kuzey Ay Düğümü","South Node":"Güney Ay Düğümü","Chiron":"Kiron","Ascendant":"Yükselen","Midheaven":"Tepe Noktası (MC)"},
+  "sign": {"Aries":"Koç","Taurus":"Boğa","Gemini":"İkizler","Cancer":"Yengeç","Leo":"Aslan","Virgo":"Başak","Libra":"Terazi","Scorpio":"Akrep","Sagittarius":"Yay","Capricorn":"Oğlak","Aquarius":"Kova","Pisces":"Balık"},
+  "aspect": {"Conjunction":"Kavuşum","Sextile":"Altmışlık","Square":"Kare","Trine":"Üçgen","Opposition":"Karşıtlık","Quincunx":"Quincunx (150°)","Semisextile":"Yarım Altmışlık","Semisquare":"Yarım Kare","Sesquiquadrate":"Bir Buçuk Kare"},
+  "element": {"Fire":"Ateş","Earth":"Toprak","Air":"Hava","Water":"Su"},
+  "modality": {"Cardinal":"Öncü","Fixed":"Sabit","Mutable":"Değişken"},
+  "house": "{n}. Ev",
+  "terms": {"natal_chart":"Doğum Haritası","sun_sign":"Güneş Burcu","moon_sign":"Ay Burcu","rising":"Yükselen","retrograde":"Retro","transit":"Transit","synastry":"Sinastri","sabian_symbol":"Sabian Sembolü","decan":"Dekan","galactic_signature":"Galaktik İmza","kin":"Kin","galactic_tone":"Galaktik Ton","solar_seal":"Güneş Mührü","oracle":"Kehanet","life_map":"Yaşam Haritası","life_cycles":"Yaşam Döngüleri","pet_synastry":"Evcil Hayvan Sinastrisi"}
+ },
+ "ru": {
+  "planet": {"Sun":"Солнце","Moon":"Луна","Mercury":"Меркурий","Venus":"Венера","Mars":"Марс","Jupiter":"Юпитер","Saturn":"Сатурн","Uranus":"Уран","Neptune":"Нептун","Pluto":"Плутон","North Node":"Северный узел","South Node":"Южный узел","Chiron":"Хирон","Ascendant":"Асцендент","Midheaven":"Середина неба (MC)"},
+  "sign": {"Aries":"Овен","Taurus":"Телец","Gemini":"Близнецы","Cancer":"Рак","Leo":"Лев","Virgo":"Дева","Libra":"Весы","Scorpio":"Скорпион","Sagittarius":"Стрелец","Capricorn":"Козерог","Aquarius":"Водолей","Pisces":"Рыбы"},
+  "aspect": {"Conjunction":"Соединение","Sextile":"Секстиль","Square":"Квадрат","Trine":"Трин","Opposition":"Оппозиция","Quincunx":"Квинконс","Semisextile":"Полусекстиль","Semisquare":"Полуквадрат","Sesquiquadrate":"Сесквиквадрат"},
+  "element": {"Fire":"Огонь","Earth":"Земля","Air":"Воздух","Water":"Вода"},
+  "modality": {"Cardinal":"Кардинальный","Fixed":"Фиксированный","Mutable":"Мутабельный"},
+  "house": "{n}-й дом",
+  "terms": {"natal_chart":"Натальная карта","sun_sign":"Солнечный знак","moon_sign":"Лунный знак","rising":"Асцендент","retrograde":"Ретроградный","transit":"Транзиты","synastry":"Синастрия","sabian_symbol":"Сабианский символ","decan":"Декан","galactic_signature":"Галактическая подпись","kin":"Кин","galactic_tone":"Галактический тон","solar_seal":"Солнечная печать","oracle":"Оракул","life_map":"Карта жизни","life_cycles":"Жизненные циклы","pet_synastry":"Синастрия с питомцем"}
+ },
+ "zh": {
+  "planet": {"Sun":"太阳","Moon":"月亮","Mercury":"水星","Venus":"金星","Mars":"火星","Jupiter":"木星","Saturn":"土星","Uranus":"天王星","Neptune":"海王星","Pluto":"冥王星","North Node":"北交点","South Node":"南交点","Chiron":"凯龙星","Ascendant":"上升点","Midheaven":"天顶 (MC)"},
+  "sign": {"Aries":"白羊座","Taurus":"金牛座","Gemini":"双子座","Cancer":"巨蟹座","Leo":"狮子座","Virgo":"处女座","Libra":"天秤座","Scorpio":"天蝎座","Sagittarius":"射手座","Capricorn":"摩羯座","Aquarius":"水瓶座","Pisces":"双鱼座"},
+  "aspect": {"Conjunction":"合相","Sextile":"六分相","Square":"四分相","Trine":"三分相","Opposition":"对分相","Quincunx":"梅花相","Semisextile":"十二分相","Semisquare":"半四分相","Sesquiquadrate":"补八分相"},
+  "element": {"Fire":"火象","Earth":"土象","Air":"风象","Water":"水象"},
+  "modality": {"Cardinal":"基本","Fixed":"固定","Mutable":"变动"},
+  "house": "第{n}宫",
+  "terms": {"natal_chart":"本命盘","sun_sign":"太阳星座","moon_sign":"月亮星座","rising":"上升星座","retrograde":"逆行","transit":"行运","synastry":"合盘","sabian_symbol":"萨比恩符号","decan":"十度区间","galactic_signature":"银河印记","kin":"Kin","galactic_tone":"银河调性","solar_seal":"太阳图腾","oracle":"神谕","life_map":"人生地图","life_cycles":"人生周期","pet_synastry":"宠物合盘"}
+ }
+}

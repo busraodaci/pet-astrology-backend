@@ -1,0 +1,29 @@
+.env
+.env.*
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+.mypy_cache
+.coverage
+htmlcov
+.git
+.gitignore
+.idea
+.vscode
+tests
+*.md
+README*
+
+# Local Python environments: never upload or bake into the image
+venv/
+.venv/
+env/
+# Secrets and local data (the .env patterns above already cover .env.*)
+*.pem
+*.key
+
+# Not needed at runtime
+tests_unit
+scripts

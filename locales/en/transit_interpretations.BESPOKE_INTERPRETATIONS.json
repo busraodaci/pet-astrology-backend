@@ -1,0 +1,66 @@
+{
+ "Saturn|Conjunction|Sun": {
+  "title": "Saturn Crosses Your Sun",
+  "body": "A season of consolidation over these months. Who you've become is weighed against who you set out to be: boundaries firm up, ambitions sharpen, and casual routines may no longer feel like enough. Steady, patient effort now builds something that lasts.",
+  "keywords": [
+   "maturation",
+   "responsibility",
+   "identity",
+   "boundaries"
+  ]
+ },
+ "Saturn|Square|Moon": {
+  "title": "Saturn Tests the Heart's Foundations",
+  "body": "For a while, old emotional patterns ask to be looked at honestly. You may feel more inward than usual; this is space being made for what is real. Simple routines and the company of people who steady you help.",
+  "keywords": [
+   "emotional maturity",
+   "inner work",
+   "quiet time"
+  ]
+ },
+ "Saturn|Conjunction|Moon": {
+  "title": "Saturn Meets the Moon",
+  "body": "An emotional seriousness settles in for a while. What used to feel light may feel weightier, and what used to overflow may feel contained — the heart is learning structure. Give your feelings a steady rhythm and room to be heard.",
+  "keywords": [
+   "emotional structure",
+   "containment",
+   "stillness"
+  ]
+ },
+ "Jupiter|Trine|Sun": {
+  "title": "Jupiter Supports Your Sun",
+  "body": "A period of permission to expand. Opportunities can arrive without forcing, and your natural gifts find willing audiences. Ease is easy to waste — choose where you want the extra room to go.",
+  "keywords": [
+   "opportunity",
+   "natural ease",
+   "expansion"
+  ]
+ },
+ "Pluto|Conjunction|Sun": {
+  "title": "Pluto Deepens Your Identity",
+  "body": "A slow, deep rewriting of who you take yourself to be, unfolding over a long season. What no longer feels authentic loosens its hold — in work, relationships or self-image. There's no need to rebuild quickly; give the new shape time to form.",
+  "keywords": [
+   "transformation",
+   "renewal",
+   "authenticity"
+  ]
+ },
+ "Uranus|Conjunction|Moon": {
+  "title": "Uranus Awakens the Heart",
+  "body": "Your emotional landscape is changing, sometimes without warning. What you wanted yesterday may not move you today. This is room for freedom opening up, even when it feels unfamiliar. Trust the new pulse.",
+  "keywords": [
+   "emotional freedom",
+   "sudden insight",
+   "honesty"
+  ]
+ },
+ "Neptune|Square|Sun": {
+  "title": "Neptune Softens the Self",
+  "body": "For a long season identity can feel less solid and certainty may blur. This can feel confusing, and it can also open you to something larger than yourself. Stay anchored in simple, practical routines while the inner landscape reorganises, and double-check important facts.",
+  "keywords": [
+   "dissolution",
+   "spiritual opening",
+   "groundedness"
+  ]
+ }
+}

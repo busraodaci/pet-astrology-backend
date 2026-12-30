@@ -1,0 +1,18 @@
+{
+ "conjunction": {
+  "label": "Satürn Dönüşü",
+  "voice": "Satürn, doğduğun anda bulunduğu yere geri dönüyor. Dünya senden gerçekte kim olduğunu bütünleştirmeni istiyor — kariyerin, bağlılıkların, hayatının yapısı. Geçici olan artık sağlam bir temel istiyor. Pek çok insan burada hayatının büyük eşiklerinden biriyle karşılaşır."
+ },
+ "square_first": {
+  "label": "Satürn Açılış Karesi",
+  "voice": "Satürn döngünün ilk büyük eşiği. Kurduğun yapılar dürüstlük için sıkıştırılıyor. Bu yapıcı bir sürtünme — yük taşıyamayan ne varsa yeniden gözden geçirilecek."
+ },
+ "opposition": {
+  "label": "Satürn Karşıtlığı",
+  "voice": "İki Satürn dönüşünün orta noktası. Son dönüşte ekilen tohum şimdi en dolgun ifadesine ulaşıyor — ve ne olmadığını da gösteriyor. Doruk noktası niteliğinde bir yıl; çoğu zaman ya bağlılık ya da dürüst bir bırakış ister."
+ },
+ "square_last": {
+  "label": "Satürn Kapanış Karesi",
+  "voice": "Satürn dönmeden önceki son eşik. Eski bağlılıklar dürüstçe değerlendirilmeli. Bu yıl, ileriye taşımak istediğin şeyleri toparlama ve yalnızca bir alıştırma olanı bırakma yılı."
+ }
+}

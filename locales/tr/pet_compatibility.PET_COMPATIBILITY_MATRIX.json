@@ -1,0 +1,50 @@
+{
+ "Aries": {
+  "bonding_style": "Birlikte yüksek enerjili aktivitelerden ve maceralardan keyif alan, hareketli bir oyun arkadaşısın. Heyecan verici deneyimlerle, kendiliğinden kurulan bağlarla canlanırsın.",
+  "care_approach": "Fiziksel egzersize ve zihinsel uyarıma ağırlık veren dinamik bir bakım tarzın var. Rutinlerini esnek tutar, evcil dostunun ihtiyaçlarına hızla uyum sağlarsın."
+ },
+ "Leo": {
+  "bonding_style": "Evcil dostunun dünyasının merkezi olmayı ve onu herkese göstermeyi seversin. Cömert ilginle sıcak, sevgi dolu bağlar kurarsın.",
+  "care_approach": "Cömert ve sıcak bir bakımın var: sevdiği oyuncaklar, ona özel bir köşe, fotoğraflar ve bolca övgü. Dostunun görüldüğünü bilmesini sağlar, her küçük başarısıyla gurur duyarsın."
+ },
+ "Sagittarius": {
+  "bonding_style": "Açık havada keşfe çıkmayı ve birlikte yeni deneyimler denemeyi seven bir macera arkadaşısın. Paylaşılan keşifler ve özgürlük üzerinden bağ kurarsın.",
+  "care_approach": "Dostunun bağımsızlığını destekleyen, özgürlüğü seven bir yaklaşımın var. Açık hava aktivitelerine, seyahate ve çeşitli deneyimlere önem verirsin."
+ },
+ "Taurus": {
+  "bonding_style": "Sakin bağ kurma anlarından ve fiziksel konfordan hoşlanan, istikrarlı ve güvenilir bir yol arkadaşısın. Tutarlılığınla derin ve kalıcı bağlar kurarsın.",
+  "care_approach": "Konfor, rutin ve kaliteye odaklanan tutarlı, güvenilir bir bakım sunarsın. Rahat köşelere ve acelesiz birlikte geçen zamana yatırım yaparsın. İstikrara değer verirsin."
+ },
+ "Virgo": {
+  "bonding_style": "Özenli bakıma, düzenli rutinlere ve eğitime odaklanırsın. Özenli hizmetle ve pratik ihtiyaçları karşılayarak bağ kurarsın.",
+  "care_approach": "Temizliğe ve konfora dikkat eden, sistemli ve ayrıntıcı bir bakımın var. Düzenli programlar tutar, dostunun en sevdiği şeyleri not edersin."
+ },
+ "Capricorn": {
+  "bonding_style": "Net sınırları ve beklentileri olan, yapılandırılmış bir ilişki kurarsın. Güvenilir rutinler ve emekle kazanılmış güven üzerinden bağlanırsın.",
+  "care_approach": "Uzun vadeli planlamayla disiplinli bir bakım sunarsın. Kaliteli eğitime ve istikrarlı rutinlere yatırım yaparsın. Hedef odaklı bir evcil hayvan ebeveynisin."
+ },
+ "Gemini": {
+  "bonding_style": "Zihinsel uyarıma ve oyunbaz etkileşime önem veren, iletişim dolu bir ilişki kurarsın. Numaralar ve oyunlar öğretmekten keyif alırsın.",
+  "care_approach": "Çeşitli aktiviteler ve zekâ oyunlarıyla her şeyi ilginç tutarsın. Etkileşimli oyuncakları ve zekâ mama kaplarını seversin. Dostun için sosyal oyun buluşmaları ayarlarsın."
+ },
+ "Libra": {
+  "bonding_style": "Karşılıklı sevgiye ve dengeye dayanan uyumlu bir ortaklık kurarsın. Bağ kurmak için huzurlu, güzel bir ortam yaratırsın.",
+  "care_approach": "Güzelliğe ve konfora önem veren estetik bir bakım sunarsın. Rutinlerde uyum ararsın. Karar verirken dostunun tercihlerini de hesaba katarsın."
+ },
+ "Aquarius": {
+  "bonding_style": "Karşılıklı saygıya ve bağımsızlığa dayanan eşsiz bir dostluk kurarsın. Dostunun kendine özgü kişiliğine ve tuhaflıklarına değer verirsin.",
+  "care_approach": "Dostunun bireysel doğasına saygı duyan yenilikçi bakım yöntemleri kullanırsın. Alışılmadık yaklaşımlara ve sahiplendirilmeyi bekleyen hayvanlara açıksın."
+ },
+ "Cancer": {
+  "bonding_style": "Derin duygusal bağlar kurar, evcil dostlarını ailenden biri gibi görürsün. Yol arkadaşlarına karşı son derece şefkatli ve korumacısın.",
+  "care_approach": "Şefkatli, duygusal olarak özenli bir bakım sunarsın. Güvenli, sıcacık bir yuva ortamı yaratırsın. Dostunun duygularına ve ruh hâline çok duyarlısın."
+ },
+ "Scorpio": {
+  "bonding_style": "Derin bir karşılıklı anlayışa dayanan yoğun, sadık bir bağ kurarsın. Güçlü bir duygusal bağla kendine özel, koruyucu bir ilişki oluşturursun.",
+  "care_approach": "İnce ihtiyaçlara ve tercihlere dikkat eden, kendini adamış bir bakım sunarsın. Dostunun duygularını içgüdüsel olarak okursun. Onu tüm gücünle korursun."
+ },
+ "Pisces": {
+  "bonding_style": "Duygusal anlayışla dolu, sezgisel ve empatik bir bağ kurarsın. Paylaşılan duygular ve yumuşak bir yoldaşlıkla bağlanırsın.",
+  "care_approach": "Duygusal bağa ve empatiye dayanan sezgisel bir bakım sunarsın. Dostunun ihtiyaçlarına son derece duyarlısın. Huzurlu, sakinleştirici bir ortam yaratırsın."
+ }
+}

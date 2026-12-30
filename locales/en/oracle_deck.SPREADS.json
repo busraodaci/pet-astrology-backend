@@ -1,0 +1,75 @@
+{
+ "single": {
+  "label": "Quick Card",
+  "positions": [
+   {
+    "meaning": "The card for this question"
+   }
+  ]
+ },
+ "three_card": {
+  "label": "Past · Present · Future",
+  "positions": [
+   {
+    "meaning": "What you are moving from"
+   },
+   {
+    "meaning": "Where you stand now"
+   },
+   {
+    "meaning": "What is emerging"
+   }
+  ]
+ },
+ "deep": {
+  "label": "Deep Reading",
+  "positions": [
+   {
+    "meaning": "The heart of the question"
+   },
+   {
+    "meaning": "What is being born"
+   },
+   {
+    "meaning": "What is being learned"
+   },
+   {
+    "meaning": "What is being released"
+   },
+   {
+    "meaning": "What is being given"
+   }
+  ]
+ },
+ "compass": {
+  "label": "Four Directions",
+  "positions": [
+   {
+    "meaning": "Initiation — what is being born"
+   },
+   {
+    "meaning": "Refinement — what is being learned"
+   },
+   {
+    "meaning": "Transformation — what is being released"
+   },
+   {
+    "meaning": "Offering — what is being given"
+   }
+  ]
+ },
+ "mirror": {
+  "label": "Mirror — Self · Other · Bond",
+  "positions": [
+   {
+    "meaning": "The energy you are bringing"
+   },
+   {
+    "meaning": "The energy meeting you"
+   },
+   {
+    "meaning": "The field between you"
+   }
+  ]
+ }
+}

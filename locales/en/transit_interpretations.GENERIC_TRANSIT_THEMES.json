@@ -1,0 +1,58 @@
+{
+ "Sun": {
+  "theme": "vitality and identity",
+  "lens": "where you want to shine on your own terms"
+ },
+ "Moon": {
+  "theme": "emotional weather",
+  "lens": "what your inner world is processing right now"
+ },
+ "Mercury": {
+  "theme": "thought and communication",
+  "lens": "what wants to be said, written or learned"
+ },
+ "Venus": {
+  "theme": "love, value and beauty",
+  "lens": "what draws you closer and what you cherish"
+ },
+ "Mars": {
+  "theme": "drive, action and courage",
+  "lens": "where your will wants to move"
+ },
+ "Jupiter": {
+  "theme": "growth and opportunity",
+  "lens": "where life is offering more room"
+ },
+ "Saturn": {
+  "theme": "structure and responsibility",
+  "lens": "where you are being asked to mature"
+ },
+ "Uranus": {
+  "theme": "awakening and change",
+  "lens": "where your authentic self is breaking through"
+ },
+ "Neptune": {
+  "theme": "imagination and spirit",
+  "lens": "where boundaries soften and meaning emerges"
+ },
+ "Pluto": {
+  "theme": "transformation and power",
+  "lens": "what is ready to be let go so something truer can grow"
+ },
+ "North Node": {
+  "theme": "soul direction",
+  "lens": "the direction you are growing toward"
+ },
+ "South Node": {
+  "theme": "inherited gifts",
+  "lens": "what comes easily to you and what you are ready to outgrow"
+ },
+ "Ascendant": {
+  "theme": "self-presentation and first impressions",
+  "lens": "how you meet the world and how others first see you"
+ },
+ "Midheaven": {
+  "theme": "vocation and public role",
+  "lens": "your direction in work and public life"
+ }
+}

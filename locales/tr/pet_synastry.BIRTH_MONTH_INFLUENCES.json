@@ -1,0 +1,138 @@
+{
+ "1": {
+  "traits": [
+   "dirençli",
+   "kararlı",
+   "bağımsız"
+  ],
+  "health_considerations": [
+   "soğuk günlerde ekstra sıcacık bir dinlenme köşesini sever",
+   "sıcak, sakin ev oyunlarına bayılır"
+  ],
+  "personality_notes": "Ocak'ta doğan evcil hayvanlar genellikle güçlü hayatta kalma içgüdüleri geliştirir ve daha bağımsız olabilir."
+ },
+ "2": {
+  "traits": [
+   "sezgili",
+   "eşsiz",
+   "hassas"
+  ],
+  "health_considerations": [
+   "evdeki küçük değişiklikleri fark eder — rutinleri yumuşak tut"
+  ],
+  "personality_notes": "Şubat'ta doğan dostlar çoğu zaman kendine has kişiliklere ve güçlü sezgilere sahiptir."
+ },
+ "3": {
+  "traits": [
+   "uyumlu",
+   "hayalperest",
+   "uyanan enerji"
+  ],
+  "health_considerations": [
+   "baharın yeni kokularına bayılır — bir koklama yürüyüşü ya da pencere önü ona şenlik"
+  ],
+  "personality_notes": "Mart'ta doğanlar bahar geldikçe artan bir enerji gösterir ve genellikle çok uyumludur."
+ },
+ "4": {
+  "traits": [
+   "enerjik",
+   "öncü",
+   "oyuncu"
+  ],
+  "health_considerations": [
+   "canlı bir bahar enerjisi",
+   "açık havada erken maceraları sever"
+  ],
+  "personality_notes": "Nisan'da doğanlar genellikle son derece enerjik ve öncüdür; en uygun zamanda dünyaya gelmişlerdir."
+ },
+ "5": {
+  "traits": [
+   "sosyalleşmiş",
+   "meraklı",
+   "ayakları yere basan"
+  ],
+  "health_considerations": [
+   "hareketli, sosyal bir mevsimde doğdu",
+   "yeni dostlarla yavaş yavaş tanışmaktan hoşlanır"
+  ],
+  "personality_notes": "Mayıs'ta doğanlar sosyalleşmenin en verimli mevsiminden yararlanır ve çoğunlukla uyumlu, dengeli olur."
+ },
+ "6": {
+  "traits": [
+   "iletişimci",
+   "şefkatli",
+   "oyuncu"
+  ],
+  "health_considerations": [
+   "güneşli köşeleri ve açık havayı sever",
+   "uzun, aydınlık akşamların tadını çıkarır"
+  ],
+  "personality_notes": "Haziran'da doğanlar genellikle çok sosyal ve iletişimcidir; erken gelişimleri de mükemmeldir."
+ },
+ "7": {
+  "traits": [
+   "kendinden emin",
+   "sıcak",
+   "koruyucu"
+  ],
+  "health_considerations": [
+   "sıcak günlerde serin, gölgeli bir dinlenme yeri ister"
+  ],
+  "personality_notes": "Temmuz'da doğanlar çoğunlukla koruyucu içgüdülere sahip, kendinden emin ve sıcak kişilikler geliştirir."
+ },
+ "8": {
+  "traits": [
+   "asil",
+   "dikkatli",
+   "ağırbaşlı"
+  ],
+  "health_considerations": [
+   "serin dinlenme köşelerini ve sakin öğle saatlerini sever"
+  ],
+  "personality_notes": "Ağustos'ta doğanlar çoğu zaman asil bir duruşa sahiptir ve çevrelerine dikkat ederler."
+ },
+ "9": {
+  "traits": [
+   "dengeli",
+   "sosyal",
+   "seçici"
+  ],
+  "health_considerations": [
+   "sakin rutinlere kolayca uyum sağlar"
+  ],
+  "personality_notes": "Eylül'de doğanlar genellikle dengeli bir mizaç ve sosyal bir zarafet gösterir."
+ },
+ "10": {
+  "traits": [
+   "gizemli",
+   "yoğun",
+   "çekici"
+  ],
+  "health_considerations": [
+   "günler kısalırken sıcacık saklanma köşelerine bayılır"
+  ],
+  "personality_notes": "Ekim'de doğanların çoğunlukla gizemli, yoğun ve derinlikli kişilikleri olur."
+ },
+ "11": {
+  "traits": [
+   "derin",
+   "maceracı",
+   "dirençli"
+  ],
+  "health_considerations": [
+   "kış yaklaşırken sıcak battaniyeleri ve ev içi oyunları sever"
+  ],
+  "personality_notes": "Kasım'da doğanlar derin bağlar ve dirençli bir ruh geliştirir."
+ },
+ "12": {
+  "traits": [
+   "filozof ruhlu",
+   "kararlı",
+   "bilge"
+  ],
+  "health_considerations": [
+   "sıcacık bir kış yuvasını ve ağır akan, huzurlu akşamları sever"
+  ],
+  "personality_notes": "Aralık'ta doğanlar çoğu zaman bilge, yaşlı ruh kişiliklere sahiptir."
+ }
+}

@@ -1,0 +1,541 @@
+{
+ "Mixed Breed Dog": {
+  "description": "Unique combinations with diverse personalities - often wonderfully adaptable",
+  "traits": [
+   "unique",
+   "adaptable",
+   "resilient",
+   "loyal",
+   "surprising",
+   "hardy"
+  ]
+ },
+ "Street Dog / Stray": {
+  "description": "Street-born survivors with wild wisdom - loyal once trust is earned",
+  "traits": [
+   "survivor",
+   "cautious",
+   "loyal_once_bonded",
+   "independent",
+   "street-smart",
+   "resilient"
+  ]
+ },
+ "Chihuahua": {
+  "description": "Tiny but mighty - loyal, sassy, and fiercely devoted to their person",
+  "traits": [
+   "bold",
+   "loyal",
+   "sassy",
+   "alert",
+   "devoted",
+   "feisty"
+  ]
+ },
+ "French Bulldog": {
+  "description": "Playful, adaptable, and affectionate companions with big personalities",
+  "traits": [
+   "playful",
+   "adaptable",
+   "affectionate",
+   "charming",
+   "easygoing",
+   "comical"
+  ]
+ },
+ "Pomeranian": {
+  "description": "Fluffy, spirited, and boldly confident little lions",
+  "traits": [
+   "bold",
+   "spirited",
+   "intelligent",
+   "alert",
+   "confident",
+   "extroverted"
+  ]
+ },
+ "Yorkshire Terrier": {
+  "description": "Elegant, feisty, and surprisingly brave for their size",
+  "traits": [
+   "feisty",
+   "brave",
+   "elegant",
+   "spirited",
+   "affectionate",
+   "terrier-tenacity"
+  ]
+ },
+ "Shih Tzu": {
+  "description": "Affectionate, outgoing, and born to be pampered",
+  "traits": [
+   "affectionate",
+   "outgoing",
+   "gentle",
+   "playful",
+   "trusting",
+   "loyal"
+  ]
+ },
+ "Dachshund": {
+  "description": "Curious, brave, and surprisingly stubborn little hounds",
+  "traits": [
+   "curious",
+   "brave",
+   "stubborn",
+   "clever",
+   "devoted",
+   "bold"
+  ]
+ },
+ "Pug": {
+  "description": "Charming, mischievous, and loving clowns",
+  "traits": [
+   "charming",
+   "mischievous",
+   "loving",
+   "sociable",
+   "playful",
+   "even-tempered"
+  ]
+ },
+ "Beagle": {
+  "description": "Friendly, curious, and scent-driven explorers",
+  "traits": [
+   "friendly",
+   "curious",
+   "merry",
+   "determined",
+   "gentle",
+   "pack-oriented"
+  ]
+ },
+ "Cocker Spaniel": {
+  "description": "Happy, gentle, and eager to please family dogs",
+  "traits": [
+   "happy",
+   "gentle",
+   "eager_to_please",
+   "trusting",
+   "playful",
+   "sensitive"
+  ]
+ },
+ "Border Collie": {
+  "description": "Brilliant, energetic, and workaholic herders",
+  "traits": [
+   "brilliant",
+   "energetic",
+   "intense",
+   "loyal",
+   "workaholic",
+   "responsive"
+  ]
+ },
+ "Australian Shepherd": {
+  "description": "Smart, work-oriented, and exuberant herders",
+  "traits": [
+   "smart",
+   "exuberant",
+   "work-oriented",
+   "loyal",
+   "protective",
+   "athletic"
+  ]
+ },
+ "Bulldog (English)": {
+  "description": "Calm, courageous, and friendly couch potatoes",
+  "traits": [
+   "calm",
+   "courageous",
+   "friendly",
+   "dignified",
+   "stubborn",
+   "loyal"
+  ]
+ },
+ "Boxer": {
+  "description": "Fun-loving, loyal, and eternally puppy-like athletes",
+  "traits": [
+   "fun-loving",
+   "loyal",
+   "playful",
+   "patient",
+   "protective",
+   "energetic"
+  ]
+ },
+ "Golden Retriever": {
+  "description": "Friendly, reliable, and devoted family companions",
+  "traits": [
+   "friendly",
+   "reliable",
+   "devoted",
+   "intelligent",
+   "eager_to_please",
+   "gentle"
+  ]
+ },
+ "Labrador Retriever": {
+  "description": "Outgoing, active, and friendly all-around family dogs",
+  "traits": [
+   "outgoing",
+   "active",
+   "friendly",
+   "trusting",
+   "gentle",
+   "athletic"
+  ]
+ },
+ "German Shepherd": {
+  "description": "Loyal, confident, and courageous working dogs",
+  "traits": [
+   "loyal",
+   "confident",
+   "courageous",
+   "smart",
+   "protective",
+   "versatile"
+  ]
+ },
+ "Rottweiler": {
+  "description": "Loyal, confident, and powerful guardians with a gentle side",
+  "traits": [
+   "loyal",
+   "confident",
+   "powerful",
+   "calm",
+   "protective",
+   "devoted"
+  ]
+ },
+ "Doberman Pinscher": {
+  "description": "Loyal, fearless, and elegant athletic companions",
+  "traits": [
+   "loyal",
+   "fearless",
+   "elegant",
+   "alert",
+   "intelligent",
+   "athletic"
+  ]
+ },
+ "Great Dane": {
+  "description": "Gentle giants - friendly, dependable, and patient",
+  "traits": [
+   "gentle",
+   "friendly",
+   "dependable",
+   "patient",
+   "moderate_energy",
+   "sweet"
+  ]
+ },
+ "Siberian Husky": {
+  "description": "Outgoing, mischievous, and free-spirited adventurers",
+  "traits": [
+   "outgoing",
+   "mischievous",
+   "free-spirited",
+   "friendly",
+   "adventurous",
+   "pack-oriented"
+  ]
+ },
+ "Alaskan Malamute": {
+  "description": "Powerful, independent, and loyal pack workers",
+  "traits": [
+   "powerful",
+   "independent",
+   "loyal",
+   "dignified",
+   "hardworking",
+   "pack-oriented"
+  ]
+ },
+ "Bernese Mountain Dog": {
+  "description": "Good-natured, calm, and strong family dogs",
+  "traits": [
+   "good-natured",
+   "calm",
+   "strong",
+   "affectionate",
+   "loyal",
+   "versatile"
+  ]
+ },
+ "Saint Bernard": {
+  "description": "Gentle giants known for patience and watchful care",
+  "traits": [
+   "gentle",
+   "patient",
+   "watchful",
+   "friendly",
+   "calm",
+   "loyal"
+  ]
+ },
+ "Standard Poodle": {
+  "description": "Intelligent, active, and elegant athletes",
+  "traits": [
+   "intelligent",
+   "active",
+   "elegant",
+   "proud",
+   "athletic",
+   "eager_to_please"
+  ]
+ },
+ "Jack Russell Terrier": {
+  "description": "Fearless, energetic, and clever little hunters",
+  "traits": [
+   "fearless",
+   "energetic",
+   "clever",
+   "athletic",
+   "bold",
+   "terrier-tenacity"
+  ]
+ },
+ "Bull Terrier": {
+  "description": "Playful, charming, and mischievous clowns",
+  "traits": [
+   "playful",
+   "charming",
+   "mischievous",
+   "courageous",
+   "sweet",
+   "active"
+  ]
+ },
+ "Scottish Terrier": {
+  "description": "Independent, confident, and dignified little warriors",
+  "traits": [
+   "independent",
+   "confident",
+   "dignified",
+   "spirited",
+   "loyal",
+   "alert"
+  ]
+ },
+ "West Highland White Terrier": {
+  "description": "Friendly, confident, and entertaining little companions",
+  "traits": [
+   "friendly",
+   "confident",
+   "entertaining",
+   "alert",
+   "hardy",
+   "cheerful"
+  ]
+ },
+ "Akita": {
+  "description": "Dignified, courageous, and profoundly loyal guardians",
+  "traits": [
+   "dignified",
+   "courageous",
+   "loyal",
+   "independent",
+   "powerful",
+   "quiet"
+  ]
+ },
+ "Shiba Inu": {
+  "description": "Alert, active, and cat-like independent spirits",
+  "traits": [
+   "alert",
+   "active",
+   "independent",
+   "bold",
+   "spirited",
+   "cat-like"
+  ]
+ },
+ "Corgi (Pembroke Welsh)": {
+  "description": "Smart, alert, and affectionate herding dwarfs",
+  "traits": [
+   "smart",
+   "alert",
+   "affectionate",
+   "bold",
+   "athletic",
+   "herding_instinct"
+  ]
+ },
+ "Cavalier King Charles Spaniel": {
+  "description": "Gentle, graceful, and affectionate lap dogs",
+  "traits": [
+   "gentle",
+   "graceful",
+   "affectionate",
+   "sociable",
+   "adaptable",
+   "sweet"
+  ]
+ },
+ "Miniature Schnauzer": {
+  "description": "Friendly, smart, and obedient companions",
+  "traits": [
+   "friendly",
+   "smart",
+   "obedient",
+   "alert",
+   "spirited",
+   "adaptable"
+  ]
+ },
+ "Dalmatian": {
+  "description": "Athletic, outgoing and famously spotted - a sociable runner who loves a busy day with their people",
+  "traits": [
+   "athletic",
+   "energetic",
+   "friendly",
+   "playful",
+   "loyal",
+   "sociable"
+  ]
+ },
+ "Kangal (Anatolian Shepherd)": {
+  "description": "Calm, watchful flock guardian from Anatolia - independent, devoted to their family and steady under pressure",
+  "traits": [
+   "protective",
+   "watchful",
+   "calm",
+   "loyal",
+   "independent",
+   "dignified"
+  ]
+ },
+ "Maltese": {
+  "description": "Gentle, cheerful little companion with a silky white coat and a big wish to be close to you",
+  "traits": [
+   "gentle",
+   "playful",
+   "affectionate",
+   "cheerful",
+   "charming",
+   "devoted"
+  ]
+ },
+ "Cane Corso": {
+  "description": "Confident, calm Italian guardian - affectionate with family and quietly watchful with strangers",
+  "traits": [
+   "confident",
+   "protective",
+   "loyal",
+   "calm",
+   "intelligent",
+   "powerful"
+  ]
+ },
+ "Bichon Frise": {
+  "description": "Merry, fluffy and sociable - a cheerful companion who greets everyone like a friend",
+  "traits": [
+   "merry",
+   "cheerful",
+   "playful",
+   "affectionate",
+   "gentle",
+   "sociable"
+  ]
+ },
+ "Toy / Miniature Poodle": {
+  "description": "Bright, lively and eager to learn - a small poodle with a big love of games and people",
+  "traits": [
+   "intelligent",
+   "active",
+   "playful",
+   "eager_to_please",
+   "alert",
+   "elegant"
+  ]
+ },
+ "Belgian Malinois": {
+  "description": "Intense, quick and devoted working dog who loves a job and daily training together",
+  "traits": [
+   "intense",
+   "athletic",
+   "loyal",
+   "responsive",
+   "work-oriented",
+   "alert"
+  ]
+ },
+ "Shetland Sheepdog": {
+  "description": "Sensitive, bright herding companion - gentle with family, a little reserved with strangers",
+  "traits": [
+   "sensitive",
+   "intelligent",
+   "gentle",
+   "loyal",
+   "alert",
+   "responsive"
+  ]
+ },
+ "Vizsla": {
+  "description": "Affectionate, athletic Hungarian pointer - a close companion who loves running and cuddling equally",
+  "traits": [
+   "affectionate",
+   "athletic",
+   "energetic",
+   "gentle",
+   "loyal",
+   "sensitive"
+  ]
+ },
+ "Weimaraner": {
+  "description": "Graceful, energetic hunting companion who wants to be part of everything the family does",
+  "traits": [
+   "energetic",
+   "athletic",
+   "loyal",
+   "intelligent",
+   "graceful",
+   "alert"
+  ]
+ },
+ "Samoyed": {
+  "description": "Smiling, friendly Arctic spitz - sociable, talkative and happiest in a busy family",
+  "traits": [
+   "friendly",
+   "playful",
+   "sociable",
+   "cheerful",
+   "vocal",
+   "gentle"
+  ]
+ },
+ "Basset Hound": {
+  "description": "Easygoing, gentle scent hound with a famous nose and a relaxed, friendly nature",
+  "traits": [
+   "easygoing",
+   "gentle",
+   "friendly",
+   "patient",
+   "stubborn",
+   "loyal"
+  ]
+ },
+ "Newfoundland": {
+  "description": "Sweet-natured, patient gentle giant who loves water and family life",
+  "traits": [
+   "sweet",
+   "gentle",
+   "patient",
+   "devoted",
+   "calm",
+   "water-loving"
+  ]
+ },
+ "Papillon": {
+  "description": "Bright, butterfly-eared little athlete - curious, quick to learn and full of fun",
+  "traits": [
+   "intelligent",
+   "playful",
+   "alert",
+   "friendly",
+   "curious",
+   "active"
+  ]
+ }
+}

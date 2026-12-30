@@ -1,0 +1,32 @@
+{
+ "1": {
+  "name": "Red Eastern Castle of Turning",
+  "direction": "East",
+  "function": "birth, sourcing, initiating",
+  "theme": "The originating fire. This is the chamber where new identities, ideas and impulses are first ignited. To be seated here is to carry the spark of beginnings — the courage to start before the shape is known."
+ },
+ "2": {
+  "name": "White Northern Castle of Crossing",
+  "direction": "North",
+  "function": "refinement, purification, learning",
+  "theme": "The chamber of the wisdom-keepers. Here the raw fire of the East is tested, refined, taught. To live in this castle is to be a natural student-teacher — collecting knowing, transmitting clarity."
+ },
+ "3": {
+  "name": "Blue Western Castle of Burning",
+  "direction": "West",
+  "function": "transformation, releasing, ending-and-renewing",
+  "theme": "The chamber of inner alchemy. Whatever was learned in the North is now burned down to its essence. To sit here is to know transformation as your native medium — endings are not failures but doorways."
+ },
+ "4": {
+  "name": "Yellow Southern Castle of Giving",
+  "direction": "South",
+  "function": "ripening, maturing, offering",
+  "theme": "The chamber of fruition. What was forged in the West now ripens and is offered freely. To dwell here is to be moved by generosity as a default — sharing the fruit before the tree even knows."
+ },
+ "5": {
+  "name": "Green Central Castle of Enchantment",
+  "direction": "Centre",
+  "function": "synchronicity, magic, integration",
+  "theme": "The hidden fifth direction — the centre of the cross where all four meet. Here time bends and magic becomes ordinary. To be seated in the Green Castle is to live close to synchronicity, the deep integration of the whole journey."
+ }
+}

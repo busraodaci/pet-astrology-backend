@@ -1,0 +1,50 @@
+{
+ "Aries": {
+  "bonding_style": "Active play partner who enjoys high-energy activities and adventures together. Thrives on spontaneous bonding through exciting experiences.",
+  "care_approach": "Dynamic care style with emphasis on physical exercise and mental stimulation. Keeps routines flexible and adapts quickly to pet's needs."
+ },
+ "Leo": {
+  "bonding_style": "Loves being the center of their pet's world and enjoys showing off their companion. Creates warm, affectionate bonds through generous attention.",
+  "care_approach": "Generous, warm care: favourite toys, a special spot of their own, photos and plenty of praise. You make sure your pet knows they are seen, and you are proud of every small achievement."
+ },
+ "Sagittarius": {
+  "bonding_style": "Adventure buddy who enjoys exploring outdoors and trying new experiences together. Bonds through shared discoveries and freedom.",
+  "care_approach": "Freedom-loving approach that encourages pet independence. Emphasizes outdoor activities, travel, and varied experiences."
+ },
+ "Taurus": {
+  "bonding_style": "Steady, reliable companion who enjoys quiet bonding time and physical comfort. Forms deep, lasting attachments through consistency.",
+  "care_approach": "Consistent, reliable care focused on comfort, routine, and quality. Invests in cozy spaces and unhurried time together. Values stability."
+ },
+ "Virgo": {
+  "bonding_style": "Focuses on attentive care, tidy routines, and training. Bonds through attentive service and meeting practical needs.",
+  "care_approach": "Methodical, detail-minded care with attention to cleanliness and comfort. Keeps tidy schedules and notes on their favourite things."
+ },
+ "Capricorn": {
+  "bonding_style": "Structured relationship with clear boundaries and expectations. Bonds through reliable routines and earned trust.",
+  "care_approach": "Disciplined care with long-term planning. Invests in quality training and steady routines. Goal-oriented pet parenting."
+ },
+ "Gemini": {
+  "bonding_style": "Communicative relationship with emphasis on mental stimulation and playful interaction. Enjoys teaching tricks and games.",
+  "care_approach": "Varied activities and brain games keep things interesting. Loves interactive toys and puzzle feeders. Social pet playdates."
+ },
+ "Libra": {
+  "bonding_style": "Harmonious partnership based on mutual affection and balance. Creates peaceful, beautiful environment for bonding.",
+  "care_approach": "Aesthetic care emphasizing beauty and comfort. Seeks harmony in routines. Considers pet's preferences in decision-making."
+ },
+ "Aquarius": {
+  "bonding_style": "Unique friendship based on mutual respect and independence. Values pet's individual personality and quirks.",
+  "care_approach": "Innovative care methods respecting pet's individual nature. Open to unconventional approaches and rescue animals."
+ },
+ "Cancer": {
+  "bonding_style": "Forms deep emotional bonds and treats pets like family members. Highly nurturing and protective of their companions.",
+  "care_approach": "Nurturing, emotionally attentive care. Creates safe, cozy home environment. Highly responsive to pet's feelings and moods."
+ },
+ "Scorpio": {
+  "bonding_style": "Intense, loyal bond with deep mutual understanding. Forms exclusive, protective relationship with strong emotional connection.",
+  "care_approach": "Devoted care with attention to subtle needs and preferences. Reads pet's emotions instinctively. Fiercely protective."
+ },
+ "Pisces": {
+  "bonding_style": "Intuitive, empathetic connection with emotional understanding. Bonds through shared feelings and gentle companionship.",
+  "care_approach": "Intuitive care based on emotional connection and empathy. Highly sensitive to pet's needs. Creates peaceful, calming environment."
+ }
+}

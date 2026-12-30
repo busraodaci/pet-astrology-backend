@@ -1,0 +1,74 @@
+{
+ "past": {
+  "lens": "bırakılmakta olan şey",
+  "voice": "{tone_name} {seal_name}, şimdi geride bıraktığın şeyin başında nöbet tuttu.",
+  "verb_phase": "işini tamamladı",
+  "invitation": "Sana verdiklerini onurlandır. Yas tutmadan bırak."
+ },
+ "present": {
+  "lens": "enerjinin şu an yaşadığı yer",
+  "voice": "{tone_name} {seal_name} bugün içinde canlı.",
+  "verb_phase": "şu anda içinden geçiyor",
+  "invitation": "Bu kartın tam şu an sorduğu soruyla bir süre otur."
+ },
+ "future": {
+  "lens": "yaklaşmakta olan şey",
+  "voice": "{tone_name} {seal_name}, sana doğru gelen armağandır.",
+  "verb_phase": "yolda",
+  "invitation": "Onu kontrolle değil, merakla karşılamaya hazırlan."
+ },
+ "east": {
+  "lens": "doğmakta olan şey",
+  "voice": "Doğu'dan — başlangıçların odasından — {tone_name} {seal_name} kendini haber veriyor.",
+  "verb_phase": "yakılan kıvılcım",
+  "invitation": "Şekil belli olmadan başla."
+ },
+ "north": {
+  "lens": "öğrenilmekte olan şey",
+  "voice": "Kuzey'den — berraklığın odasından — {tone_name} {seal_name} dersini getiriyor.",
+  "verb_phase": "etrafında biçimlenen öğreti",
+  "invitation": "Bilinmek isteyeni alabilecek kadar yavaşla."
+ },
+ "west": {
+  "lens": "yakılıp arınan şey",
+  "voice": "Batı'dan — içsel simyanın odasından — {tone_name} {seal_name} eşikte duruyor.",
+  "verb_phase": "arındıran ateş",
+  "invitation": "Bitmekte olanın bitmesine izin ver. Biçim kaynağına döner."
+ },
+ "south": {
+  "lens": "verilmekte olan şey",
+  "voice": "Güney'den — sunuşun odasından — {tone_name} {seal_name}, şimdi taşıdığın meyvedir.",
+  "verb_phase": "vermen istenen şey",
+  "invitation": "Armağana kendin ihtiyaç duymayı bitirmeden onu paylaş."
+ },
+ "centre": {
+  "lens": "sorunun kalbi",
+  "voice": "Açılımın merkezinde {tone_name} {seal_name}, sorduğun şeyin kalbini tutuyor.",
+  "verb_phase": "diğerlerinin etrafında döndüğü durgun eksen",
+  "invitation": "Diğer kartlardan biri seni sarsarsa bu karta geri dön. O, sorunun kendine verdiği cevaptır."
+ },
+ "self": {
+  "lens": "getirdiğin enerji",
+  "voice": "{tone_name} {seal_name}, yaydığın frekanstır.",
+  "verb_phase": "alana gönderdiğin şey",
+  "invitation": "Şu anda en yüksek sesle konuşan yanını fark et — başkalarının ilk karşılaştığı odur."
+ },
+ "other": {
+  "lens": "seni karşılayan enerji",
+  "voice": "{tone_name} {seal_name}, karşında beliren şeydir.",
+  "verb_phase": "bakışlarını karşılayan şey",
+  "invitation": "Onların söylemeden söylediklerine kulak ver."
+ },
+ "bond": {
+  "lens": "aranızdaki alan",
+  "voice": "İkinizin arasında {tone_name} {seal_name}, üçüncü bir varlık oluşturuyor.",
+  "verb_phase": "birlikte ördüğünüz enerji",
+  "invitation": "Alanı özenle besle. Neye dönüşeceğinden ikiniz de sorumlusunuz."
+ },
+ "card": {
+  "lens": "kartların sunduğu cevap",
+  "voice": "{tone_name} {seal_name}, destenin bu an için sunduğu karttır.",
+  "verb_phase": "şu anda konuşan enerji",
+  "invitation": "Gelenle bir süre otur. Deste, sorulana cevap verir."
+ }
+}

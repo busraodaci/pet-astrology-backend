@@ -1,0 +1,18 @@
+{
+ "conjunction": {
+  "label": "Saturn Return",
+  "voice": "Saturn returns to where it was when you were born. The world asks you to integrate what you have actually become — career, commitments, the structure of your life. What was provisional now asks for foundation. Many people meet a major life threshold here."
+ },
+ "square_first": {
+  "label": "Saturn Opening Square",
+  "voice": "The first big threshold of your Saturn cycle. The structures you've built are pressed for honesty. This is constructive friction — what doesn't bear weight will be re-examined."
+ },
+ "opposition": {
+  "label": "Saturn Opposition",
+  "voice": "The midpoint between Saturn returns. The seed planted at the last return now reaches its fullest expression — and reveals what it isn't. A culminating year, often demanding either commitment or honest release."
+ },
+ "square_last": {
+  "label": "Saturn Closing Square",
+  "voice": "The closing threshold before Saturn returns. Old commitments must be honestly assessed. This is the year to tie up what you intend to carry forward and let go of what was practice."
+ }
+}

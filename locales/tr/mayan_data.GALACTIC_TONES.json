@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Manyetik",
+  "essence": "amaç",
+  "action": "çekmek",
+  "power": "birleştirme",
+  "question": "Amacım ne?",
+  "theme": "Niyetin tohumu, merkezdeki durgun nokta. Başla."
+ },
+ {
+  "name": "Aysal",
+  "essence": "kutupluluk",
+  "action": "kutuplaştırmak",
+  "power": "dengeleme",
+  "question": "Dengeye getirmem gereken iki yanım hangisi?",
+  "theme": "Kutupluluk yüzeye çıkar. İki zıt uç, dürüst bir diyaloğa getirilmeyi bekliyor."
+ },
+ {
+  "name": "Elektrik",
+  "essence": "hizmet",
+  "action": "bağ kurmak",
+  "power": "harekete geçirme",
+  "question": "En iyi nasıl hizmet edebilirim?",
+  "theme": "Harekete geçiş. Kendini işe yarar kılmaya izin verdiğinde akım akmaya başlar."
+ },
+ {
+  "name": "Kendinden Var Olan",
+  "essence": "biçim",
+  "action": "tanımlamak",
+  "power": "ölçme",
+  "question": "Biçim nedir?",
+  "theme": "Temeller çizilir. Düş şekil almaya başlar."
+ },
+ {
+  "name": "Üst Tonlu",
+  "essence": "ışıltı",
+  "action": "güçlendirmek",
+  "power": "yönetme",
+  "question": "Kendimi en iyi nasıl güçlendirebilirim?",
+  "theme": "Dalganın merkezi. İç krallığını yönet."
+ },
+ {
+  "name": "Ritmik",
+  "essence": "eşitlik",
+  "action": "düzenlemek",
+  "power": "denge",
+  "question": "Eşitliğimi başkalarına nasıl yayabilirim?",
+  "theme": "Yaşayan ritim. Dürüst bir düzenle sürdürülebilir denge."
+ },
+ {
+  "name": "Rezonant",
+  "essence": "uyumlanma",
+  "action": "kanal olmak",
+  "power": "ilham verme",
+  "question": "Hizmetimi başkalarıyla nasıl uyumlandırabilirim?",
+  "theme": "Mistik merkez. Şarkının altındaki şarkıya kulak ver."
+ },
+ {
+  "name": "Galaktik",
+  "essence": "bütünlük",
+  "action": "örnek olmak",
+  "power": "uyumlama",
+  "question": "İnandığım gibi mi yaşıyorum?",
+  "theme": "Yaşanan bütünlük. Dalganın öğrettiği hakikati bedeninde yaşat."
+ },
+ {
+  "name": "Solar",
+  "essence": "niyet",
+  "action": "titreşmek",
+  "power": "gerçekleştirme",
+  "question": "Amacıma nasıl ulaşırım?",
+  "theme": "Nabız gibi atan gerçekleşme. Niyet, eyleme dönüşerek billurlaşır."
+ },
+ {
+  "name": "Gezegensel",
+  "essence": "tezahür",
+  "action": "üretmek",
+  "power": "mükemmelleştirme",
+  "question": "Yaptığımı nasıl mükemmelleştiririm?",
+  "theme": "Tezahür. Büyüttüğün şey artık görünür."
+ },
+ {
+  "name": "Spektral",
+  "essence": "özgürleşme",
+  "action": "çözmek",
+  "power": "serbest bırakma",
+  "question": "Nasıl bırakır ve salıveririm?",
+  "theme": "Çözülme. Artık işe yaramayan yapılar dökülüp gider."
+ },
+ {
+  "name": "Kristal",
+  "essence": "işbirliği",
+  "action": "evrenselleştirmek",
+  "power": "adanma",
+  "question": "Kendimi herkese nasıl adarım?",
+  "theme": "Kristal konsey. Paylaşılan bilgelik, bir araya getirilen armağanlar."
+ },
+ {
+  "name": "Kozmik",
+  "essence": "mevcudiyet",
+  "action": "dayanmak",
+  "power": "aşma",
+  "question": "Kendimi nasıl aşarım?",
+  "theme": "Dalga tamamlanır. Saf mevcudiyet; döngüyü yürümüş olmanın armağanı."
+ }
+]

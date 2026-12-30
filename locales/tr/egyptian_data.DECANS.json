@@ -1,0 +1,254 @@
+[
+ {
+  "face": "Öncü Ruh",
+  "theme": "İlk kıvılcım — saf başlangıç. Çoğu insanın tereddüt ettiği yerde Öncü Ruh, hesaplı değil masum bir cesaretle öne adım atar. Bilinmeyende kendini evinde hisseder; çok yürünmüş yollarda ise huzursuzdur.",
+  "shadow": "Dinlemeden harekete geçer; dürtüyü hakikat sanır.",
+  "gift": "Kimsenin başlamaya cesaret edemediği şeyi başlatır.",
+  "pet_resonance": "Bu dekanı paylaşan hayvanlar çoğu zaman insanın hayatına tam da cesarete ihtiyaç duyduğu anda gelir. Kelimenin tam anlamıyla öncülük ederler — odalara, patikalara, yabancılara doğru."
+ },
+ {
+  "face": "Şampiyon",
+  "theme": "İradenin kendinden emin ifadesi. Öncü Ruh'un kıvılcımı, başkalarını ısıtan bir aleve dönüşmüştür. Doğuştan sahne insanları, liderler, sporcular — varlıklarıyla bir odayı dikleştiren kişiler. Kendilerine duydukları güveni yayarlar.",
+  "shadow": "Seyirciyi onay sanır; var olmak yerine gösteri yapar.",
+  "gift": "Başkalarının hâlâ aradığı cesareti bedeninde taşır.",
+  "pet_resonance": "Bu hayvanlar gösterişlidir — gururla yürüyen, abartılı gerinen, poz veren türden. İnsanlarına kendilerine alan açmayı öğretirler."
+ },
+ {
+  "face": "Âşık Savaşçı",
+  "theme": "Mars'ın Venüs'le buluştuğu yer. Aşkta yırtıcı, savaşta şefkatli. Âşık Savaşçı değer verdiği şey için savaşır ve zor olana sıcaklık katar. Tutkulu, duyusal, koruyucu.",
+  "shadow": "Yoğunluğu yakınlıkla karıştırır; aşk adına çevresine zarar verir.",
+  "gift": "Bütün bedeniyle sever; koşulsuz korur.",
+  "pet_resonance": "Derin sevgiyle birleşen yırtıcı bir sadakat. Hem kurtarıcı hem sokulgan."
+ },
+ {
+  "face": "İnşaatçı",
+  "theme": "Sabırlı, yöntemli, bedenine yerleşmiş. İnşaatçı kalıcı şeyler yapar — evler, bahçeler, dostluklar, kariyerler. Yavaş zamana güvenir. Başkaları acele ederken o taşı biçimlendirir.",
+  "shadow": "Gerekli değişime inatla direnir; durağanlığı istikrar sanır.",
+  "gift": "Kendisinden daha uzun yaşayacak şeyler yaratır.",
+  "pet_resonance": "Belirli tek bir köşeyi sahiplenip onu kutsal kılan hayvan."
+ },
+ {
+  "face": "Yetiştirici",
+  "theme": "İnşaatçı'nın başlattığına özen göstermek. Yetiştirici besler, budar, büyütür — her şeyin neye ihtiyaç duyduğunu okur ve onu verir. Çoğu zaman bitkilerle, yemekle, hayvanlarla, bedenle derin bir bağı vardır.",
+  "shadow": "Fazla ilgilenir; sevgisiyle boğar.",
+  "gift": "İnsanları, projeleri ve canlıları tam potansiyellerine kadar büyütür.",
+  "pet_resonance": "Bu hayvanlar ilgiyle çiçek açar — ilgisiz kaldıklarında ise gözle görülür biçimde solarlar."
+ },
+ {
+  "face": "Emanetçi",
+  "theme": "Disiplinli koruyucu. Emanetçi soyu, tarifi, miras kalan bilgeliği taşır. Kendisine verilenin sorumluluğunu üstlenir ve onu bozulmadan aktarır. Sessiz bir otorite.",
+  "shadow": "Korkudan biriktirir; bitmiş olanı bırakmayı reddeder.",
+  "gift": "Kuşaklar boyunca aktarır; önemli olana sadıktır.",
+  "pet_resonance": "Yaşlı ruhlar. Geri dönen atalar 'gibi hissettiren' hayvanlar."
+ },
+ {
+  "face": "Haberci",
+  "theme": "Dünyalar arasındaki köprü. Haberci bilgiyi, sözcükleri, işaretleri taşır — başkalarının kaçırdığı bağlantıları görür ve onları tercüme eder. Esprili, meraklı, hep hareket hâlinde.",
+  "shadow": "Derinliği genişliğe feda eder; bütünleşecek kadar uzun süre bir yerde durmaz.",
+  "gift": "Diller arasında tercüme eder — sözel, duygusal, kozmik.",
+  "pet_resonance": "Sesli, kendini ifade eden hayvanlar. Sohbet eden kediler; 'hikâye anlatan' köpekler."
+ },
+ {
+  "face": "İkiz",
+  "theme": "Kutupluluğun vücut bulmuş hâli. İkiz iki tarafı da taşır — ışık ve gölge, akıl ve duygu, iç ve dış — seçim yapmadan. Paradoksla rahattır; zorla dayatılan netlikten şüphelenir.",
+  "shadow": "Bölünür; birine bir yüzünü, diğerine başka bir yüzünü gösterir.",
+  "gift": "Sahte ikiliklerin ardını görür; başkalarının kutuplaştırdığını birleştirir.",
+  "pet_resonance": "İki belirgin ruh hâli ya da 'modu' olan hayvanlar. Çoğu zaman çift hâlinde yaşayan dostlar."
+ },
+ {
+  "face": "Tanık",
+  "theme": "Tarafsız gözlemci. Tanık taraf tutmadan görür, yargılamadan adlandırır. Doğuştan iyi bir dinleyici, gazeteci, terapist. Dikkatinin kendisi bir armağandır.",
+  "shadow": "Güvenli bir mesafeden izler; kendisinin de görülmesinden kaçınır.",
+  "gift": "O kadar berrak bir dikkat ki başkaları kendini onun aynasında bulur.",
+  "pet_resonance": "İzleyen hayvan. Bakışıyla seni çözüp dağıtan."
+ },
+ {
+  "face": "Anne",
+  "theme": "İlksel besleyicilik. Anne besler — bedenleri, kalpleri, projeleri. Güven yaratır, alan tutar, herkesin doğum gününü hatırlar. İlk sığınak.",
+  "shadow": "Tükenene kadar verir; minnettarlığı bir karşılık olarak bekler.",
+  "gift": "Başka varlıkların kendileri olabileceği güvenli alanı yaratır.",
+  "pet_resonance": "İnsanlarına 'annelik eden' hayvanlar — hediyeler getiren, göz kulak olan, teselli veren."
+ },
+ {
+  "face": "Kap",
+  "theme": "Duyguların kabı. Kap duyguyu — hem kendisinin hem başkalarının — taşırmadan tutar. Kriz anında herkesin koştuğu dost, her şeyin sindirildiği odadır.",
+  "shadow": "Fazlasını tutar; hiç sıkılmayan bir süngere dönüşür.",
+  "gift": "Başkalarının acısını sadece onu taşıyarak dönüştürür.",
+  "pet_resonance": "Hassas hayvanlar; insanlarının ruh hâlini hava durumu gibi emerler."
+ },
+ {
+  "face": "Gelgit",
+  "theme": "Duygunun ritmi. Gelgit döngüler hâlinde hareket eder — yaklaşır, geri çekilir, yeniden döner. İç havası dürüsttür, asla yapay değildir. Başkalarına döngülerin bilgeliğini öğretir.",
+  "shadow": "Ruh hâlini kişilik sanır; dalgalara binip girdaplara sürüklenir.",
+  "gift": "Dış takvime değil, iç ritmine göre yaşar.",
+  "pet_resonance": "Güçlü günlük ya da mevsimsel ritimleri olan hayvanlar. Sana şekerleme saatini öğretenler."
+ },
+ {
+  "face": "Hükümdar",
+  "theme": "Kendi kendini yönetmek. Hükümdar yalnızca kendi iç otoritesine hesap verir. Kibirli değil — gerçekten sorumludur. Ne için var olduğunu bilir ve ona göre yaşar. Çaba göstermeden çekim yaratır.",
+  "shadow": "Kontrolü egemenlik sanır; tanık olması gereken yerde hükmeder.",
+  "gift": "Birinin bahşetmesine gerek duymayan bir otoriteyi taşır.",
+  "pet_resonance": "İnsanını kendisi seçen hayvanlar; tersi değil."
+ },
+ {
+  "face": "Işıltılı",
+  "theme": "Cömert bir parıltı. Işıltılı odaları aydınlatır çünkü kendini tutmaz. Neşesi bulaşıcıdır. Takdiri kolayca verir, sahneyi paylaşır, başkalarını kendi sıcaklığına yükseltir.",
+  "shadow": "Sıcaklığı hissetmek yerine oynar; onayla beslenir.",
+  "gift": "Başkalarına da parlama izni verir.",
+  "pet_resonance": "Partilerde herkesin tanıştığı hayvan. Tüylere bürünmüş karizma."
+ },
+ {
+  "face": "Oyuncu",
+  "theme": "Kutsal oyun. Oyuncu oyunu hatırlar. Her şeyden yaratıcı bir ateş çıkarır — can sıkıntısından, yastan, neşeden, sorunlardan. Hayal gücü onun doğal ortamıdır.",
+  "shadow": "Sürekli gösteriyle derinlikten kaçar; başkalarını yorar.",
+  "gift": "Dünyaya neşenin bir seçenek olmadığını hatırlatır.",
+  "pet_resonance": "Hiç tam olarak büyümemiş yavru. Oyuncaklar, çılgın koşturmacalar, yaramazlık."
+ },
+ {
+  "face": "Analist",
+  "theme": "Keskin dikkat. Analist çoğu insanın kaçırdığını fark eder — örüntüleri, ayrıntıları, küçük yanlışları ve küçük doğruları. Çoğu zaman sessizce perde arkasında işlerin gerçekten yürümesini sağlar.",
+  "shadow": "Eleştiri uğruna eleştirir; kusurları armağanlardan önce görür.",
+  "gift": "Kırılma olmadan önce çözümü bulan bir dikkat.",
+  "pet_resonance": "HER ŞEYİ fark eden hayvanlar — rutindeki her değişikliği, her yeni kokuyu."
+ },
+ {
+  "face": "Şifacı",
+  "theme": "Gündelik küçük şeylere sevgi dolu bir dikkat. Şifacı onarır — evleri, alışkanlıkları, dostlukları, bozulmuş sistemleri. Gündelik küçük eyleme ve uzun soluklu onarıma inanır.",
+  "shadow": "Kendini kurtarıcı olarak tanımlar; işe yaradığını hissetmek için kırık olana ihtiyaç duyar.",
+  "gift": "Başkalarının gözden çıkardığını yeniden hayata döndürür.",
+  "pet_resonance": "Bakım verenlere çekilen hayvanlar; terapi hayvanları; 'bilen' hayvanlar."
+ },
+ {
+  "face": "Görücü",
+  "theme": "Örüntü tanımanın en incelmiş hâli. Görücü alanı okur — toplumsal, enerjetik, sistemsel — ve gerçekte olanı adlandırır. Medyum değildir; sadece alışılmadık derecede isabetlidir.",
+  "shadow": "O kadar net görür ki yalnızlaşır; her şeyi çözümleyen zihnin yalnızlığı.",
+  "gift": "Herkesin zaten yarı yarıya sezdiği gerçeği söyler.",
+  "pet_resonance": "'Bir şeyleri bilen' hayvanlar — misafirlere, havaya, evin ruh hâline karşı uyanık."
+ },
+ {
+  "face": "Diplomat",
+  "theme": "Ayrılığı yumuşatmak. Diplomat ortamı okur ve karşı tarafların birbirini duymasını sağlayacak sözcükleri bulur. Gerçek bir bağın hizmetinde bir çekicilik.",
+  "shadow": "Kendi hakikatine ihanet edecek kadar çatışmadan kaçar.",
+  "gift": "Başkalarının yalnızca duvar gördüğü yerde köprüler kurar.",
+  "pet_resonance": "Barış koruyucusu hayvanlar. Ev halkı arasında arabuluculuk yapar."
+ },
+ {
+  "face": "Ayna",
+  "theme": "Ötekinin yansıması. Ayna insanlara gerçekte kim olduklarını gösterir — bazen kazara, bazen bilerek. İlişkiler onun asıl okuludur.",
+  "shadow": "Kiminle birlikteyse ona dönüşür; asıl benliğini kaybeder.",
+  "gift": "Onun yanında başkaları kendileriyle daha bütün biçimde karşılaşır.",
+  "pet_resonance": "Sahiplerinin ruh hâlini tekinsiz bir kesinlikle yansıtan hayvanlar."
+ },
+ {
+  "face": "Arabulucu",
+  "theme": "Daha geniş hakikat. Arabulucu, iki taraf da yukarıdan görünene dek uzaklaşır — ve çatışma, daha büyük bir örüntünün küçük bir yansıması olarak ortaya çıkar. Vaaz vermeden bilge.",
+  "shadow": "Kimsenin sormadığı sorulara doğru cevabı verir.",
+  "gift": "Resmin bütününü tutar.",
+  "pet_resonance": "Kaosun ortasında sakin. Bir odanın gerginliğini düşüren hayvan."
+ },
+ {
+  "face": "Dalgıç",
+  "theme": "Derinliğe iniş. Dalgıç yüzeyde durmaz; soruyu aşağıya, dibe kadar izler. Gölgeyle, sırlarla, rahatsız edici gerçekle rahattır.",
+  "shadow": "Yoğunluğu hakikat sanır; derinliklere bağımlıdır.",
+  "gift": "Başkalarının almaya inmediğini dipten çıkarıp getirir.",
+  "pet_resonance": "İnsanlarının yasını taşıyan hayvanlar. Çoğu zaman karanlık dönemlerde gelirler."
+ },
+ {
+  "face": "Simyacı",
+  "theme": "Dönüşüm onun doğal ortamıdır. Simyacı bir şeyi başka bir şeye çevirir — acıyı sanata, öfkeyi eyleme, yası bilgeliğe. Çektiği acı nadiren boşa gider.",
+  "shadow": "Acıyı romantikleştirir; ıstırabı anlam sanır.",
+  "gift": "Her derinlikte değişimin mümkün olduğunu gösterir.",
+  "pet_resonance": "Barınaktan ya da zor koşullardan sahiplenilip birer ışık feneri olan hayvanlar."
+ },
+ {
+  "face": "Anka Kuşu",
+  "theme": "Bitişler ve yenilenmeler. Anka Kuşu tek bir yaşamda defalarca bırakmayı öğrenmiştir — eski benlikleri, eski aşkları, eski kesinlikleri. Her bitiş onu biraz daha kendisi yaptı. Artık bitişlerden korkmaz.",
+  "shadow": "Köprüleri bir ritüel gibi yakar; hep yeniden başlar.",
+  "gift": "Bitişlerin birer kapı olduğunun yaşayan kanıtıdır.",
+  "pet_resonance": "Büyük bir dönemin sonunu atlatmış ve yeniden doğuşa tanık olmuş hayvanlar."
+ },
+ {
+  "face": "Okçu",
+  "theme": "Hedefe yönelmiş bilgelik. Okçu'nun soruları hep isabetlidir — kimsenin cesaret edemediğini sorar ve sorunun kendisi bir şeyleri harekete geçirir. Yüzeysel olmadan meraklı.",
+  "shadow": "Nişan alır ama sonunu getirmeyi unutur; işi değil, soruyu sever.",
+  "gift": "Doğru zamanda doğru soru.",
+  "pet_resonance": "Ufuklara hevesle uzanıp tasmayı çeken hayvanlar."
+ },
+ {
+  "face": "Hacı",
+  "theme": "Anlam yolculuğu. Hacı arar — kültürler, kitaplar, öğretmenler, dağlar boyunca. Hakikatin yola çıkarak bulunduğuna inanır. Çoğu zaman ülke, gelenek, kimlik değiştirir.",
+  "shadow": "Hep yoldadır, hiç varmaz; huzursuzluğu yol sanır.",
+  "gift": "Yolculuktan değişmiş ve başkalarına faydalı olarak döner.",
+  "pet_resonance": "Yolculuk hayvanı. Her yere uyum sağlar."
+ },
+ {
+  "face": "Öğretmen",
+  "theme": "Disiplinli hakikat. Öğretmen yolculuğu yapmıştır ve şimdi aktarır. Bir guru değil — bir rehber. Zor şeyleri kolaylaştırmadan açıklar.",
+  "shadow": "Dinlemenin daha iyi olacağı yerde öğretir; kesinlik bir hapishaneye dönüşür.",
+  "gift": "Sözleri yerini bulur çünkü hayatı onları destekler.",
+  "pet_resonance": "Yaşlı ruhlu hayvanlar. İnsanlarını 'eğiten'ler."
+ },
+ {
+  "face": "Mimar",
+  "theme": "Vizyonu biçime dökmek. Mimar tasarlar — binaları, işleri, hayatları, gelecekleri. On yıllarla düşünür. Hırs gibi görünen şey aslında uzun bir yola duyulan bağlılıktır.",
+  "shadow": "Yanlış kaleyi kusursuzca inşa eder; temeli kontrol etmeyi unutur.",
+  "gift": "Başkalarının yalnızca taslağını çizdiğini gerçeğe dönüştürür.",
+  "pet_resonance": "Güvenilir hayvan. Öngörülebilir, istikrarlı, rutinlerin temeli."
+ },
+ {
+  "face": "Dağ",
+  "theme": "Dayanıklılık. Dağ kalır. Fırtınalar, mevsimler ve değişimler boyunca. Yavaşlığı tembellik değildir — jeolojidir. Ne olmaya karar verirse, kalıcı olarak o olur.",
+  "shadow": "Eğilmeyi reddeder; akışın gerektiği yerde taşa dönüşür.",
+  "gift": "Başkalarının haber vermeden yaslanabileceği bir varlık.",
+  "pet_resonance": "Her şeyi atlatmış ve hâlâ orada olan hayvan."
+ },
+ {
+  "face": "Bilge Yaşlı",
+  "theme": "Uzun yoldan kazanılmış egemen bilgelik. Bilge Yaşlı kırılmış, yeniden inşa edilmiş ve yeniden kırılmıştır — ve şimdi bildiğini, kabul görmesine ihtiyaç duymadan sunar. Kaygısız bir otorite.",
+  "shadow": "Bedelini ödediği şeyin kapı bekçisidir; başkalarının kestirme yol bulmasına izin vermez.",
+  "gift": "Yaşlanmaya, başarısız olmaya ve yeniden yükselmeye izin verir.",
+  "pet_resonance": "Yaşlı hayvanlar. Sessizliği gevezelikten daha çok şey öğretenler."
+ },
+ {
+  "face": "Vizyoner",
+  "theme": "Yeninin güzelliği. Vizyoner mümkün olanı, akla yatkın hâle gelmesinden çok önce görür. Kendi zamanında küçümsenir, sonra haklı çıkar. Çoğunun henüz yakalamadığı bir frekansa ayarlıdır.",
+  "shadow": "Bugünün pahasına gelecekte yaşar; yalnızlaşır.",
+  "gift": "Gelmek için bekleyeni öne çeker.",
+  "pet_resonance": "Tuhaf hayvanlar. Alışılmadık ırklar, eksantrik davranışlar, eşsiz ruhlar."
+ },
+ {
+  "face": "Özgürleştirici",
+  "theme": "Kalıpları kırmak. Özgürleştirici dile getirilmemiş kafesi fark eder ve onu adlandırır. İsyan değil — berrak görüş. Adaletsiz olana katılmayı reddederek başkalarını özgürleştirir.",
+  "shadow": "Bir şeyleri kırar ve çekip gider; yıkımı özgürleşme sanır.",
+  "gift": "Başkalarına da kafesten çıkma izni verir.",
+  "pet_resonance": "Bağımsız hayvanlar. 'Eğitilmeyi' reddedip seni eğitenler."
+ },
+ {
+  "face": "Kâhin",
+  "theme": "Kolektif rüya. Kâhin, grubun hissettiğini grup fark etmeden önce yakalar. Odadaki bilinçdışının sözcüsüdür. Çoğu zaman sanatçı, şifacı ya da mistiktir.",
+  "shadow": "Sürekli kanal olur; kendi düşüncelerini odanınkilerden ayıramaz.",
+  "gift": "Alanın değişmesini sağlayan sözü söyler.",
+  "pet_resonance": "Bir şeyler olmadan önce 'bilen' hayvanlar — misafirleri, fırtınaları, evin ruh hâlindeki bir değişimi."
+ },
+ {
+  "face": "Mistik",
+  "theme": "Disiplinli teslimiyet. Mistik küçük benliği daha büyük bir şeyin hizmetinde eritir. Dua, sanat, adanmışlık, derin bir mevcudiyet. Derinliği kaos değildir — pratiktir.",
+  "shadow": "Başkalarında erir; armağanı koruyan sınırı kaybeder.",
+  "gift": "Kutsala dokunur ve onu gündelik kılar.",
+  "pet_resonance": "Işıktan varlıklar gibi hissettiren hayvanlar. Sessiz, adanmış, yatıştırıcı."
+ },
+ {
+  "face": "Şefkatli",
+  "theme": "Duygu okyanusu. Şefkatli herkesin acısını kendi bedeninde taşır ve bir şekilde kırılmaz. Sevilmesi zor olanı sever. Şefkati bir güçtür.",
+  "shadow": "Başkalarının acısında boğulur; empatiyi eylem sanır.",
+  "gift": "Taşınamaz olanı taşır.",
+  "pet_resonance": "Teselli edilemeyeni teselli eden hayvanlar. Terapi hayvanlarının ete kemiğe bürünmüş hâli."
+ },
+ {
+  "face": "Düş Gören",
+  "theme": "Tutkulu vizyon. Düş Gören, dünyanın ihtiyaç duyduğunu uykudan, transtan, hayal gücünden geri getirir. Düşleri kelimenin tam anlamıyla taşır — kendisi için, başkaları için, kolektif için.",
+  "shadow": "Düşlerini inşa etmek yerine onların içinde yaşar; alışkanlığa dönüşmüş bir kaçış.",
+  "gift": "Hayal gücünün toprağına tohum eker.",
+  "pet_resonance": "Uykucu, yumuşak hayvanlar. Rüyaları dışarı taşıyor gibi görünenler."
+ }
+]

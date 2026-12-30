@@ -1,0 +1,464 @@
+{
+ "Tekir (Tabby)": {
+  "description": "Classic Turkish street cat - independent, street-smart, and resilient survivors",
+  "traits": [
+   "street-smart",
+   "resilient",
+   "independent",
+   "resourceful",
+   "territorial",
+   "adaptive"
+  ]
+ },
+ "Calico": {
+  "description": "Spirited, sassy, and uniquely colorful with strong personalities",
+  "traits": [
+   "spirited",
+   "sassy",
+   "independent",
+   "strong-willed",
+   "affectionate_on_own_terms",
+   "feisty"
+  ]
+ },
+ "Tuxedo": {
+  "description": "Charming, clever, and sociable cats with distinctive black-and-white markings",
+  "traits": [
+   "charming",
+   "clever",
+   "sociable",
+   "confident",
+   "playful",
+   "expressive"
+  ]
+ },
+ "Smoke": {
+  "description": "Mysterious, elegant, and quietly observant with silver-tipped coats",
+  "traits": [
+   "mysterious",
+   "observant",
+   "quiet",
+   "elegant",
+   "intuitive",
+   "selective"
+  ]
+ },
+ "Tortoiseshell": {
+  "description": "Famously feisty, loyal, and full of personality - known for \"tortitude\"",
+  "traits": [
+   "feisty",
+   "loyal",
+   "opinionated",
+   "passionate",
+   "vocal",
+   "one-person-cat"
+  ]
+ },
+ "Mixed Breed": {
+  "description": "Unique combinations with diverse personalities - each one is truly one-of-a-kind",
+  "traits": [
+   "unique",
+   "adaptable",
+   "resilient",
+   "diverse",
+   "surprising",
+   "hardy"
+  ]
+ },
+ "Domestic Shorthair": {
+  "description": "The most common cat worldwide - versatile, easygoing, and endlessly varied",
+  "traits": [
+   "versatile",
+   "hardy",
+   "adaptable",
+   "balanced",
+   "independent",
+   "varied"
+  ]
+ },
+ "Domestic Longhair": {
+  "description": "Fluffy, gentle, and varied long-haired cats with diverse personalities",
+  "traits": [
+   "gentle",
+   "fluffy",
+   "varied",
+   "affectionate",
+   "calm",
+   "beautiful"
+  ]
+ },
+ "Unknown / Stray": {
+  "description": "Street-born survivors with wild wisdom - approach with patience and earn fierce loyalty",
+  "traits": [
+   "survivor",
+   "cautious",
+   "loyal_once_bonded",
+   "independent",
+   "wild_wisdom",
+   "resilient"
+  ]
+ },
+ "Persian": {
+  "description": "Gentle, quiet, and sweet-tempered lap cats",
+  "traits": [
+   "calm",
+   "gentle",
+   "loyal",
+   "quiet",
+   "affectionate",
+   "routine-loving"
+  ]
+ },
+ "Maine Coon": {
+  "description": "Gentle giants with dog-like personalities",
+  "traits": [
+   "friendly",
+   "intelligent",
+   "playful",
+   "loyal",
+   "sociable",
+   "adventurous"
+  ]
+ },
+ "Siamese": {
+  "description": "Vocal, intelligent, and deeply bonded companions",
+  "traits": [
+   "vocal",
+   "demanding",
+   "intelligent",
+   "loyal",
+   "social",
+   "curious"
+  ]
+ },
+ "British Shorthair": {
+  "description": "Calm, easygoing, and dignified companions",
+  "traits": [
+   "dignified",
+   "calm",
+   "independent",
+   "loyal",
+   "reserved",
+   "patient"
+  ]
+ },
+ "Ragdoll": {
+  "description": "Docile, affectionate, and relaxed lap cats",
+  "traits": [
+   "docile",
+   "trusting",
+   "affectionate",
+   "relaxed",
+   "gentle",
+   "devoted"
+  ]
+ },
+ "Bengal": {
+  "description": "Athletic, energetic, and wild-looking companions",
+  "traits": [
+   "athletic",
+   "energetic",
+   "curious",
+   "intelligent",
+   "wild",
+   "playful"
+  ]
+ },
+ "Abyssinian": {
+  "description": "Active, playful, and highly intelligent explorers",
+  "traits": [
+   "curious",
+   "active",
+   "intelligent",
+   "playful",
+   "social",
+   "adventurous"
+  ]
+ },
+ "Scottish Fold": {
+  "description": "Sweet-tempered, adaptable, and affectionate companions",
+  "traits": [
+   "sweet",
+   "adaptable",
+   "loyal",
+   "gentle",
+   "curious",
+   "affectionate"
+  ]
+ },
+ "Sphynx": {
+  "description": "Energetic, affectionate, and attention-seeking extroverts",
+  "traits": [
+   "extroverted",
+   "affectionate",
+   "playful",
+   "warm",
+   "social",
+   "attention-seeking"
+  ]
+ },
+ "Russian Blue": {
+  "description": "Gentle, shy, and devoted one-person cats",
+  "traits": [
+   "shy",
+   "loyal",
+   "gentle",
+   "intelligent",
+   "reserved",
+   "devoted"
+  ]
+ },
+ "Burmese": {
+  "description": "People-oriented, playful, and dog-like companions",
+  "traits": [
+   "social",
+   "playful",
+   "loyal",
+   "energetic",
+   "affectionate",
+   "dog-like"
+  ]
+ },
+ "Birman": {
+  "description": "Gentle, quiet, and affectionate sacred cats",
+  "traits": [
+   "gentle",
+   "spiritual",
+   "affectionate",
+   "quiet",
+   "devoted",
+   "peaceful"
+  ]
+ },
+ "Norwegian Forest Cat": {
+  "description": "Independent, athletic, and gentle woodland spirits",
+  "traits": [
+   "independent",
+   "athletic",
+   "gentle",
+   "patient",
+   "natural",
+   "resilient"
+  ]
+ },
+ "Exotic Shorthair": {
+  "description": "Calm, sweet, and easy-going Persian relatives",
+  "traits": [
+   "calm",
+   "sweet",
+   "playful",
+   "affectionate",
+   "easy-going",
+   "quiet"
+  ]
+ },
+ "Tonkinese": {
+  "description": "Social, intelligent, and mischievous entertainers",
+  "traits": [
+   "social",
+   "intelligent",
+   "mischievous",
+   "affectionate",
+   "playful",
+   "vocal"
+  ]
+ },
+ "Turkish Angora": {
+  "description": "Elegant, playful, and determined natural treasures",
+  "traits": [
+   "elegant",
+   "playful",
+   "determined",
+   "intelligent",
+   "graceful",
+   "willful"
+  ]
+ },
+ "Turkish Van": {
+  "description": "Energetic, water-loving, and fiercely independent Turkish cats",
+  "traits": [
+   "energetic",
+   "water-loving",
+   "independent",
+   "athletic",
+   "loyal",
+   "bold"
+  ]
+ },
+ "Bombay": {
+  "description": "Affectionate, playful, and dog-like panther lookalikes",
+  "traits": [
+   "affectionate",
+   "playful",
+   "intelligent",
+   "loyal",
+   "attention-seeking",
+   "warm"
+  ]
+ },
+ "Devon Rex": {
+  "description": "Pixie-like, playful, and highly social clowns",
+  "traits": [
+   "playful",
+   "mischievous",
+   "affectionate",
+   "intelligent",
+   "clownish",
+   "social"
+  ]
+ },
+ "Ragamuffin": {
+  "description": "Docile, patient, and extremely affectionate teddy bears",
+  "traits": [
+   "docile",
+   "patient",
+   "affectionate",
+   "trusting",
+   "gentle",
+   "loving"
+  ]
+ },
+ "American Shorthair": {
+  "description": "Easy-going, adaptable, and family-friendly companions",
+  "traits": [
+   "adaptable",
+   "friendly",
+   "independent",
+   "hardy",
+   "easy-going",
+   "balanced"
+  ]
+ },
+ "Himalayan": {
+  "description": "Sweet, docile, and devoted Persian-Siamese crosses",
+  "traits": [
+   "sweet",
+   "docile",
+   "devoted",
+   "calm",
+   "gentle",
+   "beautiful"
+  ]
+ },
+ "Somali": {
+  "description": "Active, intelligent, and fox-like long-haired Abyssinians",
+  "traits": [
+   "active",
+   "intelligent",
+   "curious",
+   "playful",
+   "fox-like",
+   "adventurous"
+  ]
+ },
+ "Chartreux": {
+  "description": "Quiet, observant, and smiling French companions",
+  "traits": [
+   "quiet",
+   "observant",
+   "loyal",
+   "gentle",
+   "intelligent",
+   "patient"
+  ]
+ },
+ "Oriental Shorthair": {
+  "description": "Vocal, intelligent, and extremely social Siamese relatives",
+  "traits": [
+   "vocal",
+   "intelligent",
+   "social",
+   "demanding",
+   "loyal",
+   "expressive"
+  ]
+ },
+ "Cornish Rex": {
+  "description": "Athletic, adventurous, and eternally kitten-like",
+  "traits": [
+   "athletic",
+   "adventurous",
+   "playful",
+   "curious",
+   "energetic",
+   "acrobatic"
+  ]
+ },
+ "Aegean Cat": {
+  "description": "Sociable, lively island cat from the Aegean coast - curious, playful and happy around water",
+  "traits": [
+   "sociable",
+   "playful",
+   "curious",
+   "adaptable",
+   "water-loving",
+   "intelligent"
+  ]
+ },
+ "Anatolian Cat": {
+  "description": "Hardy, adaptable shorthair of Anatolia - independent, playful and wonderfully low-fuss",
+  "traits": [
+   "adaptable",
+   "independent",
+   "playful",
+   "curious",
+   "hardy",
+   "resourceful"
+  ]
+ },
+ "Siberian": {
+  "description": "Strong, affectionate forest cat with a thick coat and a playful, dog-like streak",
+  "traits": [
+   "affectionate",
+   "playful",
+   "athletic",
+   "dog-like",
+   "intelligent",
+   "loyal"
+  ]
+ },
+ "British Longhair": {
+  "description": "Calm, plush-coated cousin of the British Shorthair - easygoing and quietly affectionate",
+  "traits": [
+   "calm",
+   "dignified",
+   "easy-going",
+   "reserved",
+   "patient",
+   "gentle"
+  ]
+ },
+ "Egyptian Mau": {
+  "description": "Swift, spotted and sensitive - a loyal cat who bonds closely with their family",
+  "traits": [
+   "athletic",
+   "loyal",
+   "sensitive",
+   "playful",
+   "intelligent",
+   "selective"
+  ]
+ },
+ "Korat": {
+  "description": "Gentle silver-blue cat from Thailand - quiet, devoted and happiest close to their person",
+  "traits": [
+   "gentle",
+   "devoted",
+   "quiet",
+   "intelligent",
+   "loyal",
+   "sensitive"
+  ]
+ },
+ "Ocicat": {
+  "description": "Wild-looking but people-loving spotted cat - outgoing, quick to learn and full of energy",
+  "traits": [
+   "outgoing",
+   "athletic",
+   "social",
+   "playful",
+   "intelligent",
+   "confident"
+  ]
+ }
+}
