@@ -320,7 +320,10 @@ def test_profile_input_is_validated(bad):
 def test_account_deletion_requires_the_password(mongo_db):
     u = _user("del")
     requests.post(f"{BASE_URL}/api/persons", headers=_auth(u["token"]), json={"name": "Del"})
-    none = requests.delete(f"{BASE_URL}/api/auth/account", headers=_auth(u["token"], **TR)).json()
+    # A current build (X-App-Version) must send the password; the header-less
+    # legacy exception is covered in test_round4_api.py (F2).
+    none = requests.delete(f"{BASE_URL}/api/auth/account",
+                           headers={**_auth(u["token"], **TR), "X-App-Version": "1.0"}).json()
     assert none["success"] is False and none["code"] == "password_required" and "şifreni" in none["error"]
     wrong = requests.delete(f"{BASE_URL}/api/auth/account", headers=_auth(u["token"]),
                             json={"password": "wrong-wrong"}).json()

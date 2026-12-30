@@ -369,6 +369,10 @@ def chinese_score(owner: Dict, pet: Dict) -> Tuple[float, str, str]:
 # Centring of the weighted pet score (see compatibility()).
 PET_CENTRE = 73.8
 PET_SCALE = 14.4
+# Breed-only answers (no birth data at all) are capped at raw 63.7 = display
+# 85 (round(60 + 0.4 × 63.7) = 85; 63.75 would round to 86). The index middle
+# is 80: breed temperament alone may say "natural", never "soulmates".
+BREED_ONLY_RAW_CAP = 63.7
 WEIGHTS = {"sun_element": 35, "moon_element": 15, "chinese": 25, "lifestyle": 25}
 # The core of the model: Sun element, Chinese zodiac and breed lifestyle.
 # The Moon pair is a bonus that is usually missing (needs an exact pet birth
@@ -425,23 +429,32 @@ def compatibility(*, breed: Dict, owner_sun: str, pet_suns: List[str],
     share = known_share(parts)
     adjusted = round(PET_CENTRE + (weighted - PET_CENTRE) * share, 2)
     raw = round(50 + 50 * math.tanh((adjusted - PET_CENTRE) / PET_SCALE), 1)
+    breed_only = list(parts) == ["lifestyle"]
+    uncapped = raw
+    if breed_only:
+        # F7: with nothing but the breed known the index stays in the middle
+        # (≤ 85, natural at most), never a "soulmates" 90 from lifestyle alone.
+        raw = min(raw, BREED_ONLY_RAW_CAP)
     for k in parts:
         parts[k]["weight"] = round(100 * WEIGHTS[k] / total_w, 1)
     h = scoring.harmony(raw)
     return {"score": h["score"], "raw_score": raw, "weighted_score": weighted, "band": h["band"], "level": h["level"],
             "score_scale": h["score_scale"], "model_version": h["model_version"],
             "components": parts, "used": list(parts.keys()),
-            "breed_only": list(parts) == ["lifestyle"],
-            "explanation": explanation(parts, total_w, weighted, raw, h, share, adjusted)}
+            "breed_only": breed_only,
+            "explanation": explanation(parts, total_w, weighted, raw, h, share, adjusted,
+                                       uncapped=uncapped)}
 
 
 def explanation(parts: Dict[str, Dict], total_w: float, weighted: float, raw: float, h: Dict,
-                share: float = 1.0, adjusted: Optional[float] = None) -> Dict:
+                share: float = 1.0, adjusted: Optional[float] = None,
+                uncapped: Optional[float] = None) -> Dict:
     """Every step from the components to the number on screen, so the app can
     show a breakdown that adds up:
         weighted = Σ score × weight / 100
         adjusted = 73.8 + (weighted − 73.8) × share             (share of the core known)
         raw      = 50 + 50 · tanh((adjusted − 73.8) / 14.4)    (centring / stretch)
+        raw      = min(raw, 63.7)            breed only: stretch.cap (≤ 85 shown)
         display  = round(60 + 0.4 · raw)                       (harmony index 60–100)"""
     comps = []
     for k, c in parts.items():
@@ -458,7 +471,11 @@ def explanation(parts: Dict[str, Dict], total_w: float, weighted: float, raw: fl
                                ("full" if share >= 1 else "partial")},
         "stretch": {"formula": "raw = 50 + 50 * tanh((adjusted - centre) / scale)",
                     "centre": PET_CENTRE, "scale": PET_SCALE,
-                    "input": weighted if adjusted is None else adjusted, "raw_score": raw},
+                    "input": weighted if adjusted is None else adjusted, "raw_score": raw,
+                    # Breed-only cap (F7): raw_score = min(uncapped, raw_max).
+                    **({"cap": {"formula": "raw = min(raw, raw_max)", "raw_max": BREED_ONLY_RAW_CAP,
+                                "uncapped": uncapped, "applied": uncapped > raw}}
+                       if list(parts) == ["lifestyle"] and uncapped is not None else {})},
         "display": {"formula": "score = round(60 + 0.4 * raw)",
                     "floor": scoring.FLOOR, "span": scoring.SPAN,
                     "raw_score": raw, "score": h["score"]},

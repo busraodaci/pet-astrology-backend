@@ -270,6 +270,15 @@ HOUSE_SYSTEM_NOTE = {
     "zh": ("出生地位于极圈以内：在这个纬度无法使用普拉西度宫位制"
            "（黄道上有些度数在那里永远不会升起），因此本星盘改用波菲力宫位制。"
            "上升点和天顶是精确的；其余宫头按波菲力法划分。"),
+    "cs": ("Místo narození leží za polárním kruhem: v této zeměpisné šířce nelze "
+           "domy podle Placida vykreslit (některé stupně zvěrokruhu tam nikdy "
+           "nevycházejí), proto tento horoskop používá domy podle Porfyria (Porphyry). "
+           "Ascendent a Medium coeli jsou přesné; hrany domů mezi nimi se řídí "
+           "Porfyriovou metodou."),
+    "hi": ("जन्म स्थान ध्रुवीय वृत्त से ऊपर है: इस अक्षांश पर प्लेसिडस भाव नहीं "
+           "बनाए जा सकते (राशिचक्र के कुछ अंश वहाँ कभी उदित नहीं होते), इसलिए "
+           "इस कुंडली में पोर्फिरी (Porphyry) भाव पद्धति इस्तेमाल की गई है। लग्न और मध्याकाश "
+           "सटीक हैं; इनके बीच की भाव संधियाँ पोर्फिरी पद्धति से निकाली गई हैं।"),
 }
 
 
@@ -450,6 +459,12 @@ TIME_UNKNOWN_NOTE = {
            "они меняются каждые несколько минут."),
     "zh": ("出生时间未知：本星盘按当地正午起盘。行星所在星座是可靠的；"
            "宫位、上升点和天顶每隔几分钟就会变化，因此不予显示。"),
+    "cs": ("Čas narození není známý: horoskop je sestavený na místní poledne. "
+           "Znamení planet jsou spolehlivá; domy, Ascendent a Medium coeli jsou "
+           "vynechané, protože se mění každých pár minut."),
+    "hi": ("जन्म समय पता नहीं है: यह कुंडली स्थानीय दोपहर 12 बजे के लिए बनाई गई है। "
+           "ग्रहों की राशियाँ भरोसेमंद हैं; भाव, लग्न और मध्याकाश हर कुछ मिनट में "
+           "बदल जाते हैं, इसलिए उन्हें शामिल नहीं किया गया है।"),
 }
 
 MOON_UNCERTAIN_NOTE = {
@@ -464,6 +479,14 @@ MOON_UNCERTAIN_NOTE = {
            "посмотри, какой тебе ближе."),
     "zh": ("月亮靠近星座交界：没有出生时间时，它也可能落在{other}而不是{sign}。"
            "两种解读都读一读，看看哪一种更像你。"),
+    # cs: {sign}/{other} are filled with the locative phrase ("ve Lvu", "v Raku")
+    # by moon_uncertain_note(), so the template needs no case change.
+    "cs": ("Měsíc je blízko hranice znamení: bez času narození mohl být také "
+           "{other}, a ne {sign}. Přečti si obě varianty a podívej se, která ti "
+           "sedí víc."),
+    "hi": ("चंद्रमा राशि की सीमा के पास है: जन्म समय के बिना यह {sign} राशि के "
+           "बजाय {other} राशि में भी हो सकता था। दोनों को पढ़ें और देखें कि कौन-सी "
+           "आपसे ज़्यादा मेल खाती है।"),
 }
 
 
@@ -481,11 +504,13 @@ def neighbour_sign(longitude: float) -> str:
 
 
 def moon_uncertain_note(moon: Dict, lang: Optional[str] = None) -> str:
-    from natal_i18n import sign as _sign
+    from natal_i18n import sign as _sign, sign_in as _sign_in
     lang = lang or current_lang()
     tpl = MOON_UNCERTAIN_NOTE.get(lang) or MOON_UNCERTAIN_NOTE["en"]
-    return tpl.format(sign=_sign(lang, moon["sign"]),
-                      other=_sign(lang, neighbour_sign(moon["longitude"])))
+    # Czech needs the locative ("ve Lvu"), which sign_in() builds.
+    name = _sign_in if lang == "cs" else _sign
+    return tpl.format(sign=name(lang, moon["sign"]),
+                      other=name(lang, neighbour_sign(moon["longitude"])))
 
 
 def time_unknown_note(lang: Optional[str] = None) -> str:
@@ -771,7 +796,8 @@ def calculate_synastry(
     recommendations = si.recommendations(lang, rtype, synastry_aspects, chart1, chart2)
 
     import scoring
-    h = scoring.harmony(synastry_raw_score(synastry_aspects))
+    h = scoring.harmony(synastry_raw_score(synastry_aspects, timed=both_times))
+    centre, scale = synastry_curve(both_times)
     weights = [synastry_aspect_weight(a) for a in synastry_aspects]
     flow = sum(1 for w in weights if w > 0)
     growth = sum(1 for w in weights if w < 0)
@@ -787,7 +813,7 @@ def calculate_synastry(
                             "contribution": total}],
             "weighted_average": total,
             "stretch": {"formula": "raw = 50 + 50 * tanh((total - centre) / scale)",
-                        "centre": SYNASTRY_CENTER, "scale": SYNASTRY_SCALE,
+                        "centre": centre, "scale": scale,
                         "input": total, "raw_score": h["raw_score"]},
             "display": {"formula": "score = round(60 + 0.4 * raw)", "floor": 60, "span": 40,
                         "raw_score": h["raw_score"], "score": h["score"]},
@@ -947,13 +973,28 @@ def synastry_total(aspects: List[Dict]) -> float:
 # 14 % learning / 37 % growing / 34 % natural / 15 % soulmates.
 SYNASTRY_CENTER = 13.0
 SYNASTRY_SCALE = 26.2
+# F4: when EITHER birth time is unknown there are no angle contacts and an
+# unknown Moon counts half, so totals run lower (median 7.0 vs 12.7) and the
+# timed constants gave such pairs ~3 % soulmates. Own constants, fitted by
+# scripts/calibrate_synastry.py (2,000 pairs, seed 20261230, half one-time /
+# half no-time unknown) to the same 14 / 37 / 34 / 15 % band split. The
+# reading still carries the time note: the score is less certain, not lower.
+SYNASTRY_CENTER_UNTIMED = 7.4
+SYNASTRY_SCALE_UNTIMED = 19.2
 
 
-def synastry_raw_score(aspects: List[Dict]) -> float:
-    """Raw 0–100 synastry score (monotonic in synastry_total)."""
+def synastry_curve(timed: bool = True) -> tuple:
+    return ((SYNASTRY_CENTER, SYNASTRY_SCALE) if timed
+            else (SYNASTRY_CENTER_UNTIMED, SYNASTRY_SCALE_UNTIMED))
+
+
+def synastry_raw_score(aspects: List[Dict], timed: bool = True) -> float:
+    """Raw 0–100 synastry score (monotonic in synastry_total). `timed`:
+    both birth times known (angles in play); else the untimed curve."""
     import math
     total = synastry_total(aspects)
-    return round(50 + 50 * math.tanh((total - SYNASTRY_CENTER) / SYNASTRY_SCALE), 1)
+    c, s = synastry_curve(timed)
+    return round(50 + 50 * math.tanh((total - c) / s), 1)
 
 
 def calculate_compatibility_score(aspects: List[Dict]) -> int:

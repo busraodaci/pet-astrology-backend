@@ -1,5 +1,5 @@
 """
-Synastry texts (EN / TR / RU / ZH) for astro_calculator.calculate_synastry.
+Synastry texts (EN / TR / RU / ZH / CS / HI) for astro_calculator.calculate_synastry.
 
 Two blocks per cross-chart aspect, written for two charts (never the natal
 single-chart library, which speaks about one person's inner life):
@@ -15,6 +15,7 @@ ZH no inflection). Owner rules: no "challenging" wording (hard aspects are
 growth points), no health claims, no fatalism, deterministic text.
 """
 
+import re
 from typing import Dict, List, Optional
 
 import natal_i18n as nl
@@ -229,6 +230,93 @@ TYPE_LINES: Dict[str, Dict[str, Dict[str, str]]] = {
             "subtle": "这是你们之间一条安静的细线，随时间可以察觉。",
         },
     },
+    # Czech: plural "vy" for the two of you, never adjectives or past forms
+    # that agree with a gender ("jste blízcí", "pomáhali").
+    "cs": {
+        "romantic": {
+            "flow": "Pro váš pár je to lehký proud: náklonnost a porozumění tu přicházejí samy od sebe.",
+            "steady": "Pro váš pár přináší tento kontakt stabilitu: důvěra roste pomalu a pomáhá lásce vydržet.",
+            "blend": "Pro váš pár se tyto energie slévají: tady cítíte nejsilnější vzájemné spojení.",
+            "bind": "Pro váš pár nese tento kontakt váhu a věrnost: občas může působit vážně a odměňuje trpělivost a oddanost.",
+            "growth": "Pro váš pár je to bod růstu: tření tu od vás obou žádá naslouchat a přizpůsobit se a hodně vás o sobě navzájem naučí.",
+            "subtle": "Pro váš pár je to tichá nit, které si časem budete všímat čím dál víc.",
+        },
+        "friendship": {
+            "flow": "Ve vašem přátelství je to snadná společná půda: čas strávený spolu plyne přirozeně a lehce.",
+            "steady": "Ve vašem přátelství z vás tento kontakt dělá vzájemnou oporu – takové přátelství vydrží roky.",
+            "blend": "Ve vašem přátelství se tu v sobě navzájem silně poznáváte.",
+            "bind": "Ve vašem přátelství dává tento kontakt poutu váhu: berete se navzájem vážně, a když je potřeba, jste tu pro sebe.",
+            "growth": "Ve vašem přátelství je to bod růstu: na věci se tu díváte každý po svém a upřímný rozhovor z toho udělá respekt.",
+            "subtle": "Ve vašem přátelství je to tichá nit, která přidává trochu porozumění navíc.",
+        },
+        "family": {
+            "flow": "Ve vašem rodinném poutu je to místo snadného porozumění: tady jste spolu jako doma.",
+            "steady": "Ve vašem rodinném poutu dává tento kontakt jistotu: můžete se na sebe spolehnout.",
+            "blend": "Ve vašem rodinném poutu toto téma sdílíte velmi zblízka a rodinné vzorce se tu projevují silně.",
+            "bind": "Ve vašem rodinném poutu nese tento kontakt povinnost a věrnost: občas může působit tíživě a zapouští hluboké kořeny.",
+            "growth": "Ve vašem rodinném poutu je to bod růstu: staré vzorce se tu mohou třít a trpělivost a jasná slova pomáhají růst vám oběma.",
+            "subtle": "Ve vašem rodinném poutu je to tichá nit vzájemného porozumění.",
+        },
+        "work": {
+            "flow": "Při společné práci je to snadná souhra: doplňujete se bez velkého úsilí.",
+            "steady": "V práci dává tento kontakt spolehlivost a sdílený smysl pro odpovědnost.",
+            "blend": "V pracovním týmu se vaše přístupy slévají, takže můžete jeden cíl táhnout s velkou silou.",
+            "bind": "V práci vnáší tento kontakt strukturu a vážnost: záleží tu na rolích a dohodách.",
+            "growth": "V práci je to bod růstu: potkávají se tu různé pracovní styly a jasné dohody promění tření v pokrok.",
+            "subtle": "V pracovním týmu je to tichá nit, díky které drobnosti běží hladce.",
+        },
+        "general": {
+            "flow": "Mezi vámi je tu lehký proud: porozumění přichází samo od sebe.",
+            "steady": "Tento kontakt přináší stabilitu: důvěra mezi vámi roste pomalu a vydrží.",
+            "blend": "Tyto energie se mezi vámi slévají: tady se navzájem silně ovlivňujete.",
+            "bind": "Tento kontakt nese váhu a věrnost a odměňuje trpělivost.",
+            "growth": "Je to bod růstu mezi vámi: tření vás oba učí naslouchat a přizpůsobit se.",
+            "subtle": "Je to tichá nit mezi vámi, které si můžete časem všimnout.",
+        },
+    },
+    # Hindi: "आप दोनों" without gendered verb endings where a rephrase works.
+    "hi": {
+        "romantic": {
+            "flow": "जोड़े के रूप में यहाँ एक सहज धारा है: स्नेह और समझ यहाँ अपने-आप आते हैं।",
+            "steady": "जोड़े के रूप में यह संपर्क स्थिरता लाता है: भरोसा धीरे-धीरे बनता है और प्यार को लंबे समय तक टिके रहने में मदद करता है।",
+            "blend": "जोड़े के रूप में ये ऊर्जाएँ घुल-मिल जाती हैं: यहीं आप दोनों के बीच का जुड़ाव सबसे गहरा महसूस होता है।",
+            "bind": "जोड़े के रूप में यह संपर्क वज़न और वफ़ादारी लिए हुए है: कभी-कभी यह गंभीर लग सकता है, और यह धैर्य और प्रतिबद्धता का फल देता है।",
+            "growth": "जोड़े के रूप में यह एक विकास बिंदु है: यहाँ का घर्षण आप दोनों से सुनने और तालमेल बिठाने को कहता है, और आपको एक-दूसरे के बारे में बहुत कुछ सिखाता है।",
+            "subtle": "जोड़े के रूप में यह एक शांत धागा है, जिस पर समय के साथ आपका ध्यान और ज़्यादा जा सकता है।",
+        },
+        "friendship": {
+            "flow": "आपकी दोस्ती में यह एक सहज साझा ज़मीन है: साथ बिताया समय स्वाभाविक और हल्का लगता है।",
+            "steady": "आपकी दोस्ती में यह संपर्क आप दोनों को एक-दूसरे का भरोसेमंद सहारा बनाता है — ऐसी दोस्ती बरसों चलती है।",
+            "blend": "आपकी दोस्ती में यहाँ आप दोनों को एक-दूसरे में अपनी झलक साफ़ दिखती है।",
+            "bind": "आपकी दोस्ती में यह संपर्क रिश्ते को वज़न देता है: यहाँ एक-दूसरे को गंभीरता से लेना और ज़रूरत पर साथ खड़े होना स्वाभाविक है।",
+            "growth": "आपकी दोस्ती में यह एक विकास बिंदु है: यहाँ आप दोनों का नज़रिया अलग है, और खुली बातचीत इसे सम्मान में बदल देती है।",
+            "subtle": "आपकी दोस्ती में यह एक शांत धागा है, जो समझ को थोड़ा और गहरा करता है।",
+        },
+        "family": {
+            "flow": "आपके पारिवारिक रिश्ते में यह सहज समझ की जगह है: यहाँ एक-दूसरे के साथ घर जैसा अपनापन है।",
+            "steady": "आपके पारिवारिक रिश्ते में यह संपर्क स्थिरता लाता है: यहाँ आप एक-दूसरे पर भरोसा कर सकते हैं।",
+            "blend": "आपके पारिवारिक रिश्ते में यह विषय आप दोनों के बीच बहुत क़रीब से साझा है, और पारिवारिक पैटर्न यहाँ साफ़ दिखते हैं।",
+            "bind": "आपके पारिवारिक रिश्ते में यह संपर्क कर्तव्य और वफ़ादारी लिए हुए है: कभी-कभी यह भारी लग सकता है, और इसकी जड़ें गहरी होती हैं।",
+            "growth": "आपके पारिवारिक रिश्ते में यह एक विकास बिंदु है: पुराने पैटर्न यहाँ टकरा सकते हैं, और धैर्य और साफ़ शब्द आप दोनों को आगे बढ़ने में मदद करते हैं।",
+            "subtle": "आपके पारिवारिक रिश्ते में यह साझा समझ का एक शांत धागा है।",
+        },
+        "work": {
+            "flow": "साथ काम करते समय यह सहज सहयोग है: बिना ज़्यादा मेहनत के एक-दूसरे की कमी पूरी हो जाती है।",
+            "steady": "साथ काम करते समय यह संपर्क भरोसा और ज़िम्मेदारी का साझा एहसास लाता है।",
+            "blend": "साथ काम करते समय आपके तरीक़े घुल-मिल जाते हैं, इसलिए एक ही लक्ष्य को पूरी ताक़त से आगे बढ़ाया जा सकता है।",
+            "bind": "साथ काम करते समय यह संपर्क ढाँचा और गंभीरता लाता है: यहाँ भूमिकाएँ और समझौते मायने रखते हैं।",
+            "growth": "साथ काम करते समय यह एक विकास बिंदु है: यहाँ काम करने की अलग-अलग शैलियाँ मिलती हैं, और साफ़ समझौते घर्षण को प्रगति में बदल देते हैं।",
+            "subtle": "साथ काम करते समय यह एक शांत धागा है, जिससे छोटे-छोटे काम आसानी से चलते हैं।",
+        },
+        "general": {
+            "flow": "आप दोनों के बीच यहाँ एक सहज धारा है: समझ अपने-आप आती है।",
+            "steady": "यह संपर्क स्थिरता लाता है: आपके बीच भरोसा धीरे-धीरे बनता है और टिकता है।",
+            "blend": "ये ऊर्जाएँ आपके बीच घुल-मिल जाती हैं: यहाँ एक-दूसरे पर आप दोनों का असर गहरा है।",
+            "bind": "यह संपर्क वज़न और वफ़ादारी लिए हुए है, और धैर्य का फल देता है।",
+            "growth": "यह आपके बीच एक विकास बिंदु है: घर्षण आप दोनों को सुनना और तालमेल बिठाना सिखाता है।",
+            "subtle": "यह आपके बीच एक शांत धागा है, जो समय के साथ नज़र आ सकता है।",
+        },
+    },
 }
 
 # ─── Iconic planet pairs (human relationships) ───────────────────────
@@ -294,6 +382,36 @@ PAIR_LINES: Dict[str, Dict[str, str]] = {
         "Pluto": "冥王星增添强度与深度：这个相位需要坦诚和平等。",
         "North Node": "北交点相位常让人觉得意义深远，仿佛你们在帮助彼此朝选定的方向成长。",
         "Ascendant": "这个相位触及上升点：你们会很快、很强烈地注意到彼此。",
+    },
+    "cs": {
+        "Moon|Sun": "Kontakty Slunce a Měsíce jsou klasickým znakem dvou lidí, kteří se doplňují: jeden z vás cestu osvětluje, druhý ji cítí.",
+        "Moon": "Vaše citové rytmy jsou propojené: rychle vycítíte vzájemné nálady.",
+        "Sun": "Vaše hlavní životní síly se potkávají přímo: snadno rozpoznáte, kam kdo z vás míří.",
+        "Mars|Venus": "Vřelost se potkává s průbojností: jeden z vás přináší uznání, druhý iniciativu.",
+        "Mars|Venus#romantic": "Klasická jiskra přitažlivosti: co jednomu z vás připadá krásné, to chce druhý získat.",
+        "Sun|Venus": "Náklonnost a obdiv mezi vámi přicházejí snadno.",
+        "Moon|Venus": "Mezi vámi proudí něha: spolu je vám dobře jako doma.",
+        "Mercury": "Váš způsob myšlení a mluvení je úzce propojený: rozhovory jsou velkou částí tohoto pouta.",
+        "Saturn": "Saturn přináší závazek a strukturu: tento kontakt může působit vážně a časem pouto upevňuje.",
+        "Jupiter": "Jupiter přináší povzbuzení: navzájem si dodáváte odvahu a naději.",
+        "Pluto": "Pluto přidává intenzitu a hloubku: tento kontakt žádá upřímnost a rovné postavení.",
+        "North Node": "Kontakty s uzly často působí smysluplně, jako by vám toto pouto pomáhalo růst zvoleným směrem.",
+        "Ascendant": "Tento kontakt se dotýká Ascendentu: rychle a výrazně se navzájem vnímáte.",
+    },
+    "hi": {
+        "Moon|Sun": "सूर्य–चंद्रमा के संपर्क एक-दूसरे को पूरा करने वाले दो लोगों का क्लासिक संकेत हैं: एक के पास राह रोशन करने की रोशनी है, दूसरे के पास उसे महसूस करने की संवेदना।",
+        "Moon": "आपकी भावनात्मक लय आपस में जुड़ी है: एक-दूसरे का मूड जल्दी भाँप लेना यहाँ स्वाभाविक है।",
+        "Sun": "आपकी मूल प्रेरणाएँ सीधे मिलती हैं: एक-दूसरे का उद्देश्य पहचानना आसान है।",
+        "Mars|Venus": "गर्माहट और जोश का मेल: एक की ओर से सराहना आती है, दूसरे की ओर से पहल।",
+        "Mars|Venus#romantic": "आकर्षण की क्लासिक चिंगारी: जो एक को सुंदर लगता है, दूसरे के मन में उसे पाने की चाह जागती है।",
+        "Sun|Venus": "आप दोनों के बीच स्नेह और प्रशंसा आसानी से आते हैं।",
+        "Moon|Venus": "आपके बीच कोमलता बहती है: एक-दूसरे के साथ अपनापन महसूस होता है।",
+        "Mercury": "आपके सोचने और बात करने का ढंग गहराई से जुड़ा है: बातचीत इस रिश्ते का बड़ा हिस्सा है।",
+        "Saturn": "शनि प्रतिबद्धता और ढाँचा लाता है: यह संपर्क गंभीर लग सकता है, और समय के साथ रिश्ते को टिकाऊ बनाता है।",
+        "Jupiter": "बृहस्पति हौसला देता है: एक-दूसरे के साथ मन बड़ा और उम्मीद भरा महसूस होता है।",
+        "Pluto": "प्लूटो तीव्रता और गहराई जोड़ता है: यह संपर्क ईमानदारी और बराबरी माँगता है।",
+        "North Node": "नोड से जुड़े संपर्क अक्सर अर्थपूर्ण लगते हैं, मानो यह रिश्ता आप दोनों को चुनी हुई दिशा में बढ़ने में मदद करता हो।",
+        "Ascendant": "यह संपर्क लग्न को छूता है: आप दोनों का ध्यान एक-दूसरे पर जल्दी और गहराई से जाता है।",
     },
 }
 
@@ -382,6 +500,36 @@ PET_PAIRS["zh"] = {
                               "dynamics": "它平常的样子，你很容易就会喜欢。",
                               "advice": "温柔的抚摸、它爱玩的游戏和安静的相处，只要它喜欢"},
 }
+# Czech: generic "mazlíček" (masculine) — these lines get no pet type.
+PET_PAIRS["cs"] = {
+    "Sun|Sun|Conjunction": {"meaning": "Tvoje Slunce a Slunce tvého mazlíčka stojí vedle sebe: stejný základní styl, dvakrát.",
+                            "dynamics": "Vaše rytmy se obvykle sladí bez velkého úsilí.",
+                            "advice": "naplánuj denní hru na hodinu, kdy je energie nejvíc u vás obou."},
+    "Sun|Moon|Conjunction": {"meaning": "Tvoje Slunce (kdo jsi) se potkává s Měsícem tvého mazlíčka (co mu pomáhá zklidnit se).",
+                             "dynamics": "Tvůj běžný styl je často právě ta společnost, vedle které se mazlíček zklidní.",
+                             "advice": "vzpomeň si na chvíli, kdy se u tebe naposledy stočil do klubíčka – co se tehdy dělo? Zopakuj to."},
+    "Moon|Moon|Conjunction": {"meaning": "Vaše Měsíce stojí vedle sebe: zklidňujete se podobným způsobem.",
+                              "dynamics": "Klidný večer jednoho z vás bývá často klidným večerem pro celou vaši dvojici.",
+                              "advice": "drž jeden společný tichý rituál a v rušných dnech dopřej prostor sobě i druhému."},
+    "Venus|Sun|Conjunction": {"meaning": "Tvoje Venuše (co miluješ) se potkává se Sluncem tvého mazlíčka (jeho základní styl).",
+                              "dynamics": "Jeho každodenní projevy si snadno zamiluješ.",
+                              "advice": "jemné doteky, oblíbená hra a tichý čas spolu – dokud ho to baví."},
+}
+# Hindi: "आपका पालतू"; no gendered verb on the pet (type unknown here).
+PET_PAIRS["hi"] = {
+    "Sun|Sun|Conjunction": {"meaning": "आपका सूर्य और आपके पालतू का सूर्य साथ-साथ खड़े हैं: एक ही मूल अंदाज़, दो बार।",
+                            "dynamics": "आप दोनों की लय अक्सर बिना ज़्यादा कोशिश के मिल जाती है।",
+                            "advice": "दिन का खेल उस समय रखें जब आप दोनों में सबसे ज़्यादा ऊर्जा हो।"},
+    "Sun|Moon|Conjunction": {"meaning": "आपका सूर्य (आप कौन हैं) आपके पालतू के चंद्रमा (जो उसे सुकून देता है) से मिलता है।",
+                             "dynamics": "आपका रोज़ का अंदाज़ अक्सर ठीक वैसा साथ होता है, जिससे उसे सुकून मिलता है।",
+                             "advice": "याद करें कि पिछली बार जब उसने आपके पास सिमटकर आराम किया, तब क्या चल रहा था, और वही फिर से करें।"},
+    "Moon|Moon|Conjunction": {"meaning": "आप दोनों के चंद्रमा साथ-साथ खड़े हैं: सुकून पाने के आपके तरीक़े मिलते-जुलते हैं।",
+                              "dynamics": "एक के लिए शांत शाम अक्सर दोनों के लिए शांत शाम होती है।",
+                              "advice": "एक साझा शांत रस्म बनाए रखें, और व्यस्त दिनों में एक-दूसरे को जगह दें।"},
+    "Venus|Sun|Conjunction": {"meaning": "आपका शुक्र (आपको क्या प्यारा है) आपके पालतू के सूर्य (उसका मूल अंदाज़) से मिलता है।",
+                              "dynamics": "उसकी रोज़ की आदतों से प्यार हो जाना आपके लिए आसान है।",
+                              "advice": "हल्का स्पर्श, उसका पसंदीदा खेल और साथ में शांत समय — जब तक उसे अच्छा लगे।"},
+}
 
 PET_TEMPLATES: Dict[str, Dict[str, str]] = {
     "en": {
@@ -408,7 +556,27 @@ PET_TEMPLATES: Dict[str, Dict[str, str]] = {
         "growth": "你的{p1}与宠物的{p2}形成{aspect}：两种不同的节奏。小桥：每天给这份差异留一个小而固定的位置，它就会变成一个仪式。",
         "other": "你的{p1}与宠物的{p2}形成{aspect}：你们联结里一条安静的线，值得留意。",
     },
+    # Czech: planet names stay nominative (u tebe X, u mazlíčka Y); the
+    # aspect name follows a dash, so its gender never meets an adjective.
+    "cs": {
+        "pair": "{meaning} {dynamics} Zkus: {advice}",
+        "flow": "Lehký aspekt – {aspect} (u tebe {p1}, u mazlíčka {p2}): rytmus, který už ladí. Využij ho a postav na něm jeden každodenní rituál.",
+        "growth": "Aspekt – {aspect} (u tebe {p1}, u mazlíčka {p2}): dva různé rytmy. Most: dej tomuto rozdílu malé stálé místo v každém dni a stane se z něj rituál.",
+        "other": "Aspekt – {aspect} (u tebe {p1}, u mazlíčka {p2}): tichá nit ve vašem poutu, které stojí za to si všimnout.",
+    },
+    "hi": {
+        "pair": "{meaning} {dynamics} आज़माएँ: {advice}",
+        "flow": "आपका {p1} और आपके पालतू का {p2} सहज {aspect} में मिलते हैं: एक लय, जो पहले से मेल खाती है। इसका फ़ायदा उठाएँ: इसी पर रोज़ की एक छोटी रस्म बनाएँ।",
+        "growth": "आपका {p1} और आपके पालतू का {p2} {aspect} में मिलते हैं: दो अलग-अलग लय। पुल: इस फ़र्क़ को दिन में एक छोटी, तय जगह दें, और यह एक रस्म बन जाएगा।",
+        "other": "आपका {p1} और आपके पालतू का {p2} {aspect} में मिलते हैं: आपके रिश्ते का एक शांत धागा, जिस पर ध्यान देना अच्छा है।",
+    },
 }
+
+
+def _short_planet(lang: str, p: str) -> str:
+    """Planet name without a trailing gloss ("Medium coeli (MC)" → "Medium
+    coeli") for sentences that already put something in parentheses."""
+    return re.sub(r"\s*\([^()]*\)$", "", nl.planet(lang, p)) or nl.planet(lang, p)
 
 
 def _aspect_word(lang: str, aspect: str) -> str:
@@ -426,7 +594,7 @@ def interpretation(lang: str, rtype: str, planet1: str, planet2: str, aspect: st
         pair = PET_PAIRS[lang].get(f"{planet1}|{planet2}|{aspect}")
         if pair:
             return t["pair"].format(**pair)
-        kw = dict(p1=nl.planet(lang, planet1), p2=nl.planet(lang, planet2),
+        kw = dict(p1=_short_planet(lang, planet1), p2=_short_planet(lang, planet2),
                   aspect=_aspect_word(lang, aspect))
         if cls in ("flow", "steady", "blend"):
             return t["flow"].format(**kw)
@@ -448,24 +616,32 @@ PAIR_TITLE = {
     "tr": "Senin {p1} — onun {p2}: {aspect}",
     "ru": "У тебя {p1}, у второго человека — {p2}: {aspect}",
     "zh": "你的{p1}{aspect}对方的{p2}",
+    "cs": "U tebe {p1}, u druhého člověka {p2}: {aspect}",
+    "hi": "आपका {p1}, दूसरे व्यक्ति का {p2}: {aspect}",
 }
 PAIR_TITLE_PET = {
     "en": "Your {p1} {aspect} your pet's {p2}",
     "tr": "Senin {p1} — evcil dostunun {p2}: {aspect}",
     "ru": "У тебя {p1}, у питомца — {p2}: {aspect}",
     "zh": "你的{p1}{aspect}宠物的{p2}",
+    "cs": "U tebe {p1}, u mazlíčka {p2}: {aspect}",
+    "hi": "आपका {p1}, आपके पालतू का {p2}: {aspect}",
 }
 PAIR_MEANING = {
     "en": "Your {p1} ({d1}) and their {p2} ({d2}): {pred}",
     "tr": "Senin {p1} yerleşimin ({d1}) ve onun {p2} yerleşimi ({d2}): {pred}",
     "ru": "У тебя {p1} ({d1}), у второго человека — {p2} ({d2}): {pred}",
     "zh": "你的{p1}（{d1}）与对方的{p2}（{d2}）：{pred}",
+    "cs": "U tebe {p1} ({d1}), u druhého člověka {p2} ({d2}): {pred}",
+    "hi": "आपका {p1} ({d1}) और दूसरे व्यक्ति का {p2} ({d2}): {pred}",
 }
 PAIR_MEANING_PET = {
     "en": "Your {p1} ({d1}) and your pet's {p2} ({d2}): {pred}",
     "tr": "Senin {p1} yerleşimin ({d1}) ve evcil dostunun {p2} yerleşimi ({d2}): {pred}",
     "ru": "У тебя {p1} ({d1}), у питомца — {p2} ({d2}): {pred}",
     "zh": "你的{p1}（{d1}）与宠物的{p2}（{d2}）：{pred}",
+    "cs": "U tebe {p1} ({d1}), u mazlíčka {p2} ({d2}): {pred}",
+    "hi": "आपका {p1} ({d1}) और आपके पालतू का {p2} ({d2}): {pred}",
 }
 PAIR_PRED = {
     "en": {
@@ -512,6 +688,45 @@ PAIR_PRED = {
         "Semisquare": "一种小而反复出现的张力把它们连在一起——它在日常小事中教会耐心。",
         "Sesquiquadrate": "一种慢慢累积的张力把它们连在一起——及早把话说开，就能让它保持轻松。",
     },
+    "cs": {
+        "Conjunction": "tato dvě témata se potkávají ve stejném stupni, a tak se tu navzájem silně ovlivňujete.",
+        "Trine": "plynou spolu lehce – tady si rozumíte téměř bez námahy.",
+        "Sextile": "navzájem se podporují – trocha společného úsilí z toho udělá skutečnou týmovou práci.",
+        "Square": "třou se o sebe – je to bod růstu, který vás učí přizpůsobit se a říct, co potřebujete.",
+        "Opposition": "stojí proti sobě jako dva konce houpačky – rovnováha přichází, když se střídáte v ústupcích a potkáváte se uprostřed.",
+        "Quincunx": "mluví trochu jinými jazyky – drobné trpělivé úpravy jim pomohou do sebe zapadnout.",
+        "Semisextile": "spojuje je tichá, jemná nit – snadno se přehlédne, ale je skutečná.",
+        "Semisquare": "spojuje je malé, opakující se napětí – učí trpělivosti v běžných chvílích.",
+        "Sesquiquadrate": "spojuje je pomalu narůstající napětí – když věci probíráte včas, zůstává lehké.",
+    },
+    "hi": {
+        "Conjunction": "ये दोनों विषय एक ही अंश पर मिलते हैं, इसलिए यहाँ एक-दूसरे पर आप दोनों का असर गहरा है।",
+        "Trine": "ये आसानी से साथ बहते हैं — यहाँ आप बिना ज़्यादा कोशिश के एक-दूसरे को समझ लेते हैं।",
+        "Sextile": "ये एक-दूसरे का साथ देते हैं — थोड़ी साझा कोशिश इसे सच्चे तालमेल में बदल देती है।",
+        "Square": "ये आपस में रगड़ खाते हैं — यह एक विकास बिंदु है, जो आप दोनों को तालमेल बिठाना और अपनी ज़रूरत कहना सिखाता है।",
+        "Opposition": "ये सी-सॉ के दो सिरों की तरह आमने-सामने हैं — संतुलन बारी-बारी से झुकने और बीच में मिलने से आता है।",
+        "Quincunx": "ये थोड़ी अलग-अलग भाषाएँ बोलते हैं — छोटे, धैर्य भरे बदलाव इन्हें आपस में बिठाने में मदद करते हैं।",
+        "Semisextile": "इन्हें एक शांत, बारीक धागा जोड़ता है — इसे अनदेखा करना आसान है, पर यह असली है।",
+        "Semisquare": "इन्हें एक छोटा, बार-बार लौटने वाला तनाव जोड़ता है — यह रोज़ के पलों में धैर्य सिखाता है।",
+        "Sesquiquadrate": "इन्हें धीरे-धीरे बढ़ने वाला तनाव जोड़ता है — बातों को समय रहते सुलझा लेना इसे हल्का रखता है।",
+    },
+}
+
+# Fallback "domain" words for cs/hi in case natal_i18n.PLANET_VOICES has no
+# entry yet (natal_i18n is the source of truth; these mirror the ru lines).
+_DOMAIN_FALLBACK: Dict[str, Dict[str, str]] = {
+    "cs": {"Sun": "podstata já", "Moon": "vnitřní život", "Mercury": "myšlení a hlas",
+           "Venus": "láska a hodnoty", "Mars": "vůle a čin", "Jupiter": "růst a smysl",
+           "Saturn": "struktura a odpovědnost", "Uranus": "probuzení a změna",
+           "Neptune": "sny a splývání", "Pluto": "proměna a síla", "North Node": "směr duše",
+           "South Node": "odkaz předků", "Chiron": "citlivé místo a moudrost",
+           "Ascendant": "první dojem", "Midheaven": "veřejné poslání"},
+    "hi": {"Sun": "मूल स्व", "Moon": "भीतरी जीवन", "Mercury": "विचार और वाणी",
+           "Venus": "प्रेम और मूल्य", "Mars": "इच्छाशक्ति और कर्म", "Jupiter": "विकास और अर्थ",
+           "Saturn": "ढाँचा और ज़िम्मेदारी", "Uranus": "जागृति और बदलाव",
+           "Neptune": "सपने और कल्पना", "Pluto": "रूपांतरण और शक्ति", "North Node": "आत्मा की दिशा",
+           "South Node": "पूर्वजों की विरासत", "Chiron": "संवेदनशील बिंदु और समझ",
+           "Ascendant": "पहली छाप", "Midheaven": "सार्वजनिक भूमिका"},
 }
 
 
@@ -520,6 +735,8 @@ def _domain(lang: str, p: str) -> str:
         v = nl.voice(lang, p)
         if v:
             return v["domain"]
+        if p in _DOMAIN_FALLBACK.get(lang, {}):
+            return _DOMAIN_FALLBACK[lang][p]
     return planet_voice(p)["domain"]
 
 
@@ -533,7 +750,7 @@ def pair_reading(lang: str, rtype: str, planet1: str, planet2: str, aspect: str)
     pred = PAIR_PRED[lang].get(aspect) or PAIR_PRED[lang]["Semisextile"]
     title = (PAIR_TITLE_PET if pet else PAIR_TITLE)[lang].format(p1=p1, p2=p2, aspect=asp)
     meaning = (PAIR_MEANING_PET if pet else PAIR_MEANING)[lang].format(
-        p1=p1, p2=p2, d1=d1, d2=d2, pred=pred)
+        p1=_short_planet(lang, planet1), p2=_short_planet(lang, planet2), d1=d1, d2=d2, pred=pred)
     return {"title": title, "meaning": meaning, "keywords": [d1, d2, asp]}
 
 
@@ -606,6 +823,40 @@ REC: Dict[str, Dict[str, str]] = {
         "g_venus": "表达爱意的方式不同：学习彼此的方式",
         "g_sun": "两股强大的意志：轮流带头",
         "g_pluto": "强度高：让一切保持透明、平等",
+    },
+    "cs": {
+        "overall_flow": "Mezi vašimi horoskopy je spousta lehkých, plynulých kontaktů",
+        "overall_growth": "Mnoho bodů růstu: toto pouto roste díky upřímnému rozhovoru",
+        "venus": "Náklonnost mezi vámi plyne snadno",
+        "moon": "Hluboké citové porozumění",
+        "mercury": "Snadná komunikace: rozumíte si ve způsobu myšlení",
+        "saturn": "Vytrvalost: toto pouto se může stát velmi spolehlivým",
+        "jupiter": "Navzájem se povzbuzujete",
+        "element": "Obě vaše Slunce jsou ve stejném živlu ({element}): podobná základní povaha",
+        "g_mars": "Různé tempo: domluv se s druhým, jak budete řešit neshody",
+        "g_moon": "Různé citové potřeby: řekni, co potřebuješ, a nespoléhej na domněnky",
+        "g_mercury": "Různé styly komunikace: zeptej se, jak tvá slova vyzněla",
+        "g_saturn": "Může se vkrádat tlak nebo kritika: vyslovuj uznání nahlas",
+        "g_venus": "Různé způsoby, jak projevovat náklonnost: poznej jazyk něhy druhého a ukaž mu svůj",
+        "g_sun": "Dvě silné vůle: střídej se s druhým ve vedení",
+        "g_pluto": "Intenzita: udržuj vše otevřené a rovnocenné",
+    },
+    "hi": {
+        "overall_flow": "आपकी कुंडलियों के बीच बहुत-से सहज, बहते हुए संपर्क हैं",
+        "overall_growth": "कई विकास बिंदु: यह रिश्ता ईमानदार बातचीत से बढ़ता है",
+        "venus": "आपके बीच स्नेह आसानी से बहता है",
+        "moon": "गहरी भावनात्मक समझ",
+        "mercury": "सहज संवाद: एक-दूसरे के सोचने का ढंग आसानी से समझ में आता है",
+        "saturn": "टिकाऊपन: यह रिश्ता बहुत भरोसेमंद बन सकता है",
+        "jupiter": "एक-दूसरे का हौसला बढ़ाने वाला रिश्ता",
+        "element": "आप दोनों का सूर्य एक ही तत्व ({element}) में है: मूल स्वभाव मिलता-जुलता है",
+        "g_mars": "अलग-अलग रफ़्तार: असहमति सुलझाने का तरीक़ा पहले से तय कर लें",
+        "g_moon": "अलग-अलग भावनात्मक ज़रूरतें: अंदाज़े पर छोड़ने के बजाय अपनी ज़रूरत कहें",
+        "g_mercury": "अलग-अलग संवाद शैली: पूछ लें कि आपकी बात सामने वाले तक कैसे पहुँची",
+        "g_saturn": "दबाव या आलोचना चुपके से आ सकती है: सराहना को खुलकर कहते रहें",
+        "g_venus": "स्नेह जताने के अलग-अलग तरीक़े: एक-दूसरे का तरीक़ा सीखें",
+        "g_sun": "दो मज़बूत इरादे: बारी-बारी से अगुवाई करें",
+        "g_pluto": "तीव्रता: सब कुछ पारदर्शी और बराबरी पर रखें",
     },
 }
 
@@ -749,6 +1000,74 @@ REC_BY_TYPE: Dict[str, Dict[str, Dict[str, str]]] = {
             "jupiter": "你们鼓励彼此的抱负",
         },
     },
+    "cs": {
+        "romantic": {
+            "overall_flow": "Spousta lehkých kontaktů: být spolu bývá přirozené",
+            "venus": "Přitažlivost a náklonnost mezi vámi plynou snadno",
+            "moon": "Vycítíte navzájem své nálady: něžné citové porozumění",
+            "mercury": "Snadný rozhovor: můžeš říct, co cítíš, a tvá slova najdou porozumění",
+            "saturn": "Vytrvalost: z této lásky může vyrůst něco trvalého",
+            "jupiter": "Navzájem si dodáváte odvahu a naději",
+        },
+        "friendship": {
+            "overall_flow": "Spousta lehkých kontaktů: společný čas přichází sám od sebe",
+            "venus": "Prostě si užíváte vzájemnou společnost",
+            "moon": "Spolu se cítíte jako doma",
+            "mercury": "Témata k hovoru vám skoro nedocházejí",
+            "saturn": "Věrnost: přátelství, které může vydržet roky",
+            "jupiter": "Probouzíte v sobě navzájem chuť na dobrodružství",
+        },
+        "family": {
+            "overall_flow": "Spousta lehkých kontaktů: když jste spolu, je to přirozeně snadné",
+            "venus": "Vřelost mezi vámi přichází snadno",
+            "moon": "Hluboký pocit vzájemné sounáležitosti",
+            "mercury": "Věci spolu dokážete probrat bez zbytečného tření",
+            "saturn": "Spolehlivé pouto napříč lety",
+            "jupiter": "Navzájem podporujete svůj růst",
+        },
+        "work": {
+            "overall_flow": "Spousta lehkých kontaktů: vedle sebe se vám obvykle dobře pracuje",
+            "venus": "Příjemná atmosféra spolupráce",
+            "moon": "Vnímáte navzájem svou náladu a tempo",
+            "mercury": "Nápady a pokyny si snadno předáváte",
+            "saturn": "Spolehlivost: spolu můžete vybudovat něco pevného",
+            "jupiter": "Navzájem podporujete své ambice",
+        },
+    },
+    "hi": {
+        "romantic": {
+            "overall_flow": "बहुत-से सहज संपर्क: साथ रहना अक्सर स्वाभाविक लगता है",
+            "venus": "आपके बीच आकर्षण और स्नेह आसानी से बहते हैं",
+            "moon": "एक-दूसरे का मूड भाँप लेना: एक कोमल भावनात्मक समझ",
+            "mercury": "सहज बातचीत: जो महसूस होता है, वह कहा भी जा सकता है और समझा भी जाता है",
+            "saturn": "टिकाऊपन: यह प्यार किसी स्थायी रिश्ते में बदल सकता है",
+            "jupiter": "एक-दूसरे के साथ मन बड़ा और उम्मीद भरा महसूस होता है",
+        },
+        "friendship": {
+            "overall_flow": "बहुत-से सहज संपर्क: साथ का समय अपने-आप बनता है",
+            "venus": "एक-दूसरे का साथ बस अच्छा लगता है",
+            "moon": "एक-दूसरे के साथ घर जैसा अपनापन",
+            "mercury": "बातों का सिलसिला शायद ही कभी थमता है",
+            "saturn": "वफ़ादारी: ऐसी दोस्ती, जो बरसों चल सकती है",
+            "jupiter": "एक-दूसरे में रोमांच की चाह जगाने वाली दोस्ती",
+        },
+        "family": {
+            "overall_flow": "बहुत-से सहज संपर्क: साथ होने पर एक स्वाभाविक सहजता",
+            "venus": "आपके बीच गर्माहट आसानी से आती है",
+            "moon": "एक-दूसरे से जुड़े होने का गहरा एहसास",
+            "mercury": "बिना ज़्यादा घर्षण के बातें सुलझाई जा सकती हैं",
+            "saturn": "बरसों तक भरोसेमंद रिश्ता",
+            "jupiter": "एक-दूसरे के विकास में साथ",
+        },
+        "work": {
+            "overall_flow": "बहुत-से सहज संपर्क: साथ-साथ काम अक्सर अच्छा चलता है",
+            "venus": "आपके बीच सुखद, सहयोग भरा माहौल",
+            "moon": "एक-दूसरे का मूड और रफ़्तार पढ़ लेना",
+            "mercury": "विचार और निर्देश आपके बीच आसानी से पहुँचते हैं",
+            "saturn": "भरोसा: साथ मिलकर कुछ ठोस बनाया जा सकता है",
+            "jupiter": "एक-दूसरे की महत्वाकांक्षाओं को बढ़ावा",
+        },
+    },
 }
 
 
@@ -801,6 +1120,30 @@ PRACTICES: Dict[str, Dict[str, Dict[str, List[str]]]] = {
                  "activities": ["简短而规律的计划会议", "一起头脑风暴", "庆祝完成的里程碑"]},
         "general": {"daily_practices": ["带着好奇去倾听", "清楚地说出你的需要", "珍视彼此的不同"],
                     "activities": ["不受打扰的相处时间", "一起尝试新事物", "坦诚的交流"]},
+    },
+    "cs": {
+        "romantic": {"daily_practices": ["Každý den si najdi pár minut na vzájemné „jak se máš?“", "Řekni nahlas jednu věc, které si ceníš", "Probírej plány dřív, než se nahromadí napětí"],
+                     "activities": ["Pravidelná schůzka jen pro vás", "Zkoušet spolu něco nového", "Tichý čas vedle sebe"]},
+        "friendship": {"daily_practices": ["Zůstaň v kontaktu, třeba i krátkou zprávou", "Raduj se z dobrých zpráv druhého", "Když tě něco trápí, řekni to upřímně"],
+                       "activities": ["Společný koníček nebo pravidelná setkání", "Objevovat spolu nová místa", "Dlouhé rozhovory"]},
+        "family": {"daily_practices": ["Nejdřív poslouchej, pak raď", "Respektuj nezávislost druhého", "Udržuj rodinné tradice, které těší obě strany"],
+                   "activities": ["Společná jídla", "Prohlížet spolu staré fotky a příběhy", "Malý společný projekt"]},
+        "work": {"daily_practices": ["Role a termíny si dohodni písemně", "Zpětnou vazbu dávej brzy a laskavě", "Oceňuj přínos druhého"],
+                 "activities": ["Krátké pravidelné plánovací schůzky", "Společný brainstorming", "Oslavovat dokončené milníky"]},
+        "general": {"daily_practices": ["Naslouchej se zvědavostí", "Jasně říkej, co potřebuješ", "Važ si rozdílů"],
+                    "activities": ["Čas spolu bez rozptylování", "Zkoušet spolu něco nového", "Upřímné rozhovory"]},
+    },
+    "hi": {
+        "romantic": {"daily_practices": ["हर दिन कुछ मिनट एक-दूसरे का हाल-चाल पूछें", "सराहना की एक बात खुलकर कहें", "तनाव जमा होने से पहले योजनाओं पर बात करें"],
+                     "activities": ["सिर्फ़ आप दोनों के लिए एक नियमित डेट", "साथ मिलकर कुछ नया आज़माना", "एक-दूसरे के पास शांत समय"]},
+        "friendship": {"daily_practices": ["संपर्क में रहें, चाहे एक छोटे संदेश से ही", "एक-दूसरे की ख़ुशख़बरी का जश्न मनाएँ", "कोई बात चुभे, तो ईमानदारी से कहें"],
+                       "activities": ["कोई साझा शौक़ या नियमित मुलाक़ात", "साथ मिलकर नई जगहें खोजना", "लंबी बातचीत"]},
+        "family": {"daily_practices": ["सलाह देने से पहले सुनें", "एक-दूसरे की आज़ादी का सम्मान करें", "वे पारिवारिक परंपराएँ निभाएँ, जो दोनों को अच्छी लगें"],
+                   "activities": ["साथ बैठकर खाना", "पुरानी तस्वीरें और क़िस्से साथ देखना", "मिलकर एक छोटा प्रोजेक्ट"]},
+        "work": {"daily_practices": ["भूमिकाएँ और समय-सीमाएँ लिखकर तय करें", "फ़ीडबैक जल्दी और नरमी से दें", "एक-दूसरे के योगदान को पहचानें"],
+                 "activities": ["छोटी, नियमित योजना बैठकें", "साथ मिलकर विचार-मंथन", "पूरे हुए पड़ावों का जश्न"]},
+        "general": {"daily_practices": ["जिज्ञासा के साथ सुनें", "अपनी ज़रूरत साफ़-साफ़ कहें", "फ़र्क़ों की क़द्र करें"],
+                    "activities": ["बिना ध्यान भटकाए साथ बिताया समय", "साथ मिलकर कुछ नया आज़माना", "ईमानदार बातचीत"]},
     },
 }
 
@@ -867,6 +1210,38 @@ RECOMMENDATIONS: Dict[str, Dict[str, str]] = {
         "Be consistent with commands": "指令要前后一致",
         "Celebrate small victories": "为每一个小进步庆祝",
     },
+    "cs": {
+        "Strong natural compatibility": "Silný přirozený soulad",
+        "Natural affection flows easily between you": "Přirozená náklonnost mezi vámi plyne snadno",
+        "Deep emotional understanding": "Hluboké citové porozumění",
+        "Maintain consistent meal and activity schedules": "Dodržuj pravidelný režim krmení a aktivit",
+        "Spend 15-30 minutes of focused quality time daily": "Každý den věnuj mazlíčkovi 15–30 minut plné pozornosti",
+        "Observe and respect your pet's communication signals": "Všímej si signálů, kterými mazlíček komunikuje, a respektuj je",
+        "Regular walks or outdoor time": "Pravidelné procházky nebo čas venku",
+        "Interactive play sessions": "Společné hraní",
+        "Quiet companionship time": "Klidný čas spolu",
+        "Training exercises that build trust": "Cvičení, která budují důvěru",
+        "Always use positive reinforcement": "Vždy používej pozitivní posilování",
+        "Keep training sessions short and fun": "Udržuj tréninky krátké a zábavné",
+        "Be consistent with commands": "Dávej povely důsledně a pokaždé stejně",
+        "Celebrate small victories": "Oslavuj malé úspěchy",
+    },
+    "hi": {
+        "Strong natural compatibility": "मज़बूत स्वाभाविक तालमेल",
+        "Natural affection flows easily between you": "आपके बीच स्वाभाविक स्नेह आसानी से बहता है",
+        "Deep emotional understanding": "गहरी भावनात्मक समझ",
+        "Maintain consistent meal and activity schedules": "खाने और गतिविधियों का समय नियमित रखें",
+        "Spend 15-30 minutes of focused quality time daily": "हर दिन 15–30 मिनट पूरे ध्यान के साथ अपने पालतू को दें",
+        "Observe and respect your pet's communication signals": "अपने पालतू के संकेतों को ध्यान से देखें और उनका सम्मान करें",
+        "Regular walks or outdoor time": "नियमित सैर या बाहर बिताया समय",
+        "Interactive play sessions": "साथ मिलकर खेलने का समय",
+        "Quiet companionship time": "शांत साथ का समय",
+        "Training exercises that build trust": "भरोसा बढ़ाने वाले प्रशिक्षण अभ्यास",
+        "Always use positive reinforcement": "हमेशा सकारात्मक प्रोत्साहन का इस्तेमाल करें",
+        "Keep training sessions short and fun": "प्रशिक्षण के सत्र छोटे और मज़ेदार रखें",
+        "Be consistent with commands": "आदेश हर बार एक जैसे दें",
+        "Celebrate small victories": "छोटी जीतों का जश्न मनाएँ",
+    },
 }
 
 SIGN_ELEMENT = {
@@ -907,6 +1282,14 @@ def _pet_recommendations(lang: str, aspects: List[Dict]) -> Dict:
     return recs
 
 
+# A contact names a strength / growth point only when it is close (F3): with
+# the full synastry orbs (up to 7–8° for the lights) almost every pair has
+# SOME Venus or Moon contact to a personal point, so each line showed up for
+# 80–90 % of pairs and said nothing about this pair. 1,000 random timed pairs
+# (scratch recipe in the round-4 report) with this orb: every line ≤ ~60 %.
+TALKING_POINT_ORB = 2.5
+
+
 def recommendations(lang: str, rtype: str, aspects: List[Dict],
                     chart1: Dict, chart2: Dict) -> Dict:
     """strengths / challenges (= growth points; key kept for app builds) /
@@ -936,22 +1319,30 @@ def recommendations(lang: str, rtype: str, aspects: List[Dict],
             and SIGN_ELEMENT.get(s1) == SIGN_ELEMENT.get(s2):
         strengths.append(r["element"].format(element=nl.name(lang, "element", SIGN_ELEMENT[s1])))
 
-    def touches(a, planet):
-        return planet in (a["person1_planet"], a["person2_planet"])
+    def with_personal(a, planet):
+        if a.get("orb", 0) > TALKING_POINT_ORB:
+            return False
+        """`planet` on one side and a PERSONAL point on the other (F3): the
+        old test (either side personal) was always true for Venus / Moon /
+        Mercury themselves, so every pair with any Venus contact got the
+        Venus strength. Now Venus trine Neptune doesn't count; Venus trine
+        Mars does."""
+        p1, p2 = a["person1_planet"], a["person2_planet"]
+        if p1 == planet and p2 in personal:
+            return True
+        return p2 == planet and p1 in personal
 
     for planet, key in (("Venus", "venus"), ("Moon", "moon"), ("Mercury", "mercury"),
                         ("Jupiter", "jupiter")):
-        if any(touches(a, planet) and ({a["person1_planet"], a["person2_planet"]} & set(personal))
-               for a in flow):
+        if any(with_personal(a, planet) for a in flow):
             strengths.append(r[key])
-    if any(touches(a, "Saturn") and aspect_class(a["person1_planet"], a["person2_planet"], a["aspect"]) == "steady"
+    if any(with_personal(a, "Saturn") and aspect_class(a["person1_planet"], a["person2_planet"], a["aspect"]) == "steady"
            for a in flow):
         strengths.append(r["saturn"])
 
     for planet, key in (("Mars", "g_mars"), ("Moon", "g_moon"), ("Mercury", "g_mercury"),
                         ("Saturn", "g_saturn"), ("Venus", "g_venus"), ("Pluto", "g_pluto")):
-        if any(touches(a, planet) and ({a["person1_planet"], a["person2_planet"]} & set(personal))
-               for a in growth):
+        if any(with_personal(a, planet) for a in growth):
             growth_pts.append(r[key])
     if any(a["person1_planet"] == "Sun" and a["person2_planet"] == "Sun" for a in growth):
         growth_pts.append(r["g_sun"])

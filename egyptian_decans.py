@@ -110,6 +110,10 @@ _SOURCES = {
            "rulers": "Управители деканов: халдейский порядок (эллинистическая традиция)"},
     "zh": {"decan_names": "十度区间名称：E. A. 沃利斯·巴奇，《埃及众神》（The Gods of the Egyptians，1904年）",
            "rulers": "十度区间守护星：迦勒底序（希腊化时期传统）"},
+    "cs": {"decan_names": "Názvy dekád: E. A. Wallis Budge, Bohové Egypťanů (1904)",
+           "rulers": "Vládci dekád: chaldejské pořadí (helénistická tradice)"},
+    "hi": {"decan_names": "द्रेष्काणों के नाम: E. A. Wallis Budge, The Gods of the Egyptians (1904)",
+           "rulers": "द्रेष्काण-स्वामी: कैल्डियन क्रम (हेलेनिस्टिक परंपरा)"},
 }
 
 
@@ -133,6 +137,13 @@ _NOTES = {
     "zh": {
         "ascendant": "没有出生时间，无法确定上升十度区间，因此不纳入解读。",
         "moon": "那天月亮靠近星座交界处，它的十度区间取决于出生时间，所以我们不做猜测，暂不纳入。",
+    },    "cs": {
+        "ascendant": "Bez času narození nelze určit dekádu Ascendentu, a proto ve výkladu není.",
+        "moon": "Měsíc byl ten den blízko hranice znamení: jeho dekáda závisí na čase narození, a tak ji raději vynecháváme, než abychom hádali.",
+    },
+    "hi": {
+        "ascendant": "जन्म-समय न होने से लग्न का द्रेष्काण जाना नहीं जा सकता, इसलिए इसे शामिल नहीं किया गया।",
+        "moon": "उस दिन चंद्रमा राशि की सीमा के पास था; उसका द्रेष्काण जन्म-समय पर निर्भर करता है, इसलिए अनुमान लगाने के बजाय उसे छोड़ दिया गया है।",
     },
 }
 
@@ -155,7 +166,10 @@ def _slot_paragraph(slot: str, decan: Dict) -> str:
         t = _T[lang]
         return t["slot"].format(
             prefix=t[slot + "_prefix"], name=decan["face"], egyptian=decan["egyptian_name"],
-            sign=nl.sign(lang, decan["sign"]), position=decan["position"],
+            sign=nl.sign(lang, decan["sign"]),
+            # Hindi: ordinal word ("पहला द्रेष्काण"), not "1वाँ".
+            position=(nl.HI_ORD_DIRECT.get(int(decan["position"]), decan["position"])
+                      if lang == "hi" else decan["position"]),
             ruler=nl.planet(lang, decan["ruler"]), role=t[slot + "_role"], theme=decan["theme"])
 
     if slot == "sun":
@@ -265,7 +279,7 @@ def _build_synthesis(sun: Optional[Dict], moon: Optional[Dict], asc: Optional[Di
     )
 
 
-# ─── TR / RU / ZH ────────────────────────────────────────────────────
+# ─── TR / RU / ZH / CS / HI ────────────────────────────────────────────────────
 _T = {
     "tr": {
         "intro_one": "36 Mısır dekanı üzerine kurulu bu okumada gökyüzünde yüzler taşırsın. Doğum saati olmadan burada yalnızca biri kesindir: Güneş'teki yüz (özünde kim olduğun). Ay ve Yükselen yüzleri saate bağlıdır; bu yüzden bu okuma bilinen yüzle kalır.",
@@ -305,6 +319,34 @@ _T = {
         "one": "你以{a}的姿态行走于世。",
         "two": "你同时是{a}与{b}——两张面孔在同一个人生中相遇。",
         "three": "表面上你是{a}，私下里是{b}，初次见面时则是{c}。三张面孔，一个行者。留意它们在哪里一致、又在哪里彼此拉扯——两者都是真实的。",
+    },    # cs: decan = "dekáda" (glossary); faces are nominative titles ("Průkopník"),
+    # only after "jsi", "jako" or a colon. Gender-neutral towards the user.
+    "cs": {
+        "intro_one": "V tomto výkladu, postaveném na 36 egyptských dekádách, neseš na obloze tváře. Bez času narození je tu jistá jen jedna: tvář ve Slunci (kým jsi ve své podstatě). Tváře Měsíce a Ascendentu závisí na hodině, a tak tento výklad zůstává u tváře, která je známá.",
+        "intro_two": "V tomto výkladu, postaveném na 36 egyptských dekádách, neseš na obloze tváře: jednu ve Slunci (kým jsi ve své podstatě) a jednu v Měsíci (kým jsi uvnitř). Třetí, na Ascendentu, vyžaduje přesný čas narození, a tak tento výklad pracuje se dvěma známými tvářemi.",
+        "slot": "{prefix} {name} ({egyptian}) — {position}. dekáda znamení {sign}, vládce: {ruler}. {role} {theme}",
+        "sun_prefix": "Tvoje sluneční dekáda:", "moon_prefix": "Tvoje měsíční dekáda:", "ascendant_prefix": "Dekáda tvého Ascendentu:",
+        "sun_role": "To je tvář tvého pravého já — ta část tebe, kterou svět vidí za denního světla, role, kterou tu máš hrát.",
+        "moon_role": "To je tvář tvého vnitřního života — textura tvého citového počasí, ta část tebe, která je nejvíc tebou, když jsi o samotě.",
+        "ascendant_role": "To je tvář, kterou ukazuješ při prvním setkání — energie, kterou cítí cizí lidé, ještě než tě poznají.",
+        "intro": "V tomto výkladu, postaveném na 36 egyptských dekádách, neseš tři tváře: jednu ve Slunci (kým jsi ve své podstatě), jednu v Měsíci (kým jsi uvnitř) a jednu na Ascendentu (jak působíš navenek). Společně tvoří tvůj podpis v jednom z nejstarších způsobů, jak číst noční oblohu.",
+        "one": "Životem kráčíš jako {a}.",
+        "two": "Jsi zároveň {a} i {b} — dvě tváře, které se potkávají v jednom životě.",
+        "three": "Navenek jsi {a}, v soukromí {b} a při prvním setkání {c}. Tři tváře, jedna cesta. Všimni si, kde se shodují a kde táhnou každá jinam — obojí je upřímné.",
+    },
+    # hi: decan = "द्रेष्काण" (glossary); {position} is the ordinal word (पहला/दूसरा/तीसरा).
+    "hi": {
+        "intro_one": "36 मिस्री द्रेष्काणों पर आधारित इस रीडिंग में आकाश में आपके चेहरे हैं। जन्म-समय के बिना यहाँ केवल एक निश्चित है: सूर्य वाला चेहरा (मूल रूप से आप कौन हैं)। चंद्रमा और लग्न के चेहरे जन्म के घंटे पर निर्भर करते हैं, इसलिए यह रीडिंग उसी चेहरे के साथ रहती है जो ज्ञात है।",
+        "intro_two": "36 मिस्री द्रेष्काणों पर आधारित इस रीडिंग में आकाश में आपके चेहरे हैं: एक सूर्य में (मूल रूप से आप कौन हैं) और एक चंद्रमा में (भीतर से आप कौन हैं)। तीसरे, लग्न वाले चेहरे के लिए जन्म का सटीक समय चाहिए, इसलिए यह रीडिंग उन दो चेहरों के साथ चलती है जो ज्ञात हैं।",
+        "slot": "{prefix} {name} ({egyptian}) — {sign} राशि का {position} द्रेष्काण, स्वामी: {ruler}। {role} {theme}",
+        "sun_prefix": "आपका सूर्य द्रेष्काण:", "moon_prefix": "आपका चंद्र द्रेष्काण:", "ascendant_prefix": "आपका लग्न द्रेष्काण:",
+        "sun_role": "यह आपके मूल स्वरूप का चेहरा है — आपका वह हिस्सा जिसे दुनिया दिन के उजाले में देखती है, वह भूमिका जिसे निभाने के लिए आप यहाँ हैं।",
+        "moon_role": "यह आपके भीतरी जीवन का चेहरा है — आपके भावनात्मक मौसम की बनावट, आपका वह हिस्सा जो अकेले में सबसे ज़्यादा आप जैसा होता है।",
+        "ascendant_role": "यह वह चेहरा है जो पहली मुलाक़ात में सामने आता है — वह ऊर्जा, जिसे अनजान लोग आपको जानने से पहले ही महसूस कर लेते हैं।",
+        "intro": "36 मिस्री द्रेष्काणों पर आधारित इस रीडिंग में आपके तीन चेहरे हैं: एक सूर्य में (मूल रूप से आप कौन हैं), एक चंद्रमा में (भीतर से आप कौन हैं) और एक लग्न पर (आपकी बाहरी छवि)। साथ पढ़ने पर ये रात के आकाश को पढ़ने के सबसे पुराने तरीक़ों में से एक में आपका हस्ताक्षर बनते हैं।",
+        "one": "जीवन में आपका रूप है: {a}।",
+        "two": "आप एक साथ {a} भी हैं और {b} भी — एक ही जीवन में मिलते दो चेहरे।",
+        "three": "बाहर से आप {a} हैं, अकेले में {b}, और पहली मुलाक़ात में {c}। तीन चेहरे, एक राह। ग़ौर करें कि वे कहाँ एक सुर में हैं और कहाँ अलग-अलग दिशाओं में खींचते हैं — दोनों ही सच्चे हैं।",
     },
 }
 

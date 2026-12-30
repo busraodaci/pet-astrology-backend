@@ -154,7 +154,7 @@ POSITION_LENSES: Dict[str, Dict[str, str]] = {
         "tense": "presence",
         "voice": "The {tone_name} {seal_name} is the card the deck offered for this moment.",
         "verb_phase": "is the energy speaking now",
-        "invitation": "Sit with what arrives. The deck answers what is asked.",
+        "invitation": "Sit with what arrives and notice what it stirs in you.",
     },
 }
 
@@ -277,7 +277,7 @@ def _card(kin: int, position: str, position_meaning: str, deep: bool) -> Dict:
 SPREADS = {
     "single": {
         "label": "Quick Card",
-        "positions": [{"key": "card", "meaning": "The card for this question"}],
+        "positions": [{"key": "card", "meaning": "The card of the moment"}],
     },
     "three_card": {
         "label": "Past · Present · Future",

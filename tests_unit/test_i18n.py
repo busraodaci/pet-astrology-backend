@@ -15,7 +15,7 @@ import pytest
 from i18n import set_lang, _lang_var, parse_lang
 from astro_calculator import calculate_natal_chart
 
-LANGS = ["en", "tr", "ru", "zh"]
+LANGS = ["en", "tr", "ru", "zh", "cs", "hi"]
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # backend/
 LEAK = re.compile(r"\{[a-z_]+\}")
 

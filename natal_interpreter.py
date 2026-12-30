@@ -111,7 +111,7 @@ def chart_ruler(planets: Dict, asc_sign: str, time_known: bool = True) -> Option
     image = ns.STORY.get(lang, ns.STORY["en"])["image"].get(sign, "")
     if lang != "en":
         area = nl.house_area(lang, house) if house else None
-        house_part = nl.t(lang, "ruler_house", n=house, area=area) if (house and area) else ""
+        house_part = nl.t(lang, "ruler_house", n=nl.house_n(lang, house), area=area) if (house and area) else ""
         text = nl.t(lang, "ruler", ruler=nl.planet(lang, ruler), asc=nl.sign(lang, asc_sign),
                     asc_in=nl.sign_in(lang, asc_sign), sign=nl.sign(lang, sign),
                     sign_in=nl.sign_in(lang, sign), house_part=house_part, image=image)
@@ -189,7 +189,10 @@ def _synthesise(planet: str, sign: str, house: int,
             area = nl.house_area(lang, house, pet=pet)
         if area:
             parts.append(tpl["house_pet" if pet else "house"].format(
-                n=int(house), nth=ns.ordinal_en(int(house)), area=area,
+                n=nl.house_n(lang, house), nth=ns.ordinal_en(int(house)), area=area,
+                # cs/hi helpers: house_in "ve 4. domě" / "चौथे भाव में", n_ord "चौथे" / "4."
+                house_in=nl.house_in(lang, house) if lang != "en" else "",
+                n_ord=nl.house_ordinal(lang, house) if lang != "en" else str(int(house)),
                 room=S["room"].get(int(house), "")))
 
     if pet:
@@ -323,8 +326,11 @@ def interpret_natal(chart: Dict, points: Optional[List[str]] = None,
             "retrograde":  retrograde,
             "longitude":   data.get("longitude"),
             "dignity":     dignity,
-            "sign_text":   sign_entry,
-            "house_text":  house_entry,
+            # Pets (N1): the sign / house tables speak to a person ("you hold
+            # others' emotions"), so they are left out; the pet reading is
+            # the synthesis (pet gloss + image + what the owner may see).
+            "sign_text":   None if subject_kind == "pet" else sign_entry,
+            "house_text":  None if subject_kind == "pet" else house_entry,
             "synthesis":   _synthesise(point, sign, int(house) if house else 0,
                                        sign_entry, house_entry or {}, dignity,
                                        subject_kind=subject_kind),

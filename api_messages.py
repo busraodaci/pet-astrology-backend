@@ -1,5 +1,5 @@
 """
-User-facing API messages (`error` / `message` fields) in TR / RU / ZH.
+User-facing API messages (`error` / `message` fields) in TR / RU / ZH / CS / HI.
 
 Call sites keep the English text as the key, so English responses stay
 byte-identical:
@@ -367,6 +367,237 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         "_invalid_input_place":
             "无法读取该地点或日期，请重新选择地点。",
     },
+    # Czech: informal "ty", no wording that agrees with the user's gender.
+    "cs": {
+        "Too many attempts. Please wait a moment and try again.": "Příliš mnoho pokusů. Chvíli počkej a zkus to znovu.",
+        "Names can be at most 50 characters": "Jméno může mít nejvýše 50 znaků",
+        "Names can only contain letters, spaces, apostrophes and hyphens":
+            "Jméno smí obsahovat jen písmena, mezery, apostrofy a spojovníky",
+        "First and last name required": "Vyplň jméno a příjmení",
+        "Email already registered": "Tento e-mail je už zaregistrovaný",
+        "Verification code sent to your email": "Ověřovací kód jsme poslali na tvůj e-mail",
+        "Invalid email or code": "Neplatný e-mail nebo kód",
+        "No active code. Please request a new one.": "Žádný platný kód nemáš. Požádej o nový.",
+        "Too many wrong attempts. Please request a new code.":
+            "Příliš mnoho chybných pokusů. Požádej o nový kód.",
+        "Code expired. Please request a new one.": "Platnost kódu vypršela. Požádej o nový.",
+        "Invalid code": "Neplatný kód",
+        "If an account with that email exists, a new code was sent.":
+            "Pokud k tomuto e-mailu existuje účet, nový kód je na cestě.",
+        "Please wait {wait}s before requesting another code.":
+            "Než požádáš o další kód, počkej {wait} s.",
+        "If an account exists for that email, we sent a reset code to it.":
+            "Pokud k tomuto e-mailu existuje účet, poslali jsme na něj kód pro obnovu hesla.",
+        "Invalid or expired code. Please request a new one.":
+            "Kód je neplatný nebo prošlý. Požádej o nový.",
+        "Invalid email or password": "Neplatný e-mail nebo heslo",
+        "Please verify your email to continue. We sent you a new code.":
+            "Pro pokračování ověř svůj e-mail. Poslali jsme ti nový kód.",
+        "User not found": "Uživatel nebyl nalezen",
+        "Email already in use": "Tento e-mail se už používá",
+        "Current password is incorrect": "Současné heslo není správné",
+        "Password changed successfully": "Heslo je úspěšně změněné",
+        "Account deleted": "Účet je smazaný",
+        "Email verified": "E-mail je ověřený",
+        "First & last name": "Jméno a příjmení",
+        "Phone number": "Telefonní číslo",
+        "At least one person": "Alespoň jeden profil",
+        "Birth data complete": "Údaje o narození jsou úplné",
+        "Unknown feature: {feature}": "Neznámá funkce: {feature}",
+        "Your plan has no ad bonus.": "Tvůj plán nezahrnuje bonus za reklamu.",
+        "Bonus already claimed today.": "Dnešní bonus už je vybraný.",
+        "This reading needs a credit. Please start it again from the app.":
+            "Tento výklad potřebuje kredit. Spusť ho znovu v aplikaci.",
+        "Your reading session expired. Please open the reading again.":
+            "Relace výkladu vypršela. Otevři výklad znovu.",
+        "Feature limit reached": "Limit této funkce je vyčerpaný",
+        "Pastrology is currently free for everyone — no checkout needed.":
+            "Pastrology je teď pro všechny zdarma — nic platit nemusíš.",
+        "Payment processing is not configured. Please contact support.":
+            "Platby zatím nejsou nastavené. Obrať se prosím na podporu.",
+        "Invalid plan or plan not configured": "Plán je neplatný nebo není nastavený",
+        "Failed to create checkout session: {error}": "Platební relaci se nepodařilo vytvořit: {error}",
+        "Payment processing not configured": "Platby nejsou nastavené",
+        "No active subscription to cancel": "Žádné aktivní předplatné ke zrušení",
+        "No Stripe subscription found": "Předplatné Stripe nebylo nalezeno",
+        "Subscription will be cancelled at the end of the current billing period":
+            "Předplatné se zruší na konci aktuálního zúčtovacího období",
+        "Failed to cancel: {error}": "Zrušení se nepodařilo: {error}",
+        "No cancelled subscription to reactivate": "Žádné zrušené předplatné k obnovení",
+        "Subscription reactivated": "Předplatné je znovu aktivní",
+        "Failed to reactivate: {error}": "Obnovení se nepodařilo: {error}",
+        "RevenueCat appUserID must match internal user_id.":
+            "RevenueCat appUserID se musí shodovat s interním ID uživatele.",
+        "You have reached your monthly limit for {feature}. Upgrade to Premium for more.":
+            "Měsíční limit funkce „{feature}“ je vyčerpaný. Pro víc přejdi na Premium.",
+        "Plan impersonation is disabled.": "Testovací přepínání plánů je vypnuté.",
+        "You already have Premium.": "Premium už máš.",
+        "Test plan set to {plan}": "Testovací plán: {plan}",
+        "natal must include planets/ascendant data": "Natální horoskop musí obsahovat údaje o planetách nebo Ascendentu",
+        "Unknown spread: {spread}": "Neznámé rozložení karet: {spread}",
+        "To change your email address, use “Change email”: we'll send a confirmation code to the new address.":
+            "Pro změnu e-mailové adresy použij „Změnit e-mail“: na novou adresu pošleme potvrzovací kód.",
+        "We sent a confirmation code to your new email address.":
+            "Na tvou novou e-mailovou adresu jsme poslali potvrzovací kód.",
+        "Your email address has been updated.": "Tvoje e-mailová adresa je aktualizovaná.",
+        "That's already your email address.": "Tohle už je tvoje e-mailová adresa.",
+        "No email change is pending. Please start again.": "Žádná změna e-mailu nečeká na potvrzení. Začni prosím znovu.",
+        "This email is already verified. Please sign in.": "Tento e-mail je už ověřený. Přihlas se.",
+        "Please enter your password to delete your account.": "Pro smazání účtu zadej své heslo.",
+        "Some of the details you entered aren't valid. Please check them and try again.":
+            "Některé zadané údaje nejsou platné. Zkontroluj je a zkus to znovu.",
+        "Person not found": "Profil nebyl nalezen",
+        "Name is required": "Vyplň jméno",
+        "Name cannot be empty": "Jméno nesmí být prázdné",
+        "Person {name} deleted": "Profil „{name}“ je smazaný",
+        "Your {plan} plan allows only {limit} character. Upgrade to add more.":
+            "Limit uložených profilů v plánu {plan}: {limit}. Pro přidání dalších přejdi na vyšší plán.",
+        "Your {plan} plan allows only {limit} characters. Upgrade to add more.":
+            "Limit uložených profilů v plánu {plan}: {limit}. Pro přidání dalších přejdi na vyšší plán.",
+        "This reading was unlocked for a different chart. Please start a new reading for this one.":
+            "Tento výklad je odemčený pro jiný horoskop. Pro tenhle horoskop spusť nový výklad.",
+        "Please try again later.": "Zkus to prosím později.",
+        "Something went wrong. Please try again.": "Něco se pokazilo. Zkus to prosím znovu.",
+        "_generic": "Při přípravě tohoto výkladu se něco pokazilo. Zkus to prosím znovu.",
+        "_invalid_input": "Zadané údaje se nepodařilo načíst. Zkontroluj údaje o narození a zkus to znovu.",
+        # platform (device-only data, minimal account, R2-01)
+        "First name required":
+            "Vyplň křestní jméno",
+        "First name":
+            "Křestní jméno",
+        "Your email is verified. For your security, please set a new password with “Forgot password”.":
+            "Tvůj e-mail je ověřený. Kvůli bezpečnosti si nastav nové heslo přes „Zapomenuté heslo“.",
+        "If you subscribed through the App Store, cancel the subscription in Settings → your name → Subscriptions. Deleting your account does not cancel it.":
+            "Pokud máš předplatné přes App Store, zruš ho v Nastavení → tvoje jméno → Předplatné. Smazáním účtu se předplatné nezruší.",
+        "Your saved profiles were removed from our server. They stay on this phone.":
+            "Tvoje uložené profily jsme smazali z našeho serveru. V tomto telefonu zůstávají.",
+        "Please sign in again.":
+            "Přihlas se prosím znovu.",
+        "We couldn't find that. Please go back and try again.":
+            "Tohle se nám nepodařilo najít. Vrať se zpět a zkus to znovu.",
+        "Some of the birth details aren't valid. Please check the date, time and place.":
+            "Některé údaje o narození nejsou platné. Zkontroluj datum, čas a místo.",
+        "_invalid_input_generic":
+            "Zadané údaje se nepodařilo načíst. Zkontroluj je a zkus to znovu.",
+        "_invalid_input_place":
+            "Toto místo nebo datum se nepodařilo načíst. Vyber místo znovu.",
+    },
+    # Hindi: polite "आप", phrased so that no verb agrees with the user's gender.
+    "hi": {
+        "Too many attempts. Please wait a moment and try again.":
+            "बहुत ज़्यादा प्रयास हो गए। कृपया थोड़ी देर रुककर फिर से कोशिश करें।",
+        "Names can be at most 50 characters": "नाम में ज़्यादा से ज़्यादा 50 अक्षर हो सकते हैं",
+        "Names can only contain letters, spaces, apostrophes and hyphens":
+            "नाम में सिर्फ़ अक्षर, स्पेस, अपॉस्ट्रॉफ़ी और हाइफ़न हो सकते हैं",
+        "First and last name required": "पहला नाम और उपनाम ज़रूरी है",
+        "Email already registered": "यह ईमेल पहले से पंजीकृत है",
+        "Verification code sent to your email": "सत्यापन कोड आपके ईमेल पर भेज दिया गया है",
+        "Invalid email or code": "ईमेल या कोड अमान्य है",
+        "No active code. Please request a new one.": "कोई सक्रिय कोड नहीं है। कृपया नया कोड मँगवाएँ।",
+        "Too many wrong attempts. Please request a new code.":
+            "बहुत ज़्यादा गलत प्रयास हो गए। कृपया नया कोड मँगवाएँ।",
+        "Code expired. Please request a new one.": "कोड की समय-सीमा खत्म हो गई है। कृपया नया कोड मँगवाएँ।",
+        "Invalid code": "कोड अमान्य है",
+        "If an account with that email exists, a new code was sent.":
+            "अगर इस ईमेल से कोई खाता है, तो उस पर नया कोड भेज दिया गया है।",
+        "Please wait {wait}s before requesting another code.":
+            "नया कोड मँगवाने से पहले कृपया {wait} सेकंड रुकें।",
+        "If an account exists for that email, we sent a reset code to it.":
+            "अगर इस ईमेल से कोई खाता है, तो हमने उस पर पासवर्ड रीसेट कोड भेज दिया है।",
+        "Invalid or expired code. Please request a new one.":
+            "कोड अमान्य है या उसकी समय-सीमा खत्म हो गई है। कृपया नया कोड मँगवाएँ।",
+        "Invalid email or password": "ईमेल या पासवर्ड गलत है",
+        "Please verify your email to continue. We sent you a new code.":
+            "आगे बढ़ने के लिए कृपया अपना ईमेल सत्यापित करें। हमने आपको नया कोड भेजा है।",
+        "User not found": "उपयोगकर्ता नहीं मिला",
+        "Email already in use": "यह ईमेल पहले से इस्तेमाल में है",
+        "Current password is incorrect": "मौजूदा पासवर्ड गलत है",
+        "Password changed successfully": "पासवर्ड सफलतापूर्वक बदल दिया गया",
+        "Account deleted": "खाता हटा दिया गया",
+        "Email verified": "ईमेल सत्यापित हो गया",
+        "First & last name": "पहला नाम और उपनाम",
+        "Phone number": "फ़ोन नंबर",
+        "At least one person": "कम से कम एक प्रोफ़ाइल",
+        "Birth data complete": "जन्म की जानकारी पूरी है",
+        "Unknown feature: {feature}": "अज्ञात फ़ीचर: {feature}",
+        "Your plan has no ad bonus.": "आपके प्लान में विज्ञापन बोनस शामिल नहीं है।",
+        "Bonus already claimed today.": "आज का बोनस पहले ही लिया जा चुका है।",
+        "This reading needs a credit. Please start it again from the app.":
+            "इस रीडिंग के लिए एक क्रेडिट चाहिए। कृपया इसे ऐप से फिर से शुरू करें।",
+        "Your reading session expired. Please open the reading again.":
+            "रीडिंग सत्र की समय-सीमा खत्म हो गई। कृपया रीडिंग फिर से खोलें।",
+        "Feature limit reached": "इस फ़ीचर की सीमा पूरी हो गई है",
+        "Pastrology is currently free for everyone — no checkout needed.":
+            "Pastrology अभी सभी के लिए मुफ़्त है — कोई भुगतान ज़रूरी नहीं।",
+        "Payment processing is not configured. Please contact support.":
+            "भुगतान व्यवस्था अभी सेट नहीं है। कृपया सहायता टीम से संपर्क करें।",
+        "Invalid plan or plan not configured": "प्लान अमान्य है या सेट नहीं है",
+        "Failed to create checkout session: {error}": "भुगतान सत्र नहीं बनाया जा सका: {error}",
+        "Payment processing not configured": "भुगतान व्यवस्था सेट नहीं है",
+        "No active subscription to cancel": "रद्द करने के लिए कोई सक्रिय सब्सक्रिप्शन नहीं है",
+        "No Stripe subscription found": "कोई Stripe सब्सक्रिप्शन नहीं मिला",
+        "Subscription will be cancelled at the end of the current billing period":
+            "सब्सक्रिप्शन मौजूदा बिलिंग अवधि के अंत में रद्द हो जाएगा",
+        "Failed to cancel: {error}": "रद्द नहीं किया जा सका: {error}",
+        "No cancelled subscription to reactivate": "फिर से सक्रिय करने के लिए कोई रद्द किया गया सब्सक्रिप्शन नहीं है",
+        "Subscription reactivated": "सब्सक्रिप्शन फिर से सक्रिय हो गया",
+        "Failed to reactivate: {error}": "फिर से सक्रिय नहीं किया जा सका: {error}",
+        "RevenueCat appUserID must match internal user_id.":
+            "RevenueCat appUserID आंतरिक उपयोगकर्ता ID से मेल खाना चाहिए।",
+        "You have reached your monthly limit for {feature}. Upgrade to Premium for more.":
+            "“{feature}” की इस महीने की सीमा पूरी हो गई है। और ज़्यादा के लिए Premium लें।",
+        "Plan impersonation is disabled.": "टेस्ट के लिए प्लान बदलना बंद है।",
+        "You already have Premium.": "आपके पास पहले से Premium है।",
+        "Test plan set to {plan}": "टेस्ट प्लान: {plan}",
+        "natal must include planets/ascendant data": "जन्म कुंडली में ग्रहों या लग्न का डेटा होना चाहिए",
+        "Unknown spread: {spread}": "अज्ञात कार्ड लेआउट: {spread}",
+        "To change your email address, use “Change email”: we'll send a confirmation code to the new address.":
+            "अपना ईमेल पता बदलने के लिए “ईमेल बदलें” का इस्तेमाल करें: हम नए पते पर एक पुष्टि कोड भेजेंगे।",
+        "We sent a confirmation code to your new email address.": "हमने आपके नए ईमेल पते पर पुष्टि कोड भेजा है।",
+        "Your email address has been updated.": "आपका ईमेल पता अपडेट हो गया है।",
+        "That's already your email address.": "यह पहले से आपका ईमेल पता है।",
+        "No email change is pending. Please start again.":
+            "ईमेल बदलने का कोई अनुरोध लंबित नहीं है। कृपया फिर से शुरू करें।",
+        "This email is already verified. Please sign in.": "यह ईमेल पहले से सत्यापित है। कृपया साइन इन करें।",
+        "Please enter your password to delete your account.": "खाता हटाने के लिए कृपया अपना पासवर्ड दर्ज करें।",
+        "Some of the details you entered aren't valid. Please check them and try again.":
+            "दर्ज की गई कुछ जानकारी मान्य नहीं है। कृपया उसे जाँचें और फिर से कोशिश करें।",
+        "Person not found": "प्रोफ़ाइल नहीं मिली",
+        "Name is required": "नाम ज़रूरी है",
+        "Name cannot be empty": "नाम खाली नहीं हो सकता",
+        "Person {name} deleted": "प्रोफ़ाइल “{name}” हटा दी गई",
+        "Your {plan} plan allows only {limit} character. Upgrade to add more.":
+            "{plan} प्लान में सिर्फ़ {limit} प्रोफ़ाइल सेव की जा सकती है। और जोड़ने के लिए प्लान अपग्रेड करें।",
+        "Your {plan} plan allows only {limit} characters. Upgrade to add more.":
+            "{plan} प्लान में सिर्फ़ {limit} प्रोफ़ाइल सेव की जा सकती हैं। और जोड़ने के लिए प्लान अपग्रेड करें।",
+        "This reading was unlocked for a different chart. Please start a new reading for this one.":
+            "यह रीडिंग किसी दूसरी कुंडली के लिए अनलॉक की गई थी। इस कुंडली के लिए कृपया नई रीडिंग शुरू करें।",
+        "Please try again later.": "कृपया बाद में फिर से कोशिश करें।",
+        "Something went wrong. Please try again.": "कुछ गड़बड़ हो गई। कृपया फिर से कोशिश करें।",
+        "_generic": "यह रीडिंग तैयार करते समय कुछ गड़बड़ हो गई। कृपया फिर से कोशिश करें।",
+        "_invalid_input": "दर्ज की गई जानकारी पढ़ी नहीं जा सकी। कृपया जन्म की जानकारी जाँचें और फिर से कोशिश करें।",
+        # platform (device-only data, minimal account, R2-01)
+        "First name required":
+            "पहला नाम ज़रूरी है",
+        "First name":
+            "पहला नाम",
+        "Your email is verified. For your security, please set a new password with “Forgot password”.":
+            "आपका ईमेल सत्यापित है। अपनी सुरक्षा के लिए कृपया “पासवर्ड भूल गए?” से नया पासवर्ड सेट करें।",
+        "If you subscribed through the App Store, cancel the subscription in Settings → your name → Subscriptions. Deleting your account does not cancel it.":
+            "अगर सब्सक्रिप्शन App Store से लिया गया है, तो उसे सेटिंग्ज़ → आपका नाम → सब्सक्रिप्शन में जाकर रद्द करें। खाता हटाने से सब्सक्रिप्शन रद्द नहीं होता।",
+        "Your saved profiles were removed from our server. They stay on this phone.":
+            "आपकी सेव की गई प्रोफ़ाइलें हमारे सर्वर से हटा दी गई हैं। इस फ़ोन पर वे बनी रहेंगी।",
+        "Please sign in again.":
+            "कृपया फिर से साइन इन करें।",
+        "We couldn't find that. Please go back and try again.":
+            "हमें यह नहीं मिला। कृपया वापस जाकर फिर से कोशिश करें।",
+        "Some of the birth details aren't valid. Please check the date, time and place.":
+            "जन्म की कुछ जानकारी मान्य नहीं है। कृपया तारीख, समय और जगह जाँचें।",
+        "_invalid_input_generic":
+            "दर्ज की गई जानकारी पढ़ी नहीं जा सकी। कृपया उसे जाँचें और फिर से कोशिश करें।",
+        "_invalid_input_place":
+            "यह जगह या तारीख पढ़ी नहीं जा सकी। कृपया जगह फिर से चुनें।",
+    },
 }
 
 
@@ -406,6 +637,28 @@ _PLAN_FEATURES = {
         "Download readings as PDF": "解读可下载为PDF",
         "Oracle reading journal": "神谕解读日志",
     },
+    "cs": {
+        "2 readings per day": "2 výklady denně",
+        "10 readings per day": "10 výkladů denně",
+        "+1 reading by watching a short ad": "+1 výklad za zhlédnutí krátké reklamy",
+        "1 free Oracle card every day": "1 karta Orákula zdarma každý den",
+        "A daily card for you and your pets": "Denní karta pro tebe a tvé mazlíčky",
+        "Unlimited readings": "Neomezené výklady",
+        "No ads": "Bez reklam",
+        "Download readings as PDF": "Stažení výkladů jako PDF",
+        "Oracle reading journal": "Deník výkladů Orákula",
+    },
+    "hi": {
+        "2 readings per day": "रोज़ 2 रीडिंग",
+        "10 readings per day": "रोज़ 10 रीडिंग",
+        "+1 reading by watching a short ad": "छोटा विज्ञापन देखकर +1 रीडिंग",
+        "1 free Oracle card every day": "हर दिन 1 मुफ़्त दैववाणी कार्ड",
+        "A daily card for you and your pets": "आपके और आपके पालतू जानवरों के लिए रोज़ एक कार्ड",
+        "Unlimited readings": "असीमित रीडिंग",
+        "No ads": "कोई विज्ञापन नहीं",
+        "Download readings as PDF": "रीडिंग PDF में डाउनलोड करें",
+        "Oracle reading journal": "दैववाणी रीडिंग जर्नल",
+    },
 }
 for _lang, _texts in _PLAN_FEATURES.items():
     for _en, _tr in _texts.items():
@@ -437,7 +690,8 @@ def error_text(exc: Exception, lang: Optional[str] = None, context: str = "birth
     if raw.startswith("Unknown spread: "):
         if lang == "en":
             return raw
-        return table["Unknown spread: {spread}"].format(spread=raw[len("Unknown spread: "):])
+        return table.get("Unknown spread: {spread}", "Unknown spread: {spread}").format(
+            spread=raw[len("Unknown spread: "):])
     # `context` picks the wording of the bad-input sentence: 'birth' (birth
     # details), 'place' (place / date lookup) or 'generic' (anything else).
     if isinstance(exc, (ValueError, TypeError, KeyError)):
@@ -445,7 +699,8 @@ def error_text(exc: Exception, lang: Optional[str] = None, context: str = "birth
             context, "_invalid_input_generic")
     else:
         key = "_generic"
-    return _EN_FALLBACK[key] if lang == "en" else table[key]
+    # A language without a table (or a missing key) falls back to English.
+    return _EN_FALLBACK[key] if lang == "en" else table.get(key, _EN_FALLBACK[key])
 
 
 def is_input_error(exc: Exception) -> bool:

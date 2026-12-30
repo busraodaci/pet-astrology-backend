@@ -1,0 +1,75 @@
+{
+ "single": {
+  "label": "Rychlá karta",
+  "positions": [
+   {
+    "meaning": "Karta okamžiku"
+   }
+  ]
+ },
+ "three_card": {
+  "label": "Minulost · Přítomnost · Budoucnost",
+  "positions": [
+   {
+    "meaning": "To, od čeho odcházíš"
+   },
+   {
+    "meaning": "Kde právě stojíš"
+   },
+   {
+    "meaning": "Co se vynořuje"
+   }
+  ]
+ },
+ "deep": {
+  "label": "Hluboký výklad",
+  "positions": [
+   {
+    "meaning": "Srdce otázky"
+   },
+   {
+    "meaning": "Co se rodí"
+   },
+   {
+    "meaning": "Co se učíš"
+   },
+   {
+    "meaning": "Co odchází"
+   },
+   {
+    "meaning": "Co se dává"
+   }
+  ]
+ },
+ "compass": {
+  "label": "Čtyři směry",
+  "positions": [
+   {
+    "meaning": "Zasvěcení — co se rodí"
+   },
+   {
+    "meaning": "Zjemnění — co se učíš"
+   },
+   {
+    "meaning": "Proměna — co odchází"
+   },
+   {
+    "meaning": "Obětování — co se dává"
+   }
+  ]
+ },
+ "mirror": {
+  "label": "Zrcadlo — Já · Protějšek · Pouto",
+  "positions": [
+   {
+    "meaning": "Energie, kterou přinášíš"
+   },
+   {
+    "meaning": "Energie, která se s tebou setkává"
+   },
+   {
+    "meaning": "Pole mezi vámi"
+   }
+  ]
+ }
+}

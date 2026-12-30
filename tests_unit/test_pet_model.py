@@ -85,7 +85,7 @@ def test_same_input_same_answer():
     assert a["synastry"] == b["synastry"]
 
 
-@pytest.mark.parametrize("lang", ["tr", "ru", "zh"])
+@pytest.mark.parametrize("lang", ["tr", "ru", "zh", "cs", "hi"])
 def test_score_and_structure_identical_in_every_language(lang):
     en, other = _full("en")["synastry"], _full(lang)["synastry"]
     assert other["compatibility_score"] == en["compatibility_score"]

@@ -1,0 +1,585 @@
+{
+ "Mixed Breed Dog": {
+  "description": "Jedinečné kombinace s nejrůznějšími povahami — často báječně přizpůsobiví",
+  "traits": [
+   "jedinečný",
+   "přizpůsobivý",
+   "odolný",
+   "věrný",
+   "překvapivý",
+   "otužilý"
+  ]
+ },
+ "Street Dog / Stray": {
+  "description": "Přeživší narození na ulici, s divokou moudrostí — věrní, jakmile si získáš jejich důvěru",
+  "traits": [
+   "přeživší",
+   "opatrný",
+   "věrný, když přilne",
+   "nezávislý",
+   "ostřílený ulicí",
+   "odolný"
+  ]
+ },
+ "Chihuahua": {
+  "description": "Malý, ale statečný — věrný, drzý a vášnivě oddaný svému člověku",
+  "traits": [
+   "odvážný",
+   "věrný",
+   "drzý",
+   "ostražitý",
+   "oddaný",
+   "bojovný"
+  ]
+ },
+ "French Bulldog": {
+  "description": "Hraví, přizpůsobiví a mazliví společníci s velkou osobností",
+  "traits": [
+   "hravý",
+   "přizpůsobivý",
+   "mazlivý",
+   "okouzlující",
+   "pohodový",
+   "komický"
+  ]
+ },
+ "Pomeranian": {
+  "description": "Nadýchaní, temperamentní a sebevědomí malí lvi",
+  "traits": [
+   "odvážný",
+   "temperamentní",
+   "inteligentní",
+   "ostražitý",
+   "sebejistý",
+   "extrovertní"
+  ]
+ },
+ "Yorkshire Terrier": {
+  "description": "Elegantní, bojovní a na svou velikost překvapivě stateční",
+  "traits": [
+   "bojovný",
+   "statečný",
+   "elegantní",
+   "temperamentní",
+   "mazlivý",
+   "teriérská houževnatost"
+  ]
+ },
+ "Shih Tzu": {
+  "description": "Mazliví, otevření a jako stvoření k rozmazlování",
+  "traits": [
+   "mazlivý",
+   "otevřený",
+   "jemný",
+   "hravý",
+   "důvěřivý",
+   "věrný"
+  ]
+ },
+ "Dachshund": {
+  "description": "Zvídaví, stateční a překvapivě tvrdohlaví malí honiči",
+  "traits": [
+   "zvídavý",
+   "statečný",
+   "tvrdohlavý",
+   "chytrý",
+   "oddaný",
+   "odvážný"
+  ]
+ },
+ "Pug": {
+  "description": "Okouzlující, uličničtí a láskyplní klauni",
+  "traits": [
+   "okouzlující",
+   "uličnický",
+   "láskyplný",
+   "společenský",
+   "hravý",
+   "vyrovnaný"
+  ]
+ },
+ "Beagle": {
+  "description": "Přátelští, zvídaví objevitelé, které vede nos",
+  "traits": [
+   "přátelský",
+   "zvídavý",
+   "veselý",
+   "odhodlaný",
+   "jemný",
+   "smečkový"
+  ]
+ },
+ "Cocker Spaniel": {
+  "description": "Šťastní, jemní rodinní psi, kteří se rádi zavděčí",
+  "traits": [
+   "šťastný",
+   "jemný",
+   "rád se zavděčí",
+   "důvěřivý",
+   "hravý",
+   "citlivý"
+  ]
+ },
+ "Border Collie": {
+  "description": "Brilantní, energičtí pasáci, kteří milují práci",
+  "traits": [
+   "brilantní",
+   "energický",
+   "intenzivní",
+   "věrný",
+   "miluje práci",
+   "vnímavý"
+  ]
+ },
+ "Australian Shepherd": {
+  "description": "Chytří, pracovití a bujaří pasáci",
+  "traits": [
+   "chytrý",
+   "bujarý",
+   "pracovitý",
+   "věrný",
+   "ochranitelský",
+   "atletický"
+  ]
+ },
+ "Bulldog (English)": {
+  "description": "Klidní, stateční a přátelští gaučoví povaleči",
+  "traits": [
+   "klidný",
+   "statečný",
+   "přátelský",
+   "důstojný",
+   "tvrdohlavý",
+   "věrný"
+  ]
+ },
+ "Boxer": {
+  "description": "Zábavu milující, věrní atleti, navždy trochu štěňata",
+  "traits": [
+   "miluje zábavu",
+   "věrný",
+   "hravý",
+   "trpělivý",
+   "ochranitelský",
+   "energický"
+  ]
+ },
+ "Golden Retriever": {
+  "description": "Přátelští, spolehliví a oddaní rodinní společníci",
+  "traits": [
+   "přátelský",
+   "spolehlivý",
+   "oddaný",
+   "inteligentní",
+   "rád se zavděčí",
+   "jemný"
+  ]
+ },
+ "Labrador Retriever": {
+  "description": "Otevření, aktivní a přátelští všestranní rodinní psi",
+  "traits": [
+   "otevřený",
+   "aktivní",
+   "přátelský",
+   "důvěřivý",
+   "jemný",
+   "atletický"
+  ]
+ },
+ "German Shepherd": {
+  "description": "Věrní, sebejistí a stateční pracovní psi",
+  "traits": [
+   "věrný",
+   "sebejistý",
+   "statečný",
+   "chytrý",
+   "ochranitelský",
+   "všestranný"
+  ]
+ },
+ "Rottweiler": {
+  "description": "Věrní, sebejistí a silní strážci s jemnou stránkou",
+  "traits": [
+   "věrný",
+   "sebejistý",
+   "silný",
+   "klidný",
+   "ochranitelský",
+   "oddaný"
+  ]
+ },
+ "Doberman Pinscher": {
+  "description": "Věrní, nebojácní a elegantní atletičtí společníci",
+  "traits": [
+   "věrný",
+   "nebojácný",
+   "elegantní",
+   "ostražitý",
+   "inteligentní",
+   "atletický"
+  ]
+ },
+ "Great Dane": {
+  "description": "Jemní obři — přátelští, spolehliví a trpěliví",
+  "traits": [
+   "jemný",
+   "přátelský",
+   "spolehlivý",
+   "trpělivý",
+   "středně energický",
+   "sladký"
+  ]
+ },
+ "Siberian Husky": {
+  "description": "Otevření, uličničtí dobrodruzi se svobodným duchem",
+  "traits": [
+   "otevřený",
+   "uličnický",
+   "svobodomyslný",
+   "přátelský",
+   "dobrodružný",
+   "smečkový"
+  ]
+ },
+ "Alaskan Malamute": {
+  "description": "Silní, nezávislí a věrní pracanti ze smečky",
+  "traits": [
+   "silný",
+   "nezávislý",
+   "věrný",
+   "důstojný",
+   "pracovitý",
+   "smečkový"
+  ]
+ },
+ "Bernese Mountain Dog": {
+  "description": "Dobráčtí, klidní a silní rodinní psi",
+  "traits": [
+   "dobrácký",
+   "klidný",
+   "silný",
+   "mazlivý",
+   "věrný",
+   "všestranný"
+  ]
+ },
+ "Saint Bernard": {
+  "description": "Jemní obři, známí trpělivostí a bdělou péčí",
+  "traits": [
+   "jemný",
+   "trpělivý",
+   "bdělý",
+   "přátelský",
+   "klidný",
+   "věrný"
+  ]
+ },
+ "Standard Poodle": {
+  "description": "Inteligentní, aktivní a elegantní atleti",
+  "traits": [
+   "inteligentní",
+   "aktivní",
+   "elegantní",
+   "hrdý",
+   "atletický",
+   "rád se zavděčí"
+  ]
+ },
+ "Jack Russell Terrier": {
+  "description": "Nebojácní, energičtí a chytří malí lovci",
+  "traits": [
+   "nebojácný",
+   "energický",
+   "chytrý",
+   "atletický",
+   "odvážný",
+   "teriérská houževnatost"
+  ]
+ },
+ "Bull Terrier": {
+  "description": "Hraví, okouzlující a uličničtí klauni",
+  "traits": [
+   "hravý",
+   "okouzlující",
+   "uličnický",
+   "statečný",
+   "sladký",
+   "aktivní"
+  ]
+ },
+ "Scottish Terrier": {
+  "description": "Nezávislí, sebejistí a důstojní malí bojovníci",
+  "traits": [
+   "nezávislý",
+   "sebejistý",
+   "důstojný",
+   "temperamentní",
+   "věrný",
+   "ostražitý"
+  ]
+ },
+ "West Highland White Terrier": {
+  "description": "Přátelští, sebejistí a zábavní malí společníci",
+  "traits": [
+   "přátelský",
+   "sebejistý",
+   "zábavný",
+   "ostražitý",
+   "otužilý",
+   "veselý"
+  ]
+ },
+ "Akita": {
+  "description": "Důstojní, stateční a hluboce věrní strážci",
+  "traits": [
+   "důstojný",
+   "statečný",
+   "věrný",
+   "nezávislý",
+   "silný",
+   "tichý"
+  ]
+ },
+ "Shiba Inu": {
+  "description": "Ostražití, aktivní a nezávislí duchové, trochu jako kočka",
+  "traits": [
+   "ostražitý",
+   "aktivní",
+   "nezávislý",
+   "odvážný",
+   "temperamentní",
+   "jako kočka"
+  ]
+ },
+ "Corgi (Pembroke Welsh)": {
+  "description": "Chytří, ostražití a mazliví pasáčtí drobečkové",
+  "traits": [
+   "chytrý",
+   "ostražitý",
+   "mazlivý",
+   "odvážný",
+   "atletický",
+   "pasácký instinkt"
+  ]
+ },
+ "Cavalier King Charles Spaniel": {
+  "description": "Jemní, půvabní a mazliví psi na klín",
+  "traits": [
+   "jemný",
+   "půvabný",
+   "mazlivý",
+   "společenský",
+   "přizpůsobivý",
+   "sladký"
+  ]
+ },
+ "Miniature Schnauzer": {
+  "description": "Přátelští, chytří a poslušní společníci",
+  "traits": [
+   "přátelský",
+   "chytrý",
+   "poslušný",
+   "ostražitý",
+   "temperamentní",
+   "přizpůsobivý"
+  ]
+ },
+ "Dalmatian": {
+  "description": "Atletický, otevřený a proslulý svými skvrnami — společenský běžec, který miluje rušné dny se svými lidmi",
+  "traits": [
+   "atletický",
+   "energický",
+   "přátelský",
+   "hravý",
+   "věrný",
+   "společenský"
+  ]
+ },
+ "Kangal (Anatolian Shepherd)": {
+  "description": "Klidný, bdělý strážce stád z Anatolie — nezávislý, oddaný své rodině a pevný i pod tlakem",
+  "traits": [
+   "ochranitelský",
+   "bdělý",
+   "klidný",
+   "věrný",
+   "nezávislý",
+   "důstojný"
+  ]
+ },
+ "Maltese": {
+  "description": "Jemný, veselý malý společník s hedvábně bílou srstí a velkou touhou být ti nablízku",
+  "traits": [
+   "jemný",
+   "hravý",
+   "mazlivý",
+   "veselý",
+   "okouzlující",
+   "oddaný"
+  ]
+ },
+ "Cane Corso": {
+  "description": "Sebejistý, klidný italský strážce — k rodině mazlivý, k cizím tiše ostražitý",
+  "traits": [
+   "sebejistý",
+   "ochranitelský",
+   "věrný",
+   "klidný",
+   "inteligentní",
+   "silný"
+  ]
+ },
+ "Bichon Frise": {
+  "description": "Veselý, nadýchaný a společenský — rozjařený společník, který každého vítá jako přítele",
+  "traits": [
+   "veselý",
+   "rozjařený",
+   "hravý",
+   "mazlivý",
+   "jemný",
+   "společenský"
+  ]
+ },
+ "Toy / Miniature Poodle": {
+  "description": "Bystrý, živý a učenlivý — malý pudl s velkou láskou ke hrám a k lidem",
+  "traits": [
+   "inteligentní",
+   "aktivní",
+   "hravý",
+   "rád se zavděčí",
+   "ostražitý",
+   "elegantní"
+  ]
+ },
+ "Belgian Malinois": {
+  "description": "Intenzivní, rychlý a oddaný pracovní pes, který miluje úkoly a každodenní společné cvičení",
+  "traits": [
+   "intenzivní",
+   "atletický",
+   "věrný",
+   "vnímavý",
+   "pracovitý",
+   "ostražitý"
+  ]
+ },
+ "Shetland Sheepdog": {
+  "description": "Citlivý, bystrý pasácký společník — k rodině jemný, k cizím trochu zdrženlivý",
+  "traits": [
+   "citlivý",
+   "inteligentní",
+   "jemný",
+   "věrný",
+   "ostražitý",
+   "vnímavý"
+  ]
+ },
+ "Vizsla": {
+  "description": "Mazlivý, atletický maďarský ohař — blízký společník, který stejně rád běhá jako se mazlí",
+  "traits": [
+   "mazlivý",
+   "atletický",
+   "energický",
+   "jemný",
+   "věrný",
+   "citlivý"
+  ]
+ },
+ "Weimaraner": {
+  "description": "Půvabný, energický lovecký společník, který chce být u všeho, co rodina dělá",
+  "traits": [
+   "energický",
+   "atletický",
+   "věrný",
+   "inteligentní",
+   "půvabný",
+   "ostražitý"
+  ]
+ },
+ "Samoyed": {
+  "description": "Usměvavý, přátelský arktický špic — společenský, upovídaný a nejšťastnější v rušné rodině",
+  "traits": [
+   "přátelský",
+   "hravý",
+   "společenský",
+   "veselý",
+   "upovídaný",
+   "jemný"
+  ]
+ },
+ "Basset Hound": {
+  "description": "Pohodový, jemný honič s proslulým nosem a uvolněnou, přátelskou povahou",
+  "traits": [
+   "pohodový",
+   "jemný",
+   "přátelský",
+   "trpělivý",
+   "tvrdohlavý",
+   "věrný"
+  ]
+ },
+ "Newfoundland": {
+  "description": "Dobrosrdečný, trpělivý jemný obr, který miluje vodu a rodinný život",
+  "traits": [
+   "sladký",
+   "jemný",
+   "trpělivý",
+   "oddaný",
+   "klidný",
+   "miluje vodu"
+  ]
+ },
+ "Papillon": {
+  "description": "Bystrý malý atlet s motýlíma ušima — zvídavý, učenlivý a plný legrace",
+  "traits": [
+   "inteligentní",
+   "hravý",
+   "ostražitý",
+   "přátelský",
+   "zvídavý",
+   "aktivní"
+  ]
+ },
+ "Indian Spitz": {
+  "description": "Veselý, ostražitý malý hlídač z Indie — přítulný k rodině, rychle se učí a vždy je připravený přátelsky ohlásit návštěvu",
+  "traits": [
+   "veselý",
+   "ostražitý",
+   "přítulný",
+   "hravý",
+   "věrný",
+   "bystrý"
+  ]
+ },
+ "Indian Pariah Dog (Indie)": {
+  "description": "Prastarý původní pes Indie — chytrý, ostražitý a hluboce věrný, jakmile si získáš jeho důvěru; má v sobě klidnou samostatnost",
+  "traits": [
+   "inteligentní",
+   "ostražitý",
+   "věrný",
+   "nezávislý",
+   "odolný",
+   "klidný"
+  ]
+ },
+ "Rajapalayam": {
+  "description": "Elegantní bílý strážný chrt z Tamilnádu — oddaný své rodině, k cizím zdrženlivý a nejšťastnější, když má kde běhat",
+  "traits": [
+   "věrný",
+   "ochranitelský",
+   "důstojný",
+   "atletický",
+   "zdrženlivý",
+   "bdělý"
+  ]
+ },
+ "Mudhol Hound": {
+  "description": "Štíhlý, rychlý chrt z Dekánské plošiny — doma jemný a důstojný, tiše nezávislý a stvořený k běhu",
+  "traits": [
+   "rychlý",
+   "elegantní",
+   "jemný",
+   "důstojný",
+   "nezávislý",
+   "atletický"
+  ]
+ }
+}

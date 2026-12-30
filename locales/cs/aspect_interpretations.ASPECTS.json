@@ -1,0 +1,801 @@
+{
+ "Moon|Conjunction|Sun": {
+  "title": "Slunce v konjunkci s Měsícem",
+  "meaning": "Identita a vnitřní život splývají v jedno. Vědomé já a citové já mluví jedním hlasem — co říkáš, to i cítíš. Narození kolem novoluní ti dává do vínku energii semínka, energii začátku.",
+  "keywords": [
+   "sjednocené já",
+   "dítě novoluní"
+  ]
+ },
+ "Moon|Sextile|Sun": {
+  "title": "Slunce v sextilu s Měsícem",
+  "meaning": "Vědomá vůle a citový život spolu snadno spolupracují. Umíš jednat podle toho, co cítíš, a cítit skrze to, co děláš — bez velkého tření.",
+  "keywords": [
+   "celistvost",
+   "souhra"
+  ]
+ },
+ "Moon|Square|Sun": {
+  "title": "Slunce v kvadratuře s Měsícem",
+  "meaning": "Tvé Slunce (kdo jsi) a tvůj Měsíc (co potřebuješ) se setkávají v pravém úhlu. To, co chceš, a to, co potřebuješ, si často kladou odlišné otázky, a tak ti rozhodování chvíli trvá. Dar: já, které zná obě strany. Růst: vyslechnout oba hlasy, než se rozhodneš.",
+  "keywords": [
+   "dva vnitřní hlasy",
+   "růst skrze naslouchání"
+  ]
+ },
+ "Moon|Trine|Sun": {
+  "title": "Slunce v trigonu s Měsícem",
+  "meaning": "Vědomé a citové já jsou v přirozené harmonii. Cítíš se v sobě doma tak, jak to mnozí hledají celý život.",
+  "keywords": [
+   "soulad se sebou",
+   "vnitřní klid"
+  ]
+ },
+ "Moon|Opposition|Sun": {
+  "title": "Slunce v opozici s Měsícem",
+  "meaning": "Narození kolem úplňku staví tvé Slunce (kdo jsi) naproti tvému Měsíci (co potřebuješ). Nejjasněji se vidíš ve vztahu k druhým a často vnímáš obě strany příběhu. Dar: nadhled. Růst: dovolit oběma polovinám, aby patřily tobě, ne jen lidem kolem tebe.",
+  "keywords": [
+   "dítě úplňku",
+   "vidět obě strany"
+  ]
+ },
+ "Mercury|Conjunction|Sun": {
+  "title": "Slunce v konjunkci s Merkurem",
+  "meaning": "Mysl a identita se proplétají — přemýšlením zjišťuješ, kdo jsi, a jsi tím, co si myslíš. Tvá řeč i psaní nesou silný osobní rukopis.",
+  "keywords": [
+   "myslitelské já",
+   "identita ve slovech"
+  ]
+ },
+ "Sun|Conjunction|Venus": {
+  "title": "Slunce v konjunkci s Venuší",
+  "meaning": "Identita se projevuje skrze lásku, krásu a hodnoty. Záříš, když něco oceňuješ nebo když oceňují tebe. Často přirozený šarm; občas je dobré pohlídat si ješitnost.",
+  "keywords": [
+   "šarm",
+   "zářivá láska"
+  ]
+ },
+ "Mars|Sextile|Sun": {
+  "title": "Slunce v sextilu s Marsem",
+  "meaning": "Vůle a energie spolu snadno spolupracují. Jednáš ve svůj prospěch bez dlouhého váhání — odvaha je ti vlastní.",
+  "keywords": [
+   "energie",
+   "vlastní iniciativa"
+  ]
+ },
+ "Mars|Square|Sun": {
+  "title": "Slunce v kvadratuře s Marsem",
+  "meaning": "Tvé Slunce (kdo jsi) se setkává s Marsem (jak jednáš) v pravém úhlu. Na to, na čem ti záleží, reaguješ rychle, a když ti něco staví vůli do cesty, citelně to vnímáš. Dar: odvaha a výdrž. Růst: mířit tím ohněm na to, co buduješ, ne na toho, kdo ti zrovna stojí v cestě.",
+  "keywords": [
+   "rychlý oheň",
+   "silná vůle"
+  ]
+ },
+ "Mars|Trine|Sun": {
+  "title": "Slunce v trigonu s Marsem",
+  "meaning": "Vůle a čin plynou spolu. Věci dotahuješ, protože chceš. Sportovní duch, statečnost, občas přehnaná sebejistota.",
+  "keywords": [
+   "sebevědomá energie",
+   "sportovní duch"
+  ]
+ },
+ "Mars|Opposition|Sun": {
+  "title": "Slunce v opozici s Marsem",
+  "meaning": "Tvé Slunce (kdo jsi) stojí naproti Marsu (jak jednáš). Tvá energie se často projevuje v dialogu s energií druhých a silní partneři ji v tobě probouzejí. Dar: upřímná energie ve vztazích. Růst: přijmout svůj vlastní oheň za svůj, aby se střet vůlí proměnil ve férovou výměnu.",
+  "keywords": [
+   "oheň ve vztazích",
+   "setkání silných vůlí"
+  ]
+ },
+ "Mars|Conjunction|Sun": {
+  "title": "Slunce v konjunkci s Marsem",
+  "meaning": "Tvé Slunce (kdo jsi) a Mars (jak jednáš) mluví jedním dechem. Nemůžeš být pasivní v tom, kým jsi: silná vůle, přímost a spousta života. Dar: odvaha a iniciativa. Růst: vybírat si, kam tvůj oheň půjde.",
+  "keywords": [
+   "divoká identita",
+   "iniciativa"
+  ]
+ },
+ "Jupiter|Conjunction|Sun": {
+  "title": "Slunce v konjunkci s Jupiterem",
+  "meaning": "Tvé Slunce (kdo jsi) a Jupiter (prostor k růstu) mluví jedním dechem: velkorysost, naděje a rozmach, který přesahuje všednost. Optimismus přichází sám od sebe. Dar: duch, který povznáší druhé. Růst: rozlišit rozpínání od smyslu.",
+  "keywords": [
+   "velkorysý duch",
+   "rozpínavé já"
+  ]
+ },
+ "Jupiter|Sextile|Sun": {
+  "title": "Slunce v sextilu s Jupiterem",
+  "meaning": "Sebedůvěra a růst přicházejí snadno — příležitosti se objeví, když po nich natáhneš ruku.",
+  "keywords": [
+   "příležitost",
+   "přirozený optimismus"
+  ]
+ },
+ "Jupiter|Square|Sun": {
+  "title": "Slunce v kvadratuře s Jupiterem",
+  "meaning": "Tvé Slunce (kdo jsi) se setkává s Jupiterem (prostor k růstu) v pravém úhlu. Tvé naděje bývají o číslo větší než týden a plány mohou přerůst čas, který máš. Dar: velkorysá vize. Růst: najít skutečné měřítko — jeden splnitelný slib po druhém.",
+  "keywords": [
+   "velká vize",
+   "učit se pravému měřítku"
+  ]
+ },
+ "Jupiter|Trine|Sun": {
+  "title": "Slunce v trigonu s Jupiterem",
+  "meaning": "Vrozená velkorysost a víra. Tvá zář rozšiřuje celý prostor. Často „ten, kdo má štěstí“ — i když štěstí je jen starý zvyk očekávat dobré.",
+  "keywords": [
+   "velkorysost",
+   "štěstí"
+  ]
+ },
+ "Jupiter|Opposition|Sun": {
+  "title": "Slunce v opozici s Jupiterem",
+  "meaning": "Tvé Slunce (kdo jsi) stojí naproti Jupiteru (prostor k růstu). Sebedůvěra se může houpat mezi skromností a velkolepostí a lidé kolem tebe to často zrcadlí. Dar: široký pohled s otevřeným srdcem. Růst: stálý pocit vlastního já ve správné velikosti i v obyčejných dnech.",
+  "keywords": [
+   "otevřené obzory",
+   "hledání rovnováhy"
+  ]
+ },
+ "Saturn|Conjunction|Sun": {
+  "title": "Slunce v konjunkci se Saturnem",
+  "meaning": "Identita postavená na odpovědnosti už od mládí. Často vážné dítě. Autorita, která je zasloužená. Celoživotní úkol: vřelost vedle tíhy, kterou umíš dobře nést.",
+  "keywords": [
+   "zralé já",
+   "zasloužená autorita"
+  ]
+ },
+ "Saturn|Sextile|Sun": {
+  "title": "Slunce v sextilu se Saturnem",
+  "meaning": "Disciplína spolupracuje s identitou. Umíš se zavázat, budovat a dokončit — ne jako úsilí, prostě proto, že takový je tvůj způsob.",
+  "keywords": [
+   "disciplína",
+   "stálost"
+  ]
+ },
+ "Saturn|Square|Sun": {
+  "title": "Slunce v kvadratuře se Saturnem",
+  "meaning": "Tvé Slunce (kdo jsi) se setkává se Saturnem (co buduješ) v pravém úhlu. Máš na sebe vysoké nároky a vnitřní hlas, který kontroluje tvou práci, bývá hlasitější, než je třeba. Dar: skutečné, zasloužené mistrovství. Růst: dopřát si vedle disciplíny i svolení.",
+  "keywords": [
+   "vysoké nároky",
+   "zasloužená sebedůvěra"
+  ]
+ },
+ "Saturn|Trine|Sun": {
+  "title": "Slunce v trigonu se Saturnem",
+  "meaning": "Disciplína a sebevyjádření v přirozené harmonii. Postavíš, co slíbíš. Spolehlivost v tom nejhlubším smyslu.",
+  "keywords": [
+   "spolehlivost",
+   "budování na dlouhou trať"
+  ]
+ },
+ "Saturn|Opposition|Sun": {
+  "title": "Slunce v opozici se Saturnem",
+  "meaning": "Tvé Slunce (kdo jsi) stojí naproti Saturnu (co buduješ). Rané autority a pravidla mohly formovat, jak se vidíš — ve shodě s nimi i proti nim. Dar: zralost a páteř. Růst: stát se vlastní autoritou s pravidly, která si zvolíš.",
+  "keywords": [
+   "vlastní autorita",
+   "zralost"
+  ]
+ },
+ "Sun|Conjunction|Uranus": {
+  "title": "Slunce v konjunkci s Uranem",
+  "meaning": "Tvé Slunce (kdo jsi) a Uran (touha po svobodě) mluví jedním dechem: elektrizující, nekonvenční, nezkrotné. Jinakost není ani tak vzpoura jako prostá pravda. Dar: originalita. Růst: pevné jádro, aby ti změna sloužila, místo aby se stala celou tvou identitou.",
+  "keywords": [
+   "nekonvenční já",
+   "originalita"
+  ]
+ },
+ "Sun|Sextile|Uranus": {
+  "title": "Slunce v sextilu s Uranem",
+  "meaning": "Originální rys tvé povahy, který ožije při sebemenším svolení. Inovace ti jdou přirozeně, když jim to dovolíš.",
+  "keywords": [
+   "originalita",
+   "inovativnost"
+  ]
+ },
+ "Sun|Square|Uranus": {
+  "title": "Slunce v kvadratuře s Uranem",
+  "meaning": "Tvé Slunce (kdo jsi) se setkává s Uranem (touha po svobodě) v pravém úhlu. Bráníš se tomu, aby tě druzí vtěsnávali do svých očekávání, a život přináší náhlé obraty, které tě vybízejí k novému promyšlení. Dar: originalita. Růst: pevný základ, který unese i blesk.",
+  "keywords": [
+   "originalita",
+   "nezávislost"
+  ]
+ },
+ "Sun|Trine|Uranus": {
+  "title": "Slunce v trigonu s Uranem",
+  "meaning": "Autentické sebevyjádření plyne samo. Genialita se projevuje jako lehkost. Nemůžeš být ničím jiným než sebou — a funguje ti to.",
+  "keywords": [
+   "autenticita",
+   "lehkost inovace"
+  ]
+ },
+ "Sun|Opposition|Uranus": {
+  "title": "Slunce v opozici s Uranem",
+  "meaning": "Tvé Slunce (kdo jsi) stojí naproti Uranu (touha po svobodě). Často potkáváš lidi, kteří odmítají být předvídatelní, a ti v tobě probouzejí vlastní potřebu prostoru. Dar: vztahy, ve kterých se dá dýchat. Růst: svoboda pro oba, nahlas domluvená.",
+  "keywords": [
+   "svoboda ve vztazích",
+   "probuzení"
+  ]
+ },
+ "Neptune|Conjunction|Sun": {
+  "title": "Slunce v konjunkci s Neptunem",
+  "meaning": "Tvé Slunce (kdo jsi) a Neptun (představivost) mluví jedním dechem. Tvé vnímání vlastního já se natahuje k něčemu většímu — k umění, oddanosti nebo snu — a jasný obraz toho, kdo jsi, se může tvořit pomaleji. Dar: vzácná představivost. Růst: dát snu tvar.",
+  "keywords": [
+   "snivé já",
+   "otevřené hranice"
+  ]
+ },
+ "Neptune|Sextile|Sun": {
+  "title": "Slunce v sextilu s Neptunem",
+  "meaning": "Duchovní citlivost tvou identitu podporuje, místo aby ji rozpouštěla. Umění, svět snů i soucit jsou ti na dosah.",
+  "keywords": [
+   "duchovní naladění",
+   "tvořivost"
+  ]
+ },
+ "Neptune|Square|Sun": {
+  "title": "Slunce v kvadratuře s Neptunem",
+  "meaning": "Tvé Slunce (kdo jsi) se setkává s Neptunem (představivost) v pravém úhlu. Tvé vnímání vlastního já je plynulé a druzí do tebe snadno promítají své sny; tah odplout od všedního světa může být silný. Dar: představivost a empatie. Růst: jasný pohled — především na sebe.",
+  "keywords": [
+   "představivost",
+   "plynulá identita"
+  ]
+ },
+ "Neptune|Trine|Sun": {
+  "title": "Slunce v trigonu s Neptunem",
+  "meaning": "Já a duch spolu ladí. Soucit, umění a mystika jsou ti vlastní. Umíš se rozplynout v něčem větším a zase se vrátit.",
+  "keywords": [
+   "soucit",
+   "duchovní lehkost"
+  ]
+ },
+ "Neptune|Opposition|Sun": {
+  "title": "Slunce v opozici s Neptunem",
+  "meaning": "Tvé Slunce (kdo jsi) stojí naproti Neptunu (představivost). Pohybuješ se mezi pevným, praktickým já a propustným, snivým já. Dar: přístup do obou světů. Růst: udržet oba póly a dát snu jasné obrysy.",
+  "keywords": [
+   "duch a tvar",
+   "snivé já"
+  ]
+ },
+ "Pluto|Conjunction|Sun": {
+  "title": "Slunce v konjunkci s Plutem",
+  "meaning": "Intenzivní já — nedokážeš se zmenšit. Identita se v průběhu života pročišťuje proměnami jako ohněm. Lidé cítí tvou sílu dřív, než tě poznají.",
+  "keywords": [
+   "proměňující já",
+   "intenzivní přítomnost"
+  ]
+ },
+ "Pluto|Sextile|Sun": {
+  "title": "Slunce v sextilu s Plutem",
+  "meaning": "Síla je k dispozici, když po ní sáhneš. Schopnost obnovit se a hluboký psychologický vhled, bez jakéhokoli tlačení.",
+  "keywords": [
+   "vnitřní síla",
+   "schopnost hloubky"
+  ]
+ },
+ "Pluto|Square|Sun": {
+  "title": "Slunce v kvadratuře s Plutem",
+  "meaning": "Tvé Slunce (kdo jsi) a Pluto (hloubka a proměna) se setkávají v pravém úhlu. Neděláš nic napůl a život tě může víc než jednou pozvat k tomu, své já vystavět znovu od základů. Dar: skutečná odolnost. Růst: nést svou sílu klidně — neskrývat ji a netlačit s ní.",
+  "keywords": [
+   "hluboká odolnost",
+   "sebeobnova"
+  ]
+ },
+ "Pluto|Trine|Sun": {
+  "title": "Slunce v trigonu s Plutem",
+  "meaning": "Vrozená hloubka a síla. Uneseš, co druzí neunesou. Proměny tebou procházejí, místo aby tě drtily.",
+  "keywords": [
+   "lehkost hloubky",
+   "přirozená síla"
+  ]
+ },
+ "Pluto|Opposition|Sun": {
+  "title": "Slunce v opozici s Plutem",
+  "meaning": "Tvé Slunce (kdo jsi) stojí naproti Plutu (co sahá do hloubky). Blízké vztahy nesou velkou intenzitu a vliv v nich proudí silně oběma směry. Dar: pouta, která tě mění k lepšímu. Růst: rovnost skrze poctivé sdílení moci.",
+  "keywords": [
+   "intenzivní pouta",
+   "sdílená moc"
+  ]
+ },
+ "Mercury|Conjunction|Moon": {
+  "title": "Měsíc v konjunkci s Merkurem",
+  "meaning": "Myslíš svými city a cítíš svým myšlením. Často máš dar vyprávět příběhy a city umíš vyjádřit slovy.",
+  "keywords": [
+   "emoční inteligence",
+   "vypravěčství"
+  ]
+ },
+ "Mercury|Sextile|Moon": {
+  "title": "Měsíc v sextilu s Merkurem",
+  "meaning": "City a myšlenky spolupracují — umíš vyslovit, co cítíš, a rozumět tomu, co si myslíš.",
+  "keywords": [
+   "výmluvnost",
+   "sebeuvědomění"
+  ]
+ },
+ "Mercury|Square|Moon": {
+  "title": "Měsíc v kvadratuře s Merkurem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) se setkává s Merkurem (jak myslíš) v pravém úhlu. O citech můžeš dlouze přemýšlet, nebo se myšlenkami prociťovat. Dar: emoční inteligence vyjádřená slovy. Růst: dát každému z nich vlastní chvilku, než je smícháš.",
+  "keywords": [
+   "přemýšlivé srdce",
+   "slova pro city"
+  ]
+ },
+ "Mercury|Trine|Moon": {
+  "title": "Měsíc v trigonu s Merkurem",
+  "meaning": "Vrozená schopnost mluvit o citech. Pojmenuješ, co cítíš — a to je vzácné a cenné.",
+  "keywords": [
+   "citová výmluvnost",
+   "dar naslouchat"
+  ]
+ },
+ "Mercury|Opposition|Moon": {
+  "title": "Měsíc v opozici s Merkurem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) stojí naproti Merkuru (jak myslíš). Hlava a srdce se často staví na opačné strany a může se zdát, že ti druzí úplně nerozumějí. Dar: umíš překládat mezi logikou a citem. Růst: postavit ten most nejdřív uvnitř, a teprve pak navenek.",
+  "keywords": [
+   "hlava a srdce",
+   "umění překládat"
+  ]
+ },
+ "Moon|Conjunction|Venus": {
+  "title": "Měsíc v konjunkci s Venuší",
+  "meaning": "Srdce a cit splývají — něha, láska a občas sebeutěšování skrze potěšení.",
+  "keywords": [
+   "něžné srdce",
+   "láskyplnost"
+  ]
+ },
+ "Moon|Sextile|Venus": {
+  "title": "Měsíc v sextilu s Venuší",
+  "meaning": "Náklonnost plyne přirozeně. Přátelskost, vřelost, s tebou je snadné být — a snadné tě milovat.",
+  "keywords": [
+   "vřelé srdce",
+   "milá povaha"
+  ]
+ },
+ "Moon|Square|Venus": {
+  "title": "Měsíc v kvadratuře s Venuší",
+  "meaning": "Tvůj Měsíc (co potřebuješ) se setkává s Venuší (co miluješ) v pravém úhlu. To, co tě těší, a to, co tě utěšuje, nebývá vždy totéž. Dar: bohatý, vrstevnatý smysl pro lásku. Růst: dopřát místo potřebě i potěšení.",
+  "keywords": [
+   "potřeba a radost",
+   "vrstevnatá láska"
+  ]
+ },
+ "Moon|Trine|Venus": {
+  "title": "Měsíc v trigonu s Venuší",
+  "meaning": "Vnitřní život plný půvabu — snadno miluješ a láska k tobě snadno nachází cestu.",
+  "keywords": [
+   "půvabné srdce",
+   "láska bez námahy"
+  ]
+ },
+ "Moon|Opposition|Venus": {
+  "title": "Měsíc v opozici s Venuší",
+  "meaning": "Tvůj Měsíc (co potřebuješ) stojí naproti Venuši (co miluješ). Ve vztazích se může zdát, že každý chce právě to, co druhý jen stěží dává. Dar: citlivý smysl pro to, co láska žádá. Růst: pojmenovat potřeby a přání jasně, aby se mohly potkat v půli cesty.",
+  "keywords": [
+   "potřeba a touha",
+   "zrcadlo vztahů"
+  ]
+ },
+ "Mars|Conjunction|Moon": {
+  "title": "Měsíc v konjunkci s Marsem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) a Mars (jak jednáš) mluví jedním dechem. City přicházejí rychle a silně a hned za nimi vášeň a ochranitelský instinkt. Dar: citová odvaha. Růst: prožít cit naplno, aniž by každý cit musel hned vést k činu.",
+  "keywords": [
+   "vášnivé srdce",
+   "rychlý oheň"
+  ]
+ },
+ "Mars|Sextile|Moon": {
+  "title": "Měsíc v sextilu s Marsem",
+  "meaning": "Umíš jednat podle toho, co cítíš — citová odvaha je ti po ruce.",
+  "keywords": [
+   "citová odvaha",
+   "činorodé srdce"
+  ]
+ },
+ "Mars|Square|Moon": {
+  "title": "Měsíc v kvadratuře s Marsem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) se setkává s Marsem (jak jednáš) v pravém úhlu. City se rychle mění v čin a jiskry létají snadno, když přijde únava nebo pocit, že tě nikdo neslyší. Dar: citová odvaha. Růst: kormidlovat oheň, místo aby tě unášel.",
+  "keywords": [
+   "rychlý oheň",
+   "citová odvaha"
+  ]
+ },
+ "Mars|Trine|Moon": {
+  "title": "Měsíc v trigonu s Marsem",
+  "meaning": "City a čin ladí. To, co cítíš, tě pohne k činu a nezpochybňuješ to.",
+  "keywords": [
+   "vášnivost",
+   "vtělený cit"
+  ]
+ },
+ "Mars|Opposition|Moon": {
+  "title": "Měsíc v opozici s Marsem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) stojí naproti Marsu (jak jednáš). Nálady se přelévají mezi tichým doutnáním a náhlým žárem a toho žáru si možná nejdřív všimneš u druhých. Dar: vášeň a ochranitelství. Růst: přijmout svůj oheň za svůj a vybírat si, kdy ho použít.",
+  "keywords": [
+   "vášeň",
+   "ochranitelský žár"
+  ]
+ },
+ "Moon|Conjunction|Saturn": {
+  "title": "Měsíc v konjunkci se Saturnem",
+  "meaning": "Citový život formovaný řádem nebo nedostatkem. Často raná osamělost nebo předčasná odpovědnost. Úkol: dovolit si, aby o tebe někdo pečoval.",
+  "keywords": [
+   "citová disciplína",
+   "být sobě rodičem"
+  ]
+ },
+ "Moon|Sextile|Saturn": {
+  "title": "Měsíc v sextilu se Saturnem",
+  "meaning": "City mají oporu ve struktuře. Umíš podržet sebe i druhé, i když se život zatřese.",
+  "keywords": [
+   "citová spolehlivost",
+   "schopnost podržet"
+  ]
+ },
+ "Moon|Square|Saturn": {
+  "title": "Měsíc v kvadratuře se Saturnem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) se setkává se Saturnem (co buduješ) v pravém úhlu. Své potřeby můžeš obstarávat vlastními silami a hlas, který se ptá „stačí to?“, bývá hlasitý. Dar: citová stálost, o kterou se druzí opírají. Růst: přijímat péči, kterou si nemusíš zasloužit.",
+  "keywords": [
+   "soběstačné srdce",
+   "učit se přijímat"
+  ]
+ },
+ "Moon|Trine|Saturn": {
+  "title": "Měsíc v trigonu se Saturnem",
+  "meaning": "Citová zralost je ti vrozená. Cítíš hluboce a umíš to, co cítíš, unést.",
+  "keywords": [
+   "citová zralost",
+   "stálost"
+  ]
+ },
+ "Moon|Opposition|Saturn": {
+  "title": "Měsíc v opozici se Saturnem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) stojí naproti Saturnu (co buduješ). Povinnost a pohodlí často táhnou z opačných konců a raná péče možná přicházela spolu s pocitem odpovědnosti. Dar: hluboká spolehlivost. Růst: přijímat péči bez ucuknutí a dávat ji bez ztráty sebe.",
+  "keywords": [
+   "povinnost a péče",
+   "spolehlivost"
+  ]
+ },
+ "Moon|Conjunction|Uranus": {
+  "title": "Měsíc v konjunkci s Uranem",
+  "meaning": "Vnitřní život nepředvídatelný pro tebe i pro druhé. Náhlé změny nálad, nekonvenční citové potřeby. Úkol: kořeny uprostřed blesku.",
+  "keywords": [
+   "proměnlivé srdce",
+   "citová nezávislost"
+  ]
+ },
+ "Moon|Square|Uranus": {
+  "title": "Měsíc v kvadratuře s Uranem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) se setkává s Uranem (touha po svobodě) v pravém úhlu. Blízkost a svobodu chceš v tentýž týden a domov možná zažil náhlé změny. Dar: citová nezávislost. Růst: blízkost, která nechává prostor, a svoboda, která zůstává v kontaktu.",
+  "keywords": [
+   "blízkost a svoboda",
+   "přizpůsobivé srdce"
+  ]
+ },
+ "Moon|Trine|Uranus": {
+  "title": "Měsíc v trigonu s Uranem",
+  "meaning": "Citová originalita plyne sama. Nekonvenční pouta ti fungují.",
+  "keywords": [
+   "citová originalita",
+   "svobodné srdce"
+  ]
+ },
+ "Moon|Conjunction|Neptune": {
+  "title": "Měsíc v konjunkci s Neptunem",
+  "meaning": "Bezbřehá citová vnímavost. Cítíš všechno — své, jejich, celé místnosti. Úkol: nádoby, které udrží oceán.",
+  "keywords": [
+   "empatie",
+   "srdce s propustnými hranicemi"
+  ]
+ },
+ "Moon|Square|Neptune": {
+  "title": "Měsíc v kvadratuře s Neptunem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) se setkává s Neptunem (představivost) v pravém úhlu. City mívají měkké okraje a dají se jen stěží pojmenovat, a náladu místnosti zachytíš snadno. Dar: hluboká empatie a představivost. Růst: pojmenovat, co cítíš, aby to bylo tvoje, a ne celé místnosti.",
+  "keywords": [
+   "empatie",
+   "city s měkkými okraji"
+  ]
+ },
+ "Moon|Trine|Neptune": {
+  "title": "Měsíc v trigonu s Neptunem",
+  "meaning": "Duchovní cítění je ti vrozené. Vciťuješ se do neviditelného a vracíš se s něčím užitečným.",
+  "keywords": [
+   "duchovní cítění",
+   "intuitivní srdce"
+  ]
+ },
+ "Moon|Conjunction|Pluto": {
+  "title": "Měsíc v konjunkci s Plutem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) a Pluto (co sahá do hloubky) mluví jedním dechem. City sahají až na dno a rané zážitky mohly zanechat silný otisk. Dar: citová hloubka a síla obnovy. Růst: nechat city plynout, aby se hloubka nikdy nezměnila v tíhu.",
+  "keywords": [
+   "citová hloubka",
+   "obnova"
+  ]
+ },
+ "Moon|Square|Pluto": {
+  "title": "Měsíc v kvadratuře s Plutem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) se setkává s Plutem (co sahá do hloubky) v pravém úhlu. City jsou hluboké a silné a možná je chceš mít blízko a pod kontrolou. Dar: citová hloubka a věrnost. Růst: cítit naplno a zároveň nechat i druhé cítit svobodně.",
+  "keywords": [
+   "hluboký cit",
+   "věrné srdce"
+  ]
+ },
+ "Moon|Trine|Pluto": {
+  "title": "Měsíc v trigonu s Plutem",
+  "meaning": "Vrozená citová hloubka a odolnost. Umíš projít hlubinou, vrátit se — a vzít s sebou i druhé.",
+  "keywords": [
+   "lehkost citové hloubky",
+   "proměňující srdce"
+  ]
+ },
+ "Moon|Opposition|Pluto": {
+  "title": "Měsíc v opozici s Plutem",
+  "meaning": "Tvůj Měsíc (co potřebuješ) stojí naproti Plutu (co sahá do hloubky). Na blízkosti ti záleží nesmírně a spodní proudy v místnosti často cítíš dřív, než je kdokoli pojmenuje. Dar: vzácná vnímavost. Růst: blízkost mezi rovnými. Řekni nahlas, co potřebuješ, aby nikdo nemusel hádat ani se držet příliš pevně.",
+  "keywords": [
+   "intenzivní blízkost",
+   "čtení spodních proudů"
+  ]
+ },
+ "Mars|Conjunction|Mercury": {
+  "title": "Merkur v konjunkci s Marsem",
+  "meaning": "Ostrá, rychlá, občas řezavá mysl. Dobře argumentuješ, vášnivě debatuješ. Úkol: rozhodnout, kdy mluvit a kdy se zdržet.",
+  "keywords": [
+   "bystrá mysl",
+   "dar debaty"
+  ]
+ },
+ "Mars|Square|Mercury": {
+  "title": "Merkur v kvadratuře s Marsem",
+  "meaning": "Tvůj Merkur (jak myslíš) se setkává s Marsem (jak jednáš) v pravém úhlu. Myšlenky běží rychle a slova vycházejí ostrá, zvlášť v debatě. Dar: rychlá, rozhodná mysl. Růst: brát slova jako volbu, aby dopadla tak, jak je myslíš.",
+  "keywords": [
+   "bystrá mysl",
+   "rychlá slova"
+  ]
+ },
+ "Mars|Trine|Mercury": {
+  "title": "Merkur v trigonu s Marsem",
+  "meaning": "Mysl a čin pracují spolu. Pod tlakem myslíš jasně a jednáš podle toho, na čem se rozhodneš.",
+  "keywords": [
+   "rozhodnost",
+   "činorodá mysl"
+  ]
+ },
+ "Mars|Conjunction|Venus": {
+  "title": "Venuše v konjunkci s Marsem",
+  "meaning": "Tvá Venuše (co miluješ) a Mars (jak jednáš) mluví jedním dechem: magnetismus a vášeň, v lásce i se smyslem pro divadlo. Dar: vřelost, která přitahuje lidi. Růst: rozlišit přitažlivost od trvalého spojení.",
+  "keywords": [
+   "magnetismus",
+   "vášnivost"
+  ]
+ },
+ "Mars|Sextile|Venus": {
+  "title": "Venuše v sextilu s Marsem",
+  "meaning": "Přitažlivost a čin spolupracují. Jdeš za tím, co miluješ — jemně.",
+  "keywords": [
+   "láska, za kterou jdeš",
+   "jemná vášeň"
+  ]
+ },
+ "Mars|Square|Venus": {
+  "title": "Venuše v kvadratuře s Marsem",
+  "meaning": "Tvá Venuše (co miluješ) se setkává s Marsem (jak jednáš) v pravém úhlu. To, co tě přitahuje, a to, za čím jdeš, nemíří vždy stejným směrem. Dar: živá, magnetická vášeň. Růst: spojit něhu a touhu v jednom poutu.",
+  "keywords": [
+   "živá vášeň",
+   "něha i odvaha"
+  ]
+ },
+ "Mars|Trine|Venus": {
+  "title": "Venuše v trigonu s Marsem",
+  "meaning": "Láska a energie ladí. Miluješ vášnivě a jednáš s láskou. Charisma je ti vrozené.",
+  "keywords": [
+   "charisma",
+   "harmonická vášeň"
+  ]
+ },
+ "Mars|Opposition|Venus": {
+  "title": "Venuše v opozici s Marsem",
+  "meaning": "Tvá Venuše (co miluješ) stojí naproti Marsu (jak jednáš). Vztahy mohou mít rytmus přitahování a odtahování — přiblížit se a ustoupit. Dar: chemie, která zůstává živá. Růst: nechat v jednom poutu žít jemnost i jiskru.",
+  "keywords": [
+   "rytmus přitahování a odtahování",
+   "chemie"
+  ]
+ },
+ "Jupiter|Conjunction|Saturn": {
+  "title": "Jupiter v konjunkci se Saturnem",
+  "meaning": "Rozpínání a struktura splývají — buduješ ve velkém A natrvalo. Generační aspekt, generace velké konjunkce.",
+  "keywords": [
+   "budování trvalých věcí",
+   "vyvážený růst"
+  ]
+ },
+ "Jupiter|Sextile|Saturn": {
+  "title": "Jupiter v sextilu se Saturnem",
+  "meaning": "Optimismus a disciplína spolupracují. Umíš snít i uskutečňovat.",
+  "keywords": [
+   "snít + uskutečnit",
+   "rovnováha"
+  ]
+ },
+ "Jupiter|Square|Saturn": {
+  "title": "Jupiter v kvadratuře se Saturnem",
+  "meaning": "Jupiter (prostor k růstu) se setkává se Saturnem (co buduješ) v pravém úhlu. Naděje a opatrnost se střídají u kormidla, takže plány mohou vyjít příliš velké, nebo příliš malé. Dar: vize se zabudovanou zkouškou reality. Růst: realistické měřítko, stanovené dřív, než začneš.",
+  "keywords": [
+   "vize a opatrnost",
+   "realistické měřítko"
+  ]
+ },
+ "Jupiter|Trine|Saturn": {
+  "title": "Jupiter v trigonu se Saturnem",
+  "meaning": "Vrozená schopnost snít ve velkém A stavět pevně. Tichá síla — dosahuješ cílů bez tlačení. Často ji najdeme za úspěchy na dlouhou trať.",
+  "keywords": [
+   "skutečné úspěchy",
+   "tichá síla"
+  ]
+ },
+ "Jupiter|Opposition|Saturn": {
+  "title": "Jupiter v opozici se Saturnem",
+  "meaning": "Jupiter (prostor k růstu) stojí naproti Saturnu (co buduješ). Život plyne v obdobích otevírání a obdobích upevňování. Dar: vědět, kdy růst a kdy budovat. Růst: důvěřovat tomu rytmu, místo volby jen jedné strany.",
+  "keywords": [
+   "růst i budování",
+   "roční období života"
+  ]
+ },
+ "Saturn|Square|Uranus": {
+  "title": "Saturn v kvadratuře s Uranem",
+  "meaning": "Saturn (co buduješ) se setkává s Uranem (touha po svobodě) v pravém úhlu — generační aspekt, který neseš i osobně. Tradice i změna v tobě mají svůj hlas. Dar: umíš obnovit to, co funguje. Růst: struktury, které slouží svobodě, a svoboda, která respektuje to, co funguje.",
+  "keywords": [
+   "tradice a obnova",
+   "generační"
+  ]
+ },
+ "Neptune|Square|Saturn": {
+  "title": "Saturn v kvadratuře s Neptunem",
+  "meaning": "Saturn (co buduješ) se setkává s Neptunem (představivost) v pravém úhlu. Sny touží po tvaru a tvary touží změknout. Dar: ukázněná představivost. Růst: vědět, kde se zavázat a kde pustit.",
+  "keywords": [
+   "tvar a sen",
+   "ukázněná představivost"
+  ]
+ },
+ "Pluto|Conjunction|Saturn": {
+  "title": "Saturn v konjunkci s Plutem",
+  "meaning": "Generační aspekt. Proměna mocenských struktur. Osobně: hluboká psychologická disciplína a schopnost projít otřesy celých systémů s grácií.",
+  "keywords": [
+   "proměňující disciplína",
+   "znovuzrození struktur"
+  ]
+ },
+ "Pluto|Square|Saturn": {
+  "title": "Saturn v kvadratuře s Plutem",
+  "meaning": "Saturn (co buduješ) se setkává s Plutem (co sahá do hloubky) v pravém úhlu — generační aspekt struktur, které končí a obnovují se. Osobně ukazuje na hlubokou vnitřní práci a staré obavy vynesené na světlo. Dar: síla stavět znovu. Růst: obnovovat struktury uvnitř i navenek, s trpělivostí.",
+  "keywords": [
+   "hluboká obnova",
+   "nové budování"
+  ]
+ },
+ "Pluto|Trine|Saturn": {
+  "title": "Saturn v trigonu s Plutem",
+  "meaning": "Mocná, trvalá proměna. Umíš rozebírat a znovu stavět v dlouhých časových obloucích.",
+  "keywords": [
+   "trvalá proměna",
+   "trpělivá síla"
+  ]
+ },
+ "Pluto|Opposition|Saturn": {
+  "title": "Saturn v opozici s Plutem",
+  "meaning": "Saturn (co buduješ) stojí naproti Plutu (co sahá do hloubky). Tvým životem se táhnou otázky autority a vlivu — zpočátku často skrze silné autority kolem tebe, později skrze vlastní roli autority. Dar: moc, která je zasloužená. Růst: užívat ji otevřeně a férově.",
+  "keywords": [
+   "zasloužená autorita",
+   "odpovědnost"
+  ]
+ },
+ "Neptune|Conjunction|Uranus": {
+  "title": "Uran v konjunkci s Neptunem",
+  "meaning": "Generační podpis (zhruba 1989–94). Narození do chvíle probuzení + rozpouštění. Osobně: vize, která mění paradigmata, mystické průlomy.",
+  "keywords": [
+   "dítě změny paradigmatu",
+   "generační"
+  ]
+ },
+ "Pluto|Square|Uranus": {
+  "title": "Uran v kvadratuře s Plutem",
+  "meaning": "Uran (touha po svobodě) se setkává s Plutem (co sahá do hloubky) v pravém úhlu — generační aspekt hluboké změny. Osobně ukazuje na zlomové chvíle, které tě zvou stát se víc sebou. Dar: odvaha ke změně. Růst: přijímat změnu z vlastní volby, krok za krokem.",
+  "keywords": [
+   "autentická změna",
+   "generační"
+  ]
+ },
+ "Neptune|Sextile|Pluto": {
+  "title": "Neptun v sextilu s Plutem",
+  "meaning": "Generační aspekt. Duchovní rozpouštění a proměna struktur spolupracují.",
+  "keywords": [
+   "dítě duchovní proměny"
+  ]
+ },
+ "Saturn|Conjunction|Venus": {
+  "title": "Venuše v konjunkci se Saturnem",
+  "meaning": "Láska braná vážně. Často pozdější sňatek, věkový rozdíl nebo závazek jako poslání. Úkol: vřelost vedle struktury.",
+  "keywords": [
+   "vážná láska",
+   "oddanost závazku"
+  ]
+ },
+ "Saturn|Square|Venus": {
+  "title": "Venuše v kvadratuře se Saturnem",
+  "meaning": "Venuše (co miluješ) se setkává se Saturnem (co buduješ) v pravém úhlu. Láska se může zdát jako něco, co je třeba udělat správně, a projevuješ ji spíš spolehlivostí než slovy. Dar: láska, která trvá, protože byla zvolena. Růst: pustit k sobě péči, kterou si nemusíš zasloužit.",
+  "keywords": [
+   "trvalá láska",
+   "učit se přijímat"
+  ]
+ },
+ "Saturn|Trine|Venus": {
+  "title": "Venuše v trigonu se Saturnem",
+  "meaning": "Láska zralá, odolná, trvalá. Tichý talent pro partnerství.",
+  "keywords": [
+   "trvalá láska",
+   "zralé partnerství"
+  ]
+ },
+ "Pluto|Conjunction|Venus": {
+  "title": "Venuše v konjunkci s Plutem",
+  "meaning": "Láska intenzivní, proměňující, občas posedlá. Všechno, nebo nic. Úkol: hloubka, při které neztratíš sebe.",
+  "keywords": [
+   "intenzivní láska",
+   "proměňující pouta"
+  ]
+ },
+ "Pluto|Sextile|Venus": {
+  "title": "Venuše v sextilu s Plutem",
+  "meaning": "V lásce magnetická, podmanivá přítomnost. Hloubka přichází přirozeně. Sexualita může být mocná a vědomá.",
+  "keywords": [
+   "magnetismus",
+   "lehkost hloubky"
+  ]
+ },
+ "Pluto|Square|Venus": {
+  "title": "Venuše v kvadratuře s Plutem",
+  "meaning": "Venuše (co miluješ) se setkává s Plutem (co sahá do hloubky) v pravém úhlu. Miluješ s velkou intenzitou a přitažlivost tě často vede k hloubce a k lidem, kteří mají za sebou příběh. Dar: oddaná, proměňující láska. Růst: blízkost mezi rovnými, kde důvěra nahrazuje lpění.",
+  "keywords": [
+   "intenzivní láska",
+   "hluboká oddanost"
+  ]
+ },
+ "Pluto|Trine|Venus": {
+  "title": "Venuše v trigonu s Plutem",
+  "meaning": "Láska hluboká, proměňující, krásně ukotvená. Vrozený dar intimity, která hojí.",
+  "keywords": [
+   "posvátná sexualita",
+   "láska, která hojí"
+  ]
+ },
+ "Mercury|Conjunction|Saturn": {
+  "title": "Merkur v konjunkci se Saturnem",
+  "meaning": "Mysl strukturovaná, pomalá, hluboká. Mluvíš uvážlivě. Raná opatrnost v řeči nebo učení se později často mění v mistrovství.",
+  "keywords": [
+   "ukázněná mysl",
+   "uspořádaná řeč"
+  ]
+ },
+ "Mercury|Square|Saturn": {
+  "title": "Merkur v kvadratuře se Saturnem",
+  "meaning": "Merkur (jak myslíš) se setkává se Saturnem (co buduješ) v pravém úhlu. Přemýšlíš pečlivě a své nápady můžeš zpochybňovat, dokud se neprokážou. Dar: důkladná, spolehlivá mysl. Růst: věřit, že tvé myšlení má cenu dřív, než je dokonalé.",
+  "keywords": [
+   "pečlivá mysl",
+   "rostoucí důvěra v sebe"
+  ]
+ },
+ "Mercury|Trine|Saturn": {
+  "title": "Merkur v trigonu se Saturnem",
+  "meaning": "Mysl hluboká a ukázněná. Strategické myšlení, pečlivé psaní.",
+  "keywords": [
+   "strategická mysl",
+   "rozvážnost"
+  ]
+ },
+ "Mercury|Conjunction|Pluto": {
+  "title": "Merkur v konjunkci s Plutem",
+  "meaning": "Mysl, která jde až na dno. Pátravá, občas posedlá. Slova mají moc.",
+  "keywords": [
+   "pátravá mysl",
+   "mocná řeč"
+  ]
+ }
+}

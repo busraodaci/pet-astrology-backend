@@ -1,0 +1,1663 @@
+{
+ "Sun": {
+  "Aries": {
+   "title": "Slunce v Beranu",
+   "text": "Identita vyjádřená jako čistý začátek. Záříš, když věci rozjíždíš — první krok, první slovo, první riziko. Prostor k růstu: naučit se, kdy také zůstat.",
+   "keywords": [
+    "průkopnictví",
+    "odvaha",
+    "přímost",
+    "vlastní iniciativa"
+   ]
+  },
+  "Taurus": {
+   "title": "Slunce v Býku",
+   "text": "Identita zakořeněná v těle, ve smyslech a v tom, co vydrží. Záříš, když stavíš pomalu a dobře — zahrady, hlasy, domovy, stabilní přítomnost. Dovol tomu, co je tvoje, aby stačilo; to, že se nenecháš uspěchat, je součástí tvého daru.",
+   "keywords": [
+    "tělesnost",
+    "trpělivost",
+    "smyslnost",
+    "spolehlivost"
+   ]
+  },
+  "Gemini": {
+   "title": "Slunce v Blížencích",
+   "text": "Identita utkaná ze zvědavosti a rozhovoru. Záříš díky hbitosti — překládáš mezi světy, uneseš víc pravd naráz, propojuješ lidi, kteří by se jinak nepotkali. Úkolem je volit vedle šíře i hloubku.",
+   "keywords": [
+    "zvědavost",
+    "výřečnost",
+    "všestrannost",
+    "propojování"
+   ]
+  },
+  "Cancer": {
+   "title": "Slunce v Raku",
+   "text": "Identita postavená kolem sounáležitosti, paměti a péče. Záříš, když dáváš lidem pocit bezpečí — domov, který tvoříš, jídlo, které vaříš, to, jak si pamatuješ narozeniny všech. Ochranná skořápka skrývá něžné jádro.",
+   "keywords": [
+    "péče",
+    "intuice",
+    "ochranitelství",
+    "citovost"
+   ]
+  },
+  "Leo": {
+   "title": "Slunce ve Lvu",
+   "text": "Identita vyjádřená jako hřejivá záře. Záříš, když tě druzí vidí — a když velkoryse dáváš druhým pocit, že jsou viděni. Úkolem je nechat své světlo vycházet zevnitř, ne z potlesku.",
+   "keywords": [
+    "zář",
+    "velkorysost",
+    "tvořivost",
+    "ušlechtilost"
+   ]
+  },
+  "Virgo": {
+   "title": "Slunce v Panně",
+   "text": "Identita tříbená službou a přesností. Záříš v drobných každodenních činech dobře odvedených — e-mail, který dorazil včas, tělo pečlivě nasycené. Prostor k růstu: dovolit si přijímat lásku ještě předtím, než je všechno dokonalé.",
+   "keywords": [
+    "oddanost",
+    "pečlivost",
+    "skromnost",
+    "užitečnost"
+   ]
+  },
+  "Libra": {
+   "title": "Slunce ve Vahách",
+   "text": "Identita formovaná v prostoru mezi lidmi. Záříš díky půvabu, férovosti a schopnosti udržet obě strany. Úkolem je mít své já i o samotě — zvolit si vlastní preferenci dřív, než začneš číst náladu v místnosti.",
+   "keywords": [
+    "diplomacie",
+    "smysl pro krásu",
+    "férovost",
+    "vztahovost"
+   ]
+  },
+  "Scorpio": {
+   "title": "Slunce ve Štíru",
+   "text": "Identita kovaná hloubkou a proměnou. Záříš tam, kam se většina lidí bojí podívat — tabu, intenzity, odvrácená strana věcí. Síla přichází z toho, že se učíš, co pustit; věrnost je tvé posvátné pouto.",
+   "keywords": [
+    "intenzita",
+    "vnímavost",
+    "proměna",
+    "věrnost"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Slunce ve Střelci",
+   "text": "Identita zaměřená na smysl a obzor. Záříš díky cestám — fyzickým, intelektuálním, duchovním — a díky upřímnosti, která po nich přichází. Úkolem je zůstat dost dlouho, aby se zážitky usadily, ne se jen dál pohybovat.",
+   "keywords": [
+    "hledání",
+    "upřímnost",
+    "rozmach",
+    "filozofie"
+   ]
+  },
+  "Capricorn": {
+   "title": "Slunce v Kozorohu",
+   "text": "Identita budovaná v dlouhých obloucích úsilí. Záříš díky tomu, co trpělivě stavíš — kariéry, rodiny, tradice, které stojí za zachování. Prostor k růstu: nechat radost a něhu, aby byly součástí stavby.",
+   "keywords": [
+    "disciplína",
+    "ctižádost",
+    "vytrvalost",
+    "zodpovědnost"
+   ]
+  },
+  "Aquarius": {
+   "title": "Slunce ve Vodnáři",
+   "text": "Identita uspořádaná kolem vize a kolektivu. Záříš, když vidíš, co tu ještě není, a přitáhneš to blíž — někdy jsi napřed před svou dobou. Úkolem je zůstat ve spojení s vlastním srdcem, zatímco sloužíš většímu celku.",
+   "keywords": [
+    "vizionářství",
+    "lidskost",
+    "nezávislost",
+    "inovace"
+   ]
+  },
+  "Pisces": {
+   "title": "Slunce v Rybách",
+   "text": "Identita se rozpouští ve větším moři — a přesto nějak zůstává sama sebou. Záříš díky soucitu, umění a propustnosti, která ti dovoluje plně cítit druhé. Úkolem je udržet hranici dost pevnou na to, aby tvé já zůstalo celé.",
+   "keywords": [
+    "soucit",
+    "obrazotvornost",
+    "duchovnost",
+    "propustnost"
+   ]
+  }
+ },
+ "Moon": {
+  "Aries": {
+   "title": "Měsíc v Beranu",
+   "text": "Cítíš rychle a zpracováváš to činem. Citové bezpečí ti dává možnost pohybu; posedět se svými pocity je dovednost, kterou se učíš. Dar: odvaha, která druhé překvapí, a rychlé zotavení po ráně.",
+   "keywords": [
+    "impulzivní cítění",
+    "rychlý hněv, rychlé odpuštění",
+    "potřeba samostatnosti"
+   ]
+  },
+  "Taurus": {
+   "title": "Měsíc v Býku",
+   "text": "Nejbezpečněji se cítíš v těle — když je nasycené, v teple a na místě, které znáš. Stabilita je potřeba, ne luxus. Stín: změna působí osobně, i když osobní není.",
+   "keywords": [
+    "uzemněnost",
+    "věrnost",
+    "touha po pohodlí",
+    "pomalé změny"
+   ]
+  },
+  "Gemini": {
+   "title": "Měsíc v Blížencích",
+   "text": "Pocity zpracováváš tím, že je vyslovíš, někdy dřív, než víš, co vlastně cítíš. Žije v tobě naráz víc citových proudů; to není nestálost, jen plný provoz. Čtení a psaní jsou pro tebe citová péče o sebe.",
+   "keywords": [
+    "cítění slovy",
+    "zvědavost",
+    "potřeba pestrosti",
+    "myšlení nahlas"
+   ]
+  },
+  "Cancer": {
+   "title": "Měsíc v Raku",
+   "text": "Měsíc doma. Pocity jsou jako příliv — silné, vracející se, hluboce zapamatované. Snadno neseš emoce druhých; celoživotním úkolem je rozeznat, které pocity jsou tvoje a které přebíráš od druhých.",
+   "keywords": [
+    "empatie",
+    "přílivovost",
+    "bohatá paměť",
+    "péče"
+   ]
+  },
+  "Leo": {
+   "title": "Měsíc ve Lvu",
+   "text": "Cítíš hřejivě, dramaticky, velkoryse. Citové bezpečí ti dává, když tě druzí vidí a milují nahlas. Stín: potřeba ujištění může zakrýt, co pod tím doopravdy cítíš.",
+   "keywords": [
+    "vřelé srdce",
+    "věrnost",
+    "potřeba uznání",
+    "hravost"
+   ]
+  },
+  "Virgo": {
+   "title": "Měsíc v Panně",
+   "text": "Cítíš skrze rozbor — z emocí se stávají otázky k vyřešení. Bezpečí ti dává řád a užitečnost. Prostor k růstu: pocity se nemusejí vždy spravovat; někdy jim stačí společnost.",
+   "keywords": [
+    "analytické srdce",
+    "sebezdokonalování",
+    "služba",
+    "skromnost"
+   ]
+  },
+  "Libra": {
+   "title": "Měsíc ve Vahách",
+   "text": "Tvé vnitřní počasí závisí na místnosti. Konflikt je jako nečas; harmonie je jako domov. Úkolem je mít vlastní citový život oddělený od lidí, kterým se snažíš vyhovět.",
+   "keywords": [
+    "vztahovost",
+    "touha po míru",
+    "férovost",
+    "naladění na lidi"
+   ]
+  },
+  "Scorpio": {
+   "title": "Měsíc ve Štíru",
+   "text": "Cítíš hluboce a mělčinami se nezdržuješ. Citová intenzita je tvé přirozené prostředí — druzí tě mohou vnímat jako „příliš“, ale tvé vnímání je přesné. Důvěra je posvátná a roste pomalu.",
+   "keywords": [
+    "intenzita",
+    "věrnost",
+    "soukromí",
+    "proměna"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Měsíc ve Střelci",
+   "text": "Potřebuješ citový prostor k toulání. Pocity se ustálí pohybem, učením a smyslem ve velkém obraze. Stín: nepohodlí se až příliš často přejmenuje na „prostě potřebuju vyrazit na cesty“.",
+   "keywords": [
+    "neklidné srdce",
+    "filozofie",
+    "láska ke svobodě",
+    "upřímnost"
+   ]
+  },
+  "Capricorn": {
+   "title": "Měsíc v Kozorohu",
+   "text": "Cítíš skrze povinnost a strukturu. Emoce jsou skutečné, ale nevelí — tvou jistotou je kompetence. Celoživotním úkolem je dovolit druhým, aby pečovali o tebe, nejen být tím, kdo pečuje.",
+   "keywords": [
+    "vyrovnanost",
+    "zodpovědnost",
+    "soběstačnost",
+    "věrnost"
+   ]
+  },
+  "Aquarius": {
+   "title": "Měsíc ve Vodnáři",
+   "text": "Cítíš o krok stranou a své emoce pozoruješ z odstupu. Není to chlad — je to způsob, jak se vyrovnat se světem, který se stal darem. Prostor k růstu: dovolit si být v neuspořádaném cítění, ne ho jen chápat.",
+   "keywords": [
+    "odstup",
+    "lidskost",
+    "nekonvenčnost",
+    "objektivita"
+   ]
+  },
+  "Pisces": {
+   "title": "Měsíc v Rybách",
+   "text": "Cítíš všechno — své, jejich, celé místnosti, celé planety. Hranice jsou dovednost, kterou se učíš, ne samozřejmost. Dar: citová inteligence, která umí hojit, čeho se dotkne.",
+   "keywords": [
+    "empatie",
+    "obrazotvornost",
+    "duchovnost",
+    "propustné hranice"
+   ]
+  }
+ },
+ "Mercury": {
+  "Aries": {
+   "title": "Merkur v Beranu",
+   "text": "Myslíš rychle a mluvíš první. Přímost, občas strohost, vždy živost. Stín: mluvit dřív, než posloucháš; dar: jednou čistou větou prolomit rozhovor, který se točí v kruhu.",
+   "keywords": [
+    "přímost",
+    "rychlost",
+    "rozhodnost",
+    "průkopnická mysl"
+   ]
+  },
+  "Taurus": {
+   "title": "Merkur v Býku",
+   "text": "Myslíš pomalu, uvážlivě, a když někam dojdeš, zůstaneš tam. Slova vážíš, než je vyslovíš. Druzí hloubku tady podceňují — a neměli by.",
+   "keywords": [
+    "rozvaha",
+    "praktičnost",
+    "stálost",
+    "smyslové myšlení"
+   ]
+  },
+  "Gemini": {
+   "title": "Merkur v Blížencích",
+   "text": "Merkur doma. Mysl je stvořená pro propojování — vidí vzorce napříč tématy, jazyky, obory. Prostor k růstu: usadit se u jedné věci dost dlouho, aby ji mysl poznala do hloubky.",
+   "keywords": [
+    "všestrannost",
+    "vtip",
+    "zvědavost",
+    "výřečnost"
+   ]
+  },
+  "Cancer": {
+   "title": "Merkur v Raku",
+   "text": "Myslíš skrze cit. Paměť utváří myšlení; rozhovory si pamatuješ slovo od slova. Komunikace je důvěrná, plná obrazů, často vyprávěná jako příběh.",
+   "keywords": [
+    "intuitivní myšlení",
+    "citovost",
+    "obraznost",
+    "vypravěčství"
+   ]
+  },
+  "Leo": {
+   "title": "Merkur ve Lvu",
+   "text": "Myslíš se stylem a vřelostí. Nápady jsou dramatické, vyprávěné, předváděné — i drobné vysvětlení má tvar. Stín: jistota, která přestřelí; dar: posluchač má pocit, že mluvíš přímo k němu.",
+   "keywords": [
+    "výrazovost",
+    "tvořivost",
+    "sebejistota",
+    "přednes"
+   ]
+  },
+  "Virgo": {
+   "title": "Merkur v Panně",
+   "text": "Merkur doma. Přesnost je přirozená — mysl vidí chyby a jejich nápravu dřív, než si jich všimnou druzí. Prostor k růstu: nechat dokonalou větu nevyslovenou a dát přednost té pravdivé.",
+   "keywords": [
+    "přesnost",
+    "analytičnost",
+    "rozlišování",
+    "péče o jazyk"
+   ]
+  },
+  "Libra": {
+   "title": "Merkur ve Vahách",
+   "text": "Myslíš v párech a rovnováhách — každý postoj má svůj protějšek, každý argument své zrcadlo. Diplomacie je tvé výchozí nastavení. Úkolem je zvolit stranu, když na tom opravdu záleží.",
+   "keywords": [
+    "diplomacie",
+    "férové smýšlení",
+    "harmonizace",
+    "dvojí pohled"
+   ]
+  },
+  "Scorpio": {
+   "title": "Merkur ve Štíru",
+   "text": "Myslíš ve spodních proudech — co je řečeno, čteš proti tomu, co řečeno nebylo. Pátravost, pronikavost, někdy až respekt budící. Když tě něco zraní, slova mohou působit jako zbraň.",
+   "keywords": [
+    "pátravost",
+    "hloubka",
+    "tajnůstkářství",
+    "břitkost"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Merkur ve Střelci",
+   "text": "Myslíš ve výhledech a velkých obloucích. Detaily tě nudí; smysl tě nadchne. Prostor k růstu: poznámky pod čarou se počítají; pravda žije v přesnosti stejně jako v panoramatu.",
+   "keywords": [
+    "filozofie",
+    "upřímnost",
+    "vizionářství",
+    "velké tahy"
+   ]
+  },
+  "Capricorn": {
+   "title": "Merkur v Kozorohu",
+   "text": "Myslíš v dlouhých časových osách a konkrétních krocích. Slova jsou nástroje — používané, když je třeba, ne pro ozdobu. Autorita k tobě přichází přirozeně, někdy až příliš rychle.",
+   "keywords": [
+    "strategie",
+    "struktura",
+    "praktičnost",
+    "autorita"
+   ]
+  },
+  "Aquarius": {
+   "title": "Merkur ve Vodnáři",
+   "text": "Myslíš v systémech a napříč nimi. Nápady přicházejí rychle a často před shodou ostatních. Stín: jistota, že tě nikdo nechápe; dar: přenášet myšlení budoucnosti do přítomnosti.",
+   "keywords": [
+    "systémovost",
+    "inovace",
+    "objektivita",
+    "předstih"
+   ]
+  },
+  "Pisces": {
+   "title": "Merkur v Rybách",
+   "text": "Myslíš v obrazech, snech a oceánech asociací. Logické důkazy ti připadají mimo podstatu. Úkolem je převést, co tušíš, do jazyka, kterému druzí porozumí.",
+   "keywords": [
+    "obrazotvornost",
+    "intuice",
+    "myšlení v obrazech",
+    "poetičnost"
+   ]
+  }
+ },
+ "Venus": {
+  "Aries": {
+   "title": "Venuše v Beranu",
+   "text": "Miluješ přímo, dychtivě, někdy bezhlavě. Dobývání je součástí potěšení; vzájemnost se učíš později. Krása je odvážná — základní barvy, první polibky, výrazné linie.",
+   "keywords": [
+    "přímá láska",
+    "vášeň",
+    "spontánnost",
+    "průkopnictví v lásce"
+   ]
+  },
+  "Taurus": {
+   "title": "Venuše v Býku",
+   "text": "Venuše doma. Láska skrze smysly — dotek, chuť, přítomnost, pomalý čas. Věrnost je pro tebe přirozená, protože skutečná blízkost se buduje roky. Krása: hmatatelná, přirozená, nespěchající.",
+   "keywords": [
+    "smyslnost",
+    "věrnost",
+    "trpělivost",
+    "zakořeněná láska"
+   ]
+  },
+  "Gemini": {
+   "title": "Venuše v Blížencích",
+   "text": "Miluješ skrze zvědavost a rozhovor. Mysl je erotický orgán; povídání v posteli je předehra. Prostor k růstu: hloubka přežije, jen když přestaneš vyhlížet další zajímavou věc.",
+   "keywords": [
+    "zvídavá láska",
+    "hravost",
+    "sdílnost",
+    "intelektuální jiskra"
+   ]
+  },
+  "Cancer": {
+   "title": "Venuše v Raku",
+   "text": "Miluješ tím, že sytíš — krmíš, objímáš, pamatuješ si. Něha není volitelná. Stín: zaměnit péči za kontrolu nebo zůstat příliš dlouho u někoho, z koho už vyrůstáš.",
+   "keywords": [
+    "pečující láska",
+    "citovost",
+    "domov",
+    "věrnost"
+   ]
+  },
+  "Leo": {
+   "title": "Venuše ve Lvu",
+   "text": "Miluješ velkoryse a toužíš po lásce vyslovené nahlas. Romantika je divadlo v tom nejlepším smyslu — na gestech záleží. Krása: dramatická, hřejivá, zlatá, bez rozpaků.",
+   "keywords": [
+    "dramatická láska",
+    "velkorysost",
+    "věrnost",
+    "výrazovost"
+   ]
+  },
+  "Virgo": {
+   "title": "Venuše v Panně",
+   "text": "Miluješ drobnými činy péče — všimnutý detail, přinesený čaj, zapamatovaná preference. Stín: kritika prosakuje do lásky; dar: oddanost, která tiše přetrvá všechen hluk.",
+   "keywords": [
+    "oddanost",
+    "láska skrze službu",
+    "rozlišování",
+    "skromnost"
+   ]
+  },
+  "Libra": {
+   "title": "Venuše ve Vahách",
+   "text": "Venuše doma. Láska vyjádřená jako umění — vztahy tvarované s půvabem, pozorností a krásou. Úkolem je milovat z vlastního středu, ne z přání udržet mír.",
+   "keywords": [
+    "půvabná láska",
+    "harmonizace",
+    "smysl pro krásu",
+    "partnerství"
+   ]
+  },
+  "Scorpio": {
+   "title": "Venuše ve Štíru",
+   "text": "Miluješ do hloubky, nebo vůbec. Intenzita není volitelná. Důvěra je posvátná; zrada se nezapomíná. Krása: temná, tajemná, živá.",
+   "keywords": [
+    "intenzivní láska",
+    "věrnost",
+    "proměna",
+    "všechno, nebo nic"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Venuše ve Střelci",
+   "text": "Miluješ svobodu spolu s milovanou bytostí — vztah, ve kterém můžeš dál růst. Rezonuje s tebou láska na dálku, napříč kulturami, filozofická. Prostor k růstu: zůstat i po snadné fázi.",
+   "keywords": [
+    "láska ke svobodě",
+    "dobrodružnost",
+    "upřímnost",
+    "rozmach"
+   ]
+  },
+  "Capricorn": {
+   "title": "Venuše v Kozorohu",
+   "text": "Miluješ skrze závazek a dlouhý výhled. Lásku bereš vážně; první rande bývá spíš pohovor. Úkolem je dovolit si uvnitř struktury měkkost.",
+   "keywords": [
+    "závazek",
+    "zralá láska",
+    "věrnost",
+    "cílevědomost"
+   ]
+  },
+  "Aquarius": {
+   "title": "Venuše ve Vodnáři",
+   "text": "Miluješ nejdřív přes přátelství — partneři jsou společníci dřív než milenci. Láká tě nekonvenční pouto, otevřené uspořádání, myšlenky o spojení. Úkolem je zůstat v teple, ne jen v konceptu.",
+   "keywords": [
+    "láska jako přátelství",
+    "nekonvenčnost",
+    "lidskost",
+    "svoboda"
+   ]
+  },
+  "Pisces": {
+   "title": "Venuše v Rybách",
+   "text": "Venuše v povýšení. Miluješ mysticky — milovaná bytost je zároveň branou k božskému. Krása tě rozpouští. Stín: idealizace, která mine skutečného člověka; dar: láska, která hojí, čeho se dotkne.",
+   "keywords": [
+    "mystická láska",
+    "soucit",
+    "romantika",
+    "propustné hranice"
+   ]
+  }
+ },
+ "Mars": {
+  "Aries": {
+   "title": "Mars v Beranu",
+   "text": "Mars doma. Jednání je přirozené — jdeš do toho první a ptáš se až potom. Hněv přichází čistý a rychle odezní. Prostor k růstu: vybírat si své bitvy, místo boje ve všech, které se nabízejí.",
+   "keywords": [
+    "průkopnické jednání",
+    "přímost",
+    "odvaha",
+    "rychlost"
+   ]
+  },
+  "Taurus": {
+   "title": "Mars v Býku",
+   "text": "Jednáš pomalu a dotahuješ do konce. Vytrvalost před rychlostí. Hněv spíš doutná, než by vzplanul — ale jakmile je namířený, nepovolí. Úkolem je začít dřív, než přijde pocit připravenosti.",
+   "keywords": [
+    "vytrvalost",
+    "rozvaha",
+    "neústupnost",
+    "tělesná síla"
+   ]
+  },
+  "Gemini": {
+   "title": "Mars v Blížencích",
+   "text": "Jednáš skrze slova. Pero, argument, dobře načasovaný telefonát. Energie přeskakuje mezi projekty; disciplínou je věnovat se jednomu. Slovní šermování se počítá jako trénink.",
+   "keywords": [
+    "jednání slovy",
+    "hbitost",
+    "víc věcí naráz",
+    "řečnictví"
+   ]
+  },
+  "Cancer": {
+   "title": "Mars v Raku",
+   "text": "Jednáš oklikou — skrze péči, nepřímý vliv, ochranu toho, co miluješ. Hněv vychází ven jako slzy, stažení se, nebo zuřivá obrana rodiny. Úkolem je říkat si o věci přímo.",
+   "keywords": [
+    "ochranitelská síla",
+    "nepřímost",
+    "houževnatost",
+    "náladová bojovnost"
+   ]
+  },
+  "Leo": {
+   "title": "Mars ve Lvu",
+   "text": "Jednáš s divadelní silou — veřejně, vřele, nedá se to přehlédnout. Úsilí pohání hrdost; uznání živí vytrvalost. Stín: ego zaměněné za poslání; dar: vedení, které zahřeje celou místnost.",
+   "keywords": [
+    "dramatické jednání",
+    "tvořivost",
+    "věrná bojovnost",
+    "hrdost"
+   ]
+  },
+  "Virgo": {
+   "title": "Mars v Panně",
+   "text": "Jednáš skrze přesnost a mistrovství v malém. Hněv přichází jako kritika. Úsilí je trvalé, metodické, perfekcionistické. Úkolem je dokončit dřív, než je to dokonalé.",
+   "keywords": [
+    "přesné jednání",
+    "služba",
+    "zručnost",
+    "rozlišující bojovnost"
+   ]
+  },
+  "Libra": {
+   "title": "Mars ve Vahách",
+   "text": "Jednáš ve jménu férovosti a partnerství. Konflikt se nejdřív řeší diplomaticky, než přejde ve fyzický. Stín: pasivní agrese tam, kde přímý střet nepůsobil bezpečně; dar: vnášet rovnováhu do rozbitých systémů.",
+   "keywords": [
+    "férový boj",
+    "diplomatické jednání",
+    "partnerství",
+    "nepřímost"
+   ]
+  },
+  "Scorpio": {
+   "title": "Mars ve Štíru",
+   "text": "Mars doma (tradičně). Jednáš se soustředěnou, proměňující silou. Pod povrchem ovládaný hněv, který jde do hloubky, když už jde. Sexualita, moc, proměna — tvá přirozená půda.",
+   "keywords": [
+    "intenzivní jednání",
+    "strategie",
+    "vášeň",
+    "proměňující síla"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Mars ve Střelci",
+   "text": "Jednáš ve službě smyslu. Křížové výpravy, cesty, velké projekty víry. Energie míří k obzorům. Prostor k růstu: dokončit cestu, ne jen začít další.",
+   "keywords": [
+    "dobrodružný tah",
+    "upřímnost",
+    "filozofie",
+    "široký záběr"
+   ]
+  },
+  "Capricorn": {
+   "title": "Mars v Kozorohu",
+   "text": "Mars v povýšení. Jednání dokonale ukázněné — dlouhodobá strategie, trpělivé provedení, ctižádost, která nemrkne. Hněv chladný a metodický. Úkolem je pustit do plánu lidskost.",
+   "keywords": [
+    "strategické jednání",
+    "disciplína",
+    "ctižádost",
+    "vytrvalost"
+   ]
+  },
+  "Aquarius": {
+   "title": "Mars ve Vodnáři",
+   "text": "Jednáš za kolektiv a proti nespravedlivým strukturám. Reforma je tvůj boj. Hněv přichází s odstupem, z principu, často náhle. Úkolem je zůstat u jedné věci dost dlouho, aby se ji podařilo vybojovat.",
+   "keywords": [
+    "jednání pro lidi",
+    "vzpurnost",
+    "zásadovost",
+    "inovace"
+   ]
+  },
+  "Pisces": {
+   "title": "Mars v Rybách",
+   "text": "Jednáš skrze představivost a nepřímé cesty. Přímá konfrontace ti připadá hrubá; raději věci obtékáš. Stín: jednání odkládané kvůli náladě; dar: umění a léčivá síla, které mění celé pole.",
+   "keywords": [
+    "obrazotvorné jednání",
+    "soucit",
+    "nepolapitelnost",
+    "umělecký tah"
+   ]
+  }
+ },
+ "Jupiter": {
+  "Aries": {
+   "title": "Jupiter v Beranu",
+   "text": "Rosteš skrze odvážnou iniciativu a riziko. Víra se rozšiřuje, když uděláš skok. Přemíra se projevuje jako bezhlavost, ale darem je nadšení, které věci rozjede.",
+   "keywords": [
+    "průkopnický růst",
+    "odvážná víra",
+    "vůdcovství"
+   ]
+  },
+  "Taurus": {
+   "title": "Jupiter v Býku",
+   "text": "Rosteš skrze to, čeho se můžeš dotknout — hojnost, krásu, pomalé hromadění. Víra vychází z hmotné stability. Stínem je přemíra a umíněnost; darem je štědrá, vtělená prosperita.",
+   "keywords": [
+    "hojnost",
+    "vtělená víra",
+    "vynalézavost"
+   ]
+  },
+  "Gemini": {
+   "title": "Jupiter v Blížencích",
+   "text": "Rosteš skrze učení a rozhovor. Víra se šíří mnoha kanály naráz. Úkolem je hloubka — moudrost je víc než nasbírané informace.",
+   "keywords": [
+    "růst učením",
+    "výřečnost",
+    "všestranná učenost"
+   ]
+  },
+  "Cancer": {
+   "title": "Jupiter v Raku",
+   "text": "Jupiter v povýšení. Rosteš skrze hlubokou péči a vytváření bezpečí pro druhé. Rodina, domov a předkové rozšiřují tvůj smysl. Štědré srdce, někdy až přetékající.",
+   "keywords": [
+    "pečující růst",
+    "široké srdce",
+    "hojná péče"
+   ]
+  },
+  "Leo": {
+   "title": "Jupiter ve Lvu",
+   "text": "Rosteš skrze velkorysé sebevyjádření. Víra má divadelní nádech — život je jeviště a ty důvěřuješ reflektorům. Stín: ješitnost; dar: vřelost, která druhé vtáhne do jejich vlastního světla.",
+   "keywords": [
+    "velkorysost",
+    "tvořivý růst",
+    "vřelé srdce"
+   ]
+  },
+  "Virgo": {
+   "title": "Jupiter v Panně",
+   "text": "Rosteš skrze službu, studium a zlepšování. Smysl žije v drobných každodenních disciplínách. Úkolem je pustit dovnitř velikost — užitečnost A ZÁROVEŇ nesmírnost se nevylučují.",
+   "keywords": [
+    "růst službou",
+    "rozlišující víra",
+    "pečlivost"
+   ]
+  },
+  "Libra": {
+   "title": "Jupiter ve Vahách",
+   "text": "Rosteš skrze vztahy a krásu. Partnerství je učitel. Víra vychází ze setkání s druhým. Stínem je závislost; darem moudrost z mnoha zrcadel.",
+   "keywords": [
+    "růst ve vztazích",
+    "diplomacie",
+    "smysl pro krásu"
+   ]
+  },
+  "Scorpio": {
+   "title": "Jupiter ve Štíru",
+   "text": "Rosteš skrze ponory do hloubky a proměny. Smysl nacházíš na dně věcí. Víra budovaná znovuzrozením. Úkolem je důvěra — nechat růst přicházet i lehkostí, nejen intenzitou.",
+   "keywords": [
+    "proměňující růst",
+    "hluboká víra",
+    "pátravost"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Jupiter ve Střelci",
+   "text": "Jupiter doma. Rosteš skrze cesty, filozofii a hledání pravdy. Vrozený optimismus, rozený učitel. Prostor k růstu: zůstat v přítomnosti, ne se pořád natahovat po něčem dalším.",
+   "keywords": [
+    "hledání",
+    "filozofický růst",
+    "široká vize"
+   ]
+  },
+  "Capricorn": {
+   "title": "Jupiter v Kozorohu",
+   "text": "Rosteš skrze strukturu, závazek a trpělivost. Víra se zasluhuje úspěchy. Stín: smysl zaměněný za úspěch; dar: podstatné, trvalé výsledky.",
+   "keywords": [
+    "ukázněný růst",
+    "strukturovaná víra",
+    "dosahování cílů"
+   ]
+  },
+  "Aquarius": {
+   "title": "Jupiter ve Vodnáři",
+   "text": "Rosteš skrze komunitu, humanitární věci a průlomové myšlenky. Víra se rozšiřuje službou většímu celku. Zaměření na budoucnost, někdy před shodou ostatních.",
+   "keywords": [
+    "kolektivní růst",
+    "inovativní víra",
+    "lidskost"
+   ]
+  },
+  "Pisces": {
+   "title": "Jupiter v Rybách",
+   "text": "Jupiter doma (tradičně). Rosteš skrze soucit, umění a duchovní praxi. Víra přichází rozpouštěním hranic ega. Mystika, léčení, umění v jednom.",
+   "keywords": [
+    "mystický růst",
+    "soucitná víra",
+    "obrazotvornost"
+   ]
+  }
+ },
+ "Saturn": {
+  "Aries": {
+   "title": "Saturn v Beranu",
+   "text": "Disciplína uplatněná na odvahu. Učíš se jednat navzdory strachu, začínat navzdory nejistotě. Pochybnosti o sobě jsou celoživotním soupeřem; integrita je odměnou.",
+   "keywords": [
+    "ukázněná odvaha",
+    "sebeovládání",
+    "trpělivé jednání"
+   ]
+  },
+  "Taurus": {
+   "title": "Saturn v Býku",
+   "text": "Disciplína uplatněná na tělo a zdroje. Stavíš pomalu a bezpečně. Úkolem je dovolit si bez úzkosti užívat to, co máš vybudované.",
+   "keywords": [
+    "vtělená disciplína",
+    "trpělivé budování",
+    "mistrovství se zdroji"
+   ]
+  },
+  "Gemini": {
+   "title": "Saturn v Blížencích",
+   "text": "Disciplína uplatněná na myšlení a řeč. Učíš se myslet důsledně, psát pečlivě, volit slova. Stínem je přemýšlení až do zamotání; darem je jasnost, kterou si druzí půjčují.",
+   "keywords": [
+    "ukázněná mysl",
+    "strukturovaná řeč",
+    "důslednost"
+   ]
+  },
+  "Cancer": {
+   "title": "Saturn v Raku",
+   "text": "Disciplína uplatněná na city a rodinu. Možná bylo potřeba už v dětství pečovat o sebe jako rodič; úkolem je naučit se péči přijímat. Časem se z tebe stává bezpečná opora, o kterou se druzí opírají.",
+   "keywords": [
+    "citová struktura",
+    "péče o sebe jako rodič",
+    "věrnost"
+   ]
+  },
+  "Leo": {
+   "title": "Saturn ve Lvu",
+   "text": "Disciplína uplatněná na tvořivost a sebevyjádření. Možná své světlo zpočátku tlumíš a pak ho vědomě buduješ. Autorita se zasluhuje, nepředpokládá.",
+   "keywords": [
+    "ukázněná tvořivost",
+    "zasloužená autorita",
+    "pokora"
+   ]
+  },
+  "Virgo": {
+   "title": "Saturn v Panně",
+   "text": "Disciplína uplatněná na disciplínu samotnou. Mysl pro detail ve spojení se strukturálním myšlením. Péče o sebe, řemeslo, praktické mistrovství. Stínem je perfekcionismus, který ztuhne až v ochromení.",
+   "keywords": [
+    "pečlivé mistrovství",
+    "zručná služba",
+    "praktičnost"
+   ]
+  },
+  "Libra": {
+   "title": "Saturn ve Vahách",
+   "text": "Saturn v povýšení. Disciplína uplatněná na vztahy a férovost. Učíš se závazku, spravedlnosti, etice setkání. V lásce rozkvétáš později, ale stavíš, aby to vydrželo.",
+   "keywords": [
+    "disciplína ve vztazích",
+    "férovost",
+    "pevné partnerství"
+   ]
+  },
+  "Scorpio": {
+   "title": "Saturn ve Štíru",
+   "text": "Disciplína uplatněná na hloubku a moc. Učíš se unést intenzitu, aniž by tě spálila. Důvěra roste pomalu; zrada učí strukturu. Sexualita, peníze, proměna — všechno zasloužené.",
+   "keywords": [
+    "mistrovství hloubky",
+    "ovládaná intenzita",
+    "proměňující disciplína"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Saturn ve Střelci",
+   "text": "Disciplína uplatněná na víru a smysl. Svůj pohled na svět stavíš tím, že ho prověřuješ. Autorita skrze zaslouženou filozofickou hloubku. Stín: dogma jako útěcha.",
+   "keywords": [
+    "ukázněná víra",
+    "filozofické mistrovství",
+    "prověřená víra"
+   ]
+  },
+  "Capricorn": {
+   "title": "Saturn v Kozorohu",
+   "text": "Saturn doma. Disciplína je přirozená — život je dlouhý oblouk a dlouhým obloukům rozumíš. Autorita přichází přirozeně, někdy příliš brzy. Celoživotní mistrovství; úkolem je povolit.",
+   "keywords": [
+    "přirozená disciplína",
+    "ctižádost",
+    "strukturální mistrovství"
+   ]
+  },
+  "Aquarius": {
+   "title": "Saturn ve Vodnáři",
+   "text": "Saturn doma (tradičně). Disciplína uplatněná na systémy a komunitu. Buduješ kolektivní struktury — instituce, které přetrvají jednotlivce. Reforma s trpělivostí.",
+   "keywords": [
+    "systémová disciplína",
+    "trpělivá reforma",
+    "budování komunity"
+   ]
+  },
+  "Pisces": {
+   "title": "Saturn v Rybách",
+   "text": "Disciplína uplatněná na rozpouštění. Učíš se struktuře pro ducha — praxi, oddanosti, umění. Stínem je strnulost vůči beztvarému; darem je uzemněná mystika.",
+   "keywords": [
+    "duchovní disciplína",
+    "strukturovaná představivost",
+    "uzemněná mystika"
+   ]
+  }
+ },
+ "Uranus": {
+  "Aries": {
+   "title": "Uran v Beranu",
+   "text": "Generace, která boří pravidla začátků. Neklidná individualita, náhlé prosazení sebe sama. Osobní rovina: už od narození je v tobě nastavená rychlá proměna samotné identity.",
+   "keywords": [
+    "průkopnický zlom",
+    "individualita"
+   ]
+  },
+  "Taurus": {
+   "title": "Uran v Býku",
+   "text": "Generace, která přepisuje, čeho si ceníme — peníze, tělo, vlastnictví. Osobní rovina: náhlé posuny v tom, co ti dává pocit bezpečí; uč se držet věci zlehka.",
+   "keywords": [
+    "otřes hodnot",
+    "vtělená změna"
+   ]
+  },
+  "Gemini": {
+   "title": "Uran v Blížencích",
+   "text": "Generace, která mění způsob, jakým komunikujeme. Osobní rovina: mysl zachytí signály, které ostatním uniknou; neklidná, rychle přepínající mysl, která žije z rozmanitosti.",
+   "keywords": [
+    "myšlenková inovace",
+    "revoluce v komunikaci"
+   ]
+  },
+  "Cancer": {
+   "title": "Uran v Raku",
+   "text": "Generace, která přepisuje rodinu a domov. Osobní rovina: nekonvenční kořeny, překvapivé citové zvraty, potřeba svobody i uvnitř blízkosti.",
+   "keywords": [
+    "proměna rodiny",
+    "citová nezávislost"
+   ]
+  },
+  "Leo": {
+   "title": "Uran ve Lvu",
+   "text": "Generace, která mění to, jak záříme. Osobní rovina: tvůrčí projev musí zůstat opravdový, nikdy předstíraný — hraný výkon se stává nesnesitelným.",
+   "keywords": [
+    "tvůrčí vzpoura",
+    "autentická záře"
+   ]
+  },
+  "Virgo": {
+   "title": "Uran v Panně",
+   "text": "Generace, která otřásá prací, pohodou a službou. Osobní rovina: inovace v každodenních systémech; nesnášenlivost vůči prázdné rutině.",
+   "keywords": [
+    "inovace v práci",
+    "kritika systému"
+   ]
+  },
+  "Libra": {
+   "title": "Uran ve Vahách",
+   "text": "Generace, která přepisuje vztahové smlouvy. Osobní rovina: nekonvenční partnerství; potřeba samostatnosti uvnitř lásky.",
+   "keywords": [
+    "reforma vztahů",
+    "nekonvenční partnerství"
+   ]
+  },
+  "Scorpio": {
+   "title": "Uran ve Štíru",
+   "text": "Generace, která boří tabu kolem sexu, konců a moci. Osobní rovina: náhlé proměny; odmítání držet tajemství, která mají zaznít.",
+   "keywords": [
+    "prolomení tabu",
+    "blesk proměny"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Uran ve Střelci",
+   "text": "Generace, která revolučně mění víru a vzdělání. Osobní rovina: přesvědčení se tvoří a znovu přetvářejí; učitelská povaha, která odmítá dogma.",
+   "keywords": [
+    "revoluce víry",
+    "svobodné myšlení"
+   ]
+  },
+  "Capricorn": {
+   "title": "Uran v Kozorohu",
+   "text": "Generace, která boří institucionální struktury. Osobní rovina: napětí mezi tradicí a inovací; buduješ nové struktury, nebo odmítáš ty staré.",
+   "keywords": [
+    "strukturální zlom",
+    "reformní duch"
+   ]
+  },
+  "Aquarius": {
+   "title": "Uran ve Vodnáři",
+   "text": "Uran je tu doma. Generace ztělesňující jeho vlastní frekvenci. Osobní rovina: kolektivní vize je ti vrozená; budoucnost přichází skrze tebe, někdy i nezvaná.",
+   "keywords": [
+    "rozená vizionářská povaha",
+    "kolektivní probuzení"
+   ]
+  },
+  "Pisces": {
+   "title": "Uran v Rybách",
+   "text": "Generace, která boří hranice mezi světy. Osobní rovina: mystický vhled přichází náhle; duchovní paradigmata se mění bez ohlášení.",
+   "keywords": [
+    "mystický průlom",
+    "rozpouštění hranic"
+   ]
+  }
+ },
+ "Neptune": {
+  "Aries": {
+   "title": "Neptun v Beranu",
+   "text": "Generace: rozpuštěná ve smělém idealismu. Osobní rovina: sny o tom být první; duchovní odvaha, která roste s každým použitím.",
+   "keywords": [
+    "průkopnický sen",
+    "duchovní odvaha"
+   ]
+  },
+  "Taurus": {
+   "title": "Neptun v Býku",
+   "text": "Generace: rozpuštěná v hmotném idealismu. Osobní rovina: touha po vtělené kráse; hmotný svět jako brána.",
+   "keywords": [
+    "vtělená vize",
+    "smyslová mystika"
+   ]
+  },
+  "Gemini": {
+   "title": "Neptun v Blížencích",
+   "text": "Generace: rozpuštěná skrze myšlenky a informace. Osobní rovina: básnická mysl; pravda a fikce se v jazyce prolínají.",
+   "keywords": [
+    "básnická mysl",
+    "mystika mysli"
+   ]
+  },
+  "Cancer": {
+   "title": "Neptun v Raku",
+   "text": "Generace: rozpuštěná v rodinném mýtu. Osobní rovina: citová propustnost; sny předků navštěvují tvůj spánek.",
+   "keywords": [
+    "sen předků",
+    "oceán citů"
+   ]
+  },
+  "Leo": {
+   "title": "Neptun ve Lvu",
+   "text": "Generace: rozpuštěná skrze tvůrčí podívanou. Osobní rovina: umělecký projev jako oddanost; vystoupení jako modlitba.",
+   "keywords": [
+    "tvůrčí vize",
+    "umělecká oddanost"
+   ]
+  },
+  "Virgo": {
+   "title": "Neptun v Panně",
+   "text": "Generace: rozpuštěná ve službě. Osobní rovina: duchovnost skrze každodenní řemeslo; pečující, oddaná práce; trvalé přání být dost dobrý člověk.",
+   "keywords": [
+    "mystika služby",
+    "léčivý detail"
+   ]
+  },
+  "Libra": {
+   "title": "Neptun ve Vahách",
+   "text": "Generace: rozpuštěná v ideálním vztahu. Osobní rovina: romantický idealismus; láska jako duchovní cesta; sklon k projekci.",
+   "keywords": [
+    "romantická mystika",
+    "vztahový sen"
+   ]
+  },
+  "Scorpio": {
+   "title": "Neptun ve Štíru",
+   "text": "Generace: rozpuštěná v hlubinách. Osobní rovina: jemné, téměř jasnovidné vnímání; proměna skrze odevzdání; hluboké splynutí.",
+   "keywords": [
+    "mystika hlubin",
+    "proměňující rozpuštění"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Neptun ve Střelci",
+   "text": "Generace: rozpuštěná v široké vizi. Osobní rovina: duchovní hledání; vizionářství; sklon slepě následovat guru.",
+   "keywords": [
+    "rozpínavý sen",
+    "duchovní hledání"
+   ]
+  },
+  "Capricorn": {
+   "title": "Neptun v Kozorohu",
+   "text": "Generace: rozpuštěná v idealizované struktuře. Osobní rovina: duchovní disciplína; mystika s pevným tvarem; tradice jako modlitba.",
+   "keywords": [
+    "strukturovaná mystika",
+    "disciplinovaný sen"
+   ]
+  },
+  "Aquarius": {
+   "title": "Neptun ve Vodnáři",
+   "text": "Generace: rozpuštěná v kolektivním idealismu. Osobní rovina: humanitní vize; technologie jako duchovní nástroj; komunita jako sangha.",
+   "keywords": [
+    "kolektivní sen",
+    "humanitní mystika"
+   ]
+  },
+  "Pisces": {
+   "title": "Neptun v Rybách",
+   "text": "Neptun je tu doma. Generace: rozpuštěná v oceánském vědomí. Osobní rovina: rozená mystická povaha; hranice propustné od narození; léčivá přítomnost.",
+   "keywords": [
+    "rozená mystika",
+    "oceánské vědomí"
+   ]
+  }
+ },
+ "Pluto": {
+  "Aries": {
+   "title": "Pluto v Beranu",
+   "text": "Generace: proměnila samotnou identitu. Osobní rovina: hluboká potřeba obnovovat sebe sama; vůle prověřovaná už v raném věku.",
+   "keywords": [
+    "proměna identity",
+    "síla vůle"
+   ]
+  },
+  "Taurus": {
+   "title": "Pluto v Býku",
+   "text": "Generace: proměnila to, jak chápeme hodnotu. Osobní rovina: hluboké zápasy s vlastnictvím, tělem a bezpečím — a právě tam i hluboké mistrovství.",
+   "keywords": [
+    "proměna hodnot",
+    "vtělená síla"
+   ]
+  },
+  "Gemini": {
+   "title": "Pluto v Blížencích",
+   "text": "Generace: proměnila to, jak myslíme a komunikujeme. Osobní rovina: silná mysl; slova mohou zranit i uzdravit; práce se stíny mysli.",
+   "keywords": [
+    "síla mysli",
+    "stín komunikace"
+   ]
+  },
+  "Cancer": {
+   "title": "Pluto v Raku",
+   "text": "Generace: proměnila rodinu a národ. Osobní rovina: rány předků jsou stále živé; uzdravování mateřské linie; citová síla.",
+   "keywords": [
+    "síla předků",
+    "citová proměna"
+   ]
+  },
+  "Leo": {
+   "title": "Pluto ve Lvu",
+   "text": "Generace: proměnila sebevyjádření a autoritu. Osobní rovina: hluboká tvůrčí síla; pýchu je třeba přetavit v poslání.",
+   "keywords": [
+    "tvůrčí síla",
+    "proměna ega"
+   ]
+  },
+  "Virgo": {
+   "title": "Pluto v Panně",
+   "text": "Generace: proměnila práci a každodenní péči. Osobní rovina: hluboká schopnost obnovovat; perfekcionismus jako stín; služba jako síla.",
+   "keywords": [
+    "obnovující síla",
+    "proměna služby"
+   ]
+  },
+  "Libra": {
+   "title": "Pluto ve Vahách",
+   "text": "Generace: proměnila vztahy. Osobní rovina: hluboká setkání; mocenská dynamika ve vztazích; láska jako proměna.",
+   "keywords": [
+    "proměna vztahů",
+    "síla lásky"
+   ]
+  },
+  "Scorpio": {
+   "title": "Pluto ve Štíru",
+   "text": "Pluto je tu doma. Generace: proměnila samo tabu. Osobní rovina: práce s hloubkou je ti vrozená; uneseš to, co ostatní neunesou; sex, konce a moc jsou tvou přirozenou půdou.",
+   "keywords": [
+    "vrozená hloubka",
+    "proměňující síla"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Pluto ve Střelci",
+   "text": "Generace: proměnila víru a smysl. Osobní rovina: silné hledání; pravda jako proměna; přesvědčení přetvářejí životy.",
+   "keywords": [
+    "síla pravdy",
+    "proměna víry"
+   ]
+  },
+  "Capricorn": {
+   "title": "Pluto v Kozorohu",
+   "text": "Generace: proměňuje instituce a struktury. Osobní rovina: hluboká ctižádost; autoritu je třeba si zasloužit; stará moc se rozpadá a dává vzniknout nové.",
+   "keywords": [
+    "strukturální síla",
+    "proměna autority"
+   ]
+  },
+  "Aquarius": {
+   "title": "Pluto ve Vodnáři",
+   "text": "Generace: proměňuje kolektiv a technologie. Osobní rovina: humanitní síla; budoucnost přetvářená skrze tvou generaci.",
+   "keywords": [
+    "kolektivní proměna",
+    "síla budoucnosti"
+   ]
+  },
+  "Pisces": {
+   "title": "Pluto v Rybách",
+   "text": "Generace: proměnila samotného ducha. Osobní rovina: rozpouštění ve větší celistvosti; mystická síla; staré náboženské formy se rozpouštějí.",
+   "keywords": [
+    "duchovní proměna",
+    "mystická síla"
+   ]
+  }
+ },
+ "North Node": {
+  "Aries": {
+   "title": "Severní uzel v Beranu",
+   "text": "Tvým úkolem je naučit se jednat za sebe — v případě potřeby i bez ostatních. Praxe na úrovni duše: nezávislost, odvaha, jít jako první. Jižní uzel ve Vahách: přestaň se tolik spoléhat na souhlas druhých.",
+   "keywords": [
+    "vedení sebe sama",
+    "odvaha",
+    "individuace"
+   ]
+  },
+  "Taurus": {
+   "title": "Severní uzel v Býku",
+   "text": "Tvým úkolem je naučit se vtělené stabilitě a opírat se o vlastní zdroje. Praxe na úrovni duše: jednoduchost, úspory, tvé vlastní hodnoty. Jižní uzel ve Štíru: přestaň splývat s intenzitou.",
+   "keywords": [
+    "vtělenost",
+    "sebehodnota",
+    "trpělivost"
+   ]
+  },
+  "Gemini": {
+   "title": "Severní uzel v Blížencích",
+   "text": "Tvým úkolem je naučit se zvídavosti vůči blízkému okolí a malým rozhovorům. Praxe na úrovni duše: klást otázky, sbírat mnoho pohledů. Jižní uzel ve Střelci: přestaň kázat jednu velkou pravdu.",
+   "keywords": [
+    "zvídavost",
+    "mysl blízkého okolí",
+    "mnoho hlasů"
+   ]
+  },
+  "Cancer": {
+   "title": "Severní uzel v Raku",
+   "text": "Tvým úkolem je naučit se cítit, potřebovat a patřit někam. Praxe na úrovni duše: domov, rodina, měkká místa. Jižní uzel v Kozorohu: přestaň si lásku vysluhovat výkony.",
+   "keywords": [
+    "přijímat péči",
+    "něžná sounáležitost",
+    "cítění"
+   ]
+  },
+  "Leo": {
+   "title": "Severní uzel ve Lvu",
+   "text": "Tvým úkolem je naučit se osobně zářit. Praxe na úrovni duše: vstoupit do středu pozornosti, přihlásit se ke své tvůrčí autoritě. Jižní uzel ve Vodnáři: přestaň se schovávat za skupinu.",
+   "keywords": [
+    "osobní záře",
+    "tvůrčí nárok",
+    "radost"
+   ]
+  },
+  "Virgo": {
+   "title": "Severní uzel v Panně",
+   "text": "Tvým úkolem je naučit se umění užitečné přesnosti. Praxe na úrovni duše: praktická služba, každodenní disciplína. Jižní uzel v Rybách: přestaň se rozplývat ve fantazii o zachraňování.",
+   "keywords": [
+    "praktická služba",
+    "disciplína",
+    "rozlišování"
+   ]
+  },
+  "Libra": {
+   "title": "Severní uzel ve Vahách",
+   "text": "Tvým úkolem je naučit se partnerství a férové výměně. Praxe na úrovni duše: skutečné naslouchání, skutečný kompromis. Jižní uzel v Beranu: přestaň automaticky spoléhat jen na sebe.",
+   "keywords": [
+    "partnerství",
+    "férovost",
+    "naslouchání"
+   ]
+  },
+  "Scorpio": {
+   "title": "Severní uzel ve Štíru",
+   "text": "Tvým úkolem je naučit se hloubce, intimitě a odevzdání. Praxe na úrovni duše: práce se stínem, skutečné splynutí. Jižní uzel v Býku: přestaň se schovávat za pohodlí.",
+   "keywords": [
+    "hloubka",
+    "intimita",
+    "proměna"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Severní uzel ve Střelci",
+   "text": "Tvým úkolem je naučit se smyslu a širšímu pohledu. Praxe na úrovni duše: cestování, studium, pravda v celkovém obrazu. Jižní uzel v Blížencích: přestaň se topit v drobnostech.",
+   "keywords": [
+    "smysl",
+    "vize",
+    "filozofie"
+   ]
+  },
+  "Capricorn": {
+   "title": "Severní uzel v Kozorohu",
+   "text": "Tvým úkolem je naučit se autoritě, struktuře a odpovědnosti. Praxe na úrovni duše: dlouhodobý závazek, mistrovství. Jižní uzel v Raku: přestaň se tolik spoléhat na citové pohodlí.",
+   "keywords": [
+    "autorita",
+    "struktura",
+    "dlouhý oblouk"
+   ]
+  },
+  "Aquarius": {
+   "title": "Severní uzel ve Vodnáři",
+   "text": "Tvým úkolem je naučit se sloužit celku. Praxe na úrovni duše: komunita, vize, budoucnost. Jižní uzel ve Lvu: přestaň vystupovat kvůli osobnímu uznání.",
+   "keywords": [
+    "kolektiv",
+    "vize",
+    "komunita"
+   ]
+  },
+  "Pisces": {
+   "title": "Severní uzel v Rybách",
+   "text": "Tvým úkolem je naučit se odevzdání a oddanosti. Praxe na úrovni duše: umění, duch, umění pustit. Jižní uzel v Panně: přestaň s perfekcionismem.",
+   "keywords": [
+    "odevzdání",
+    "oddanost",
+    "důvěra"
+   ]
+  }
+ },
+ "South Node": {
+  "Aries": {
+   "title": "Jižní uzel v Beranu",
+   "text": "Jednat po svém, rozhodovat rychle a jít jako první je ti už přirozené: stará, dobře zažitá dovednost. Pod tlakem je to tah, ke kterému se vracíš. Ber to jako zdroj, ne jako úkryt; Severní uzel ve Vahách tě vybízí, aby plán spoluutvářelo skutečné partnerství.",
+   "keywords": [
+    "spoléhání na sebe",
+    "rychlá akce",
+    "známá půda"
+   ]
+  },
+  "Taurus": {
+   "title": "Jižní uzel v Býku",
+   "text": "Držet se, udržovat věci v klidu a zůstávat u toho, co je pohodlné, ti jde snadno: stará, dobře zažitá síla. Když se život otřese, zaryješ se. Ber to jako zdroj, ne jako úkryt; Severní uzel ve Štíru tě vybízí nechat věci měnit se a jít s druhými víc do hloubky.",
+   "keywords": [
+    "stálost",
+    "pohodlí",
+    "držet se"
+   ]
+  },
+  "Gemini": {
+   "title": "Jižní uzel v Blížencích",
+   "text": "Sbírat fakta, probírat věci a nechávat otevřené všechny možnosti ti jde snadno: stará, dobře zažitá dovednost. Když si nevíš rady, posbíráš ještě jeden názor. Ber to jako zdroj, ne jako úkryt; Severní uzel ve Střelci tě vybízí zvolit si, čemu věříš, a jít za tím.",
+   "keywords": [
+    "bystrá mysl",
+    "mnoho možností",
+    "informace"
+   ]
+  },
+  "Cancer": {
+   "title": "Jižní uzel v Raku",
+   "text": "Pečovat, chránit a držet se blízko domova a rodiny ti jde snadno: starý, dobře zažitý dar. Když se svět zdá chladný, stáhneš se do ulity. Ber to jako zdroj, ne jako úkryt; Severní uzel v Kozorohu tě vybízí vykročit ven a vybudovat v širším světě něco vlastního.",
+   "keywords": [
+    "péče",
+    "sounáležitost",
+    "bezpečná ulita"
+   ]
+  },
+  "Leo": {
+   "title": "Jižní uzel ve Lvu",
+   "text": "Zářit, vést místnost a sklízet lásku za to, co tvoříš, ti jde snadno: starý, dobře zažitý dar. Když přijde pochybnost, sáhneš po potlesku. Ber to jako zdroj, ne jako úkryt; Severní uzel ve Vodnáři tě vybízí dát své světlo do služeb skupiny a společné budoucnosti.",
+   "keywords": [
+    "vřelost",
+    "sebevyjádření",
+    "uznání"
+   ]
+  },
+  "Virgo": {
+   "title": "Jižní uzel v Panně",
+   "text": "Opravovat, organizovat a všímat si toho, co není úplně v pořádku, ti jde snadno: stará, dobře zažitá dovednost. Když je něco nejisté, sepíšeš další seznam. Ber to jako zdroj, ne jako úkryt; Severní uzel v Rybách tě vybízí důvěřovat tomu, co nemůžeš ovládat, a nechat některé věci nedokonalé.",
+   "keywords": [
+    "přesnost",
+    "užitečnost",
+    "řád"
+   ]
+  },
+  "Libra": {
+   "title": "Jižní uzel ve Vahách",
+   "text": "Udržovat mír, vidět každou stranu a zapadnout mezi ostatní ti jde snadno: starý, dobře zažitý dar. Když hrozí konflikt, urovnáš ho. Ber to jako zdroj, ne jako úkryt; Severní uzel v Beranu tě vybízí vědět, co chceš, a říct to jako první.",
+   "keywords": [
+    "diplomacie",
+    "harmonie",
+    "přizpůsobivost"
+   ]
+  },
+  "Scorpio": {
+   "title": "Jižní uzel ve Štíru",
+   "text": "Intenzita, čtení skrytého a vytrvat i v krizi ti jde snadno: stará, dobře zažitá síla. Když se klid zdá podezřelý, jdeš hledat hloubku. Ber to jako zdroj, ne jako úkryt; Severní uzel v Býku tě vybízí důvěřovat prostým, stálým radostem a nechat klid, aby stačil.",
+   "keywords": [
+    "hloubka",
+    "intenzita",
+    "kontrola"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Jižní uzel ve Střelci",
+   "text": "Velké myšlenky, pevná přesvědčení a touha být někde jinde ti jdou snadno: starý, dobře zažitý dar. Když se hromadí detaily, přeskočíš k velkému obrazu. Ber to jako zdroj, ne jako úkryt; Severní uzel v Blížencích tě vybízí naslouchat, ptát se a zachovat si zvídavost vůči člověku, který je před tebou.",
+   "keywords": [
+    "vize",
+    "přesvědčení",
+    "svoboda"
+   ]
+  },
+  "Capricorn": {
+   "title": "Jižní uzel v Kozorohu",
+   "text": "Odpovědnost, sebeovládání a získávání respektu prací ti jdou snadno: stará, dobře zažitá síla. Když se zvednou city, sáhneš po povinnosti. Ber to jako zdroj, ne jako úkryt; Severní uzel v Raku tě vybízí dovolit si potřebovat, odpočívat a nechat se opečovávat.",
+   "keywords": [
+    "povinnost",
+    "kompetence",
+    "sebeovládání"
+   ]
+  },
+  "Aquarius": {
+   "title": "Jižní uzel ve Vodnáři",
+   "text": "Zůstávat s odstupem, myslet za skupinu a stát trochu stranou ti jde snadno: starý, dobře zažitý dar. Když se věci stanou osobními, ustoupíš a pozoruješ. Ber to jako zdroj, ne jako úkryt; Severní uzel ve Lvu tě vybízí vykročit dopředu, vstoupit na scénu a nechat své srdce, aby bylo vidět.",
+   "keywords": [
+    "objektivita",
+    "nezávislost",
+    "skupina"
+   ]
+  },
+  "Pisces": {
+   "title": "Jižní uzel v Rybách",
+   "text": "Vnímat nálady, snít a rozplývat se v potřebách druhých ti jde snadno: starý, dobře zažitý dar. Když svět žádá jasnost, necháš se unášet. Ber to jako zdroj, ne jako úkryt; Severní uzel v Panně tě vybízí dát své péči tvar: každodenní rytmus, jasné hranice, užitečnou práci.",
+   "keywords": [
+    "empatie",
+    "představivost",
+    "unášení se"
+   ]
+  }
+ },
+ "Ascendant": {
+  "Aries": {
+   "title": "Ascendent v Beranu",
+   "text": "Světu jdeš přímo naproti. Lidé na tobě nejdřív vidí energii, přímost a chuť začínat; obvykle jednáš dřív, než vysvětlíš. Prostor k růstu: nechat ostatní, aby tě dohnali.",
+   "keywords": [
+    "přímost",
+    "rychlý start",
+    "odvážný první dojem"
+   ]
+  },
+  "Taurus": {
+   "title": "Ascendent v Býku",
+   "text": "Světu se otevíráš klidně a vyrovnaně. Lidé na tobě nejdřív vidí vřelost, trpělivost a nespěchající přítomnost, díky které se cítí v pohodě. Prostor k růstu: zachovat si otevřenost, i když klepe změna.",
+   "keywords": [
+    "stálost",
+    "klidná přítomnost",
+    "vřelost"
+   ]
+  },
+  "Gemini": {
+   "title": "Ascendent v Blížencích",
+   "text": "Světu jdeš naproti se zvídavostí. Lidé na tobě nejdřív vidí bystrou mysl, otázku po ruce a lehké, společenské vystupování. Prostor k růstu: dovolit jednomu rozhovoru jít do hloubky.",
+   "keywords": [
+    "zvídavost",
+    "společenskost",
+    "pohotovost"
+   ]
+  },
+  "Cancer": {
+   "title": "Ascendent v Raku",
+   "text": "Světu se otevíráš s péčí a trochou opatrnosti. Lidé na tobě nejdřív vidí jemnost a pozornost; náladu v místnosti vycítíš dřív, než vstoupíš. Prostor k růstu: nechat vidět i své vlastní potřeby.",
+   "keywords": [
+    "péče",
+    "ochrana",
+    "pozornost"
+   ]
+  },
+  "Leo": {
+   "title": "Ascendent ve Lvu",
+   "text": "Světu se ukazuješ vřele a viditelně. Lidé na tobě nejdřív vidí sebedůvěru, štědrost a přirozené charisma. Prostor k růstu: zářit, aniž by k tomu byl potřeba potlesk.",
+   "keywords": [
+    "vřelost",
+    "zářivost",
+    "štědrost"
+   ]
+  },
+  "Virgo": {
+   "title": "Ascendent v Panně",
+   "text": "Světu jdeš naproti s rozmyslem. Lidé na tobě nejdřív vidí skromné, všímavé a ochotné vystupování se smyslem pro detail. Prostor k růstu: důvěřovat, že jsi vítaným hostem ještě dřív, než přineseš užitek.",
+   "keywords": [
+    "všímavost",
+    "ochota",
+    "přesnost"
+   ]
+  },
+  "Libra": {
+   "title": "Ascendent ve Vahách",
+   "text": "Světu se otevíráš s grácií. Lidé na tobě nejdřív vidí šarm, takt a cit pro férovost a harmonii. Prostor k růstu: říct, co chceš, i když to může narušit klid.",
+   "keywords": [
+    "grácie",
+    "diplomacie",
+    "harmonizace"
+   ]
+  },
+  "Scorpio": {
+   "title": "Ascendent ve Štíru",
+   "text": "Světu jdeš naproti s tichou intenzitou. Lidé na tobě nejdřív vycítí hloubku, soustředění a přítomnost, které máloco unikne. Prostor k růstu: nechat důvěru vyrůst dřív, než ji začneš zkoušet.",
+   "keywords": [
+    "intenzita",
+    "vnímavost",
+    "soukromí"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Ascendent ve Střelci",
+   "text": "Světu se otevíráš s otevřeností a nadšením. Lidé na tobě nejdřív vidí optimismus, humor a lásku k širšímu obrazu. Prostor k růstu: dotahovat to, co s takovou radostí začínáš.",
+   "keywords": [
+    "otevřenost",
+    "optimismus",
+    "dobrodružnost"
+   ]
+  },
+  "Capricorn": {
+   "title": "Ascendent v Kozorohu",
+   "text": "Světu se ukazuješ s klidem a cílevědomostí. Lidé na tobě nejdřív vidí vážnost, spolehlivost a tichou ctižádost; vřelost se ukáže, až si důvěru získáš. Prostor k růstu: dopřát si občas lehkost.",
+   "keywords": [
+    "vyrovnanost",
+    "spolehlivost",
+    "cílevědomost"
+   ]
+  },
+  "Aquarius": {
+   "title": "Ascendent ve Vodnáři",
+   "text": "Světu se ukazuješ jako originál. Lidé na tobě nejdřív vidí přátelskost s jistou nezávislostí a nápady, které trochu předbíhají dobu. Prostor k růstu: nechat lidi přijít blízko, nejen tě obdivovat.",
+   "keywords": [
+    "originalita",
+    "nezávislost",
+    "přátelskost"
+   ]
+  },
+  "Pisces": {
+   "title": "Ascendent v Rybách",
+   "text": "Světu se otevíráš jemně a intuitivně. Lidé na tobě nejdřív vycítí něhu, představivost a vnímavé, empatické vystupování. Prostor k růstu: zachovat si vlastní tvar, zatímco se ladíš na druhé.",
+   "keywords": [
+    "jemnost",
+    "intuice",
+    "empatie"
+   ]
+  }
+ },
+ "Midheaven": {
+  "Aries": {
+   "title": "Medium coeli (MC) v Beranu",
+   "text": "Tvá veřejná cesta žádá iniciativu. Nejlépe tě vidí, když ve svém oboru vedeš, prošlapáváš nové cesty a děláš první krok.",
+   "keywords": [
+    "průkopnická kariéra",
+    "vedení",
+    "iniciativa"
+   ]
+  },
+  "Taurus": {
+   "title": "Medium coeli (MC) v Býku",
+   "text": "Tvá veřejná cesta žádá trpělivé budování. Uznání ti přináší spolehlivost, smysl pro hodnotu a práce, která vydrží.",
+   "keywords": [
+    "stabilní kariéra",
+    "hodnota",
+    "řemeslo"
+   ]
+  },
+  "Gemini": {
+   "title": "Medium coeli (MC) v Blížencích",
+   "text": "Tvá veřejná cesta vede přes slova a spojení. Nejlépe tě vidí, když komunikuješ, učíš, píšeš nebo propojuješ lidi a myšlenky.",
+   "keywords": [
+    "komunikace",
+    "všestrannost",
+    "sítě kontaktů"
+   ]
+  },
+  "Cancer": {
+   "title": "Medium coeli (MC) v Raku",
+   "text": "Tvá veřejná cesta žádá péči. Uznání ti přináší vytváření bezpečí, starost o lidi a budování něčeho, co působí jako domov.",
+   "keywords": [
+    "pečující role",
+    "ochrana",
+    "sounáležitost"
+   ]
+  },
+  "Leo": {
+   "title": "Medium coeli (MC) ve Lvu",
+   "text": "Tvá veřejná cesta žádá viditelnost. Nejlépe tě vidí, když tvoříš, vystupuješ, vedeš srdcem a necháš svou práci nést tvůj podpis.",
+   "keywords": [
+    "tvůrčí viditelnost",
+    "vedení",
+    "srdce"
+   ]
+  },
+  "Virgo": {
+   "title": "Medium coeli (MC) v Panně",
+   "text": "Tvá veřejná cesta žádá dovednost a službu. Uznání ti přináší přesnost, užitečnost a péče, kterou vkládáš do dobře odvedené práce.",
+   "keywords": [
+    "zručná služba",
+    "přesnost",
+    "zlepšování"
+   ]
+  },
+  "Libra": {
+   "title": "Medium coeli (MC) ve Vahách",
+   "text": "Tvá veřejná cesta vede přes partnerství a férovost. Nejlépe tě vidí, když zprostředkuješ, navrhuješ, vnášíš rovnováhu nebo úzce spolupracuješ s druhými.",
+   "keywords": [
+    "partnerství",
+    "férovost",
+    "estetika"
+   ]
+  },
+  "Scorpio": {
+   "title": "Medium coeli (MC) ve Štíru",
+   "text": "Tvá veřejná cesta žádá hloubku. Uznání ti přináší odvaha k tomu, čemu se ostatní vyhýbají: výzkum, proměna, důvěra a skryté zdroje.",
+   "keywords": [
+    "práce s hloubkou",
+    "proměna",
+    "důvěra"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Medium coeli (MC) ve Střelci",
+   "text": "Tvá veřejná cesta žádá smysl. Nejlépe tě vidí, když učíš, objevuješ, publikuješ nebo otevíráš druhým širší obzory.",
+   "keywords": [
+    "vyučování",
+    "objevování",
+    "vize"
+   ]
+  },
+  "Capricorn": {
+   "title": "Medium coeli (MC) v Kozorohu",
+   "text": "Tvá veřejná cesta žádá mistrovství. Uznání ti přináší odpovědnost, struktura a dlouhý výstup ke skutečné autoritě ve tvém oboru.",
+   "keywords": [
+    "mistrovství",
+    "odpovědnost",
+    "dlouhý oblouk"
+   ]
+  },
+  "Aquarius": {
+   "title": "Medium coeli (MC) ve Vodnáři",
+   "text": "Tvá veřejná cesta žádá inovaci. Nejlépe tě vidí, když pracuješ pro budoucnost, pro komunitu nebo pro myšlenky, které mění pravidla.",
+   "keywords": [
+    "inovace",
+    "komunita",
+    "budoucnost"
+   ]
+  },
+  "Pisces": {
+   "title": "Medium coeli (MC) v Rybách",
+   "text": "Tvá veřejná cesta žádá představivost a soucit. Uznání ti přináší umění, péče, duchovno nebo práce, díky které se druzí cítí pochopeni.",
+   "keywords": [
+    "představivost",
+    "soucit",
+    "inspirace"
+   ]
+  }
+ },
+ "Chiron": {
+  "Aries": {
+   "title": "Chiron v Beranu",
+   "text": "Rána: „Je mě příliš mnoho / nejsem dost.“ Léčivý dar: odvaha, která dokáže čelit strachu druhých.",
+   "keywords": [
+    "rána identity",
+    "léčivá odvaha"
+   ]
+  },
+  "Taurus": {
+   "title": "Chiron v Býku",
+   "text": "Rána: kolem hodnoty a zdrojů. Léčivý dar: pomáhat druhým objevit jejich vlastní hodnotu.",
+   "keywords": [
+    "rána sebehodnoty",
+    "léčení hodnoty"
+   ]
+  },
+  "Gemini": {
+   "title": "Chiron v Blížencích",
+   "text": "Rána: v hlasu, učení a v prostoru mezi sourozenci. Léčivý dar: jazyk, který pomáhá druhým najít ten jejich.",
+   "keywords": [
+    "rána hlasu",
+    "léčivá komunikace"
+   ]
+  },
+  "Cancer": {
+   "title": "Chiron v Raku",
+   "text": "Rána: v rodině, mateřské péči a sounáležitosti. Léčivý dar: vytvářet bezpečí, jaké druzí nikdy nepoznali.",
+   "keywords": [
+    "rodinná rána",
+    "léčivé bezpečí"
+   ]
+  },
+  "Leo": {
+   "title": "Chiron ve Lvu",
+   "text": "Rána: kolem viditelnosti a záře. Léčivý dar: posilovat druhé, aby se přihlásili ke svému světlu.",
+   "keywords": [
+    "rána viditelnosti",
+    "tvůrčí léčení"
+   ]
+  },
+  "Virgo": {
+   "title": "Chiron v Panně",
+   "text": "Rána: „Mám vady, nestojím za nic, nestačím.“ Léčivý dar: jemná, přesná péče o tělo a řemeslo druhých.",
+   "keywords": [
+    "rána nedostatečnosti",
+    "léčivá služba"
+   ]
+  },
+  "Libra": {
+   "title": "Chiron ve Vahách",
+   "text": "Rána: v partnerství, férovosti a přitažlivosti. Léčivý dar: držet prostor pro vztahové pravdy druhých, které se těžko vyslovují.",
+   "keywords": [
+    "vztahová rána",
+    "léčení partnerství"
+   ]
+  },
+  "Scorpio": {
+   "title": "Chiron ve Štíru",
+   "text": "Rána: v důvěře, intimitě a moci. Léčivý dar: provázet druhé jejich vlastním podsvětím.",
+   "keywords": [
+    "rána důvěry",
+    "léčení hlubin"
+   ]
+  },
+  "Sagittarius": {
+   "title": "Chiron ve Střelci",
+   "text": "Rána: ve víře, smyslu a příslušnosti k tradici. Léčivý dar: pomáhat druhým najít jejich vlastní pravdu.",
+   "keywords": [
+    "rána víry",
+    "léčení smyslu"
+   ]
+  },
+  "Capricorn": {
+   "title": "Chiron v Kozorohu",
+   "text": "Rána: v autoritě, úspěchu a v tom, zda tě berou vážně. Léčivý dar: přistupovat k ambicím druhých se soucitem.",
+   "keywords": [
+    "rána autority",
+    "léčení úspěchu"
+   ]
+  },
+  "Aquarius": {
+   "title": "Chiron ve Vodnáři",
+   "text": "Rána: v příslušnosti ke komunitě / v jinakosti. Léčivý dar: dělat místo dalším, kteří stojí mimo.",
+   "keywords": [
+    "rána sounáležitosti",
+    "léčení komunity"
+   ]
+  },
+  "Pisces": {
+   "title": "Chiron v Rybách",
+   "text": "Rána: ve víře, rozpouštění a v zážitku ztracenosti. Léčivý dar: být s druhými v jejich vlastní ztracenosti.",
+   "keywords": [
+    "duchovní rána",
+    "léčivý soucit"
+   ]
+  }
+ }
+}

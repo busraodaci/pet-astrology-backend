@@ -8,7 +8,7 @@ from datetime import date, timedelta
 
 import pet_daily as pd
 
-LANGS = ("en", "tr", "ru", "zh")
+LANGS = ("en", "tr", "ru", "zh", "cs", "hi")
 
 
 def _pool_texts():
@@ -83,6 +83,10 @@ def test_ru_vy_and_zh_pronouns():
             assert not re.search(r"\b(Вы|Вас|Вам|Ваш\w*)\b", t), (where, t)
         if lang == "zh":
             assert "您" not in t and "他" not in t and "她" not in t, (where, t)
+        if lang == "cs":   # ty-form
+            assert not re.search(r"\b(Vy|Vás|Vám|Váš|Vaše|Vaši)\b", t), (where, t)
+        if lang == "hi":   # आप-form, never तुम/तू
+            assert not re.search(r"(^|\s)(तुम|तू|तुम्हार\w*|तेर\w*)", t), (where, t)
 
 
 def _no_repeat(slot, n, window):

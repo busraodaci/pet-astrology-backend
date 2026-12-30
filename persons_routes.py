@@ -41,6 +41,7 @@ from motor.motor_asyncio import AsyncIOMotorDatabase
 from auth_routes import get_current_user_id
 from astro_calculator import get_timezone_for_location
 from api_messages import msg
+from birth_validation import not_future
 
 # Router
 persons_router = APIRouter(prefix="/persons", tags=["persons"])
@@ -63,7 +64,8 @@ def _check_date(v: Optional[str]) -> Optional[str]:
     d = date_cls.fromisoformat(v)            # rejects 2023-02-30
     if not (1800 <= d.year <= 2200):
         raise ValueError("birth_date out of range")
-    return v
+    # People and pets alike: not in the future (B3-07, same UTC+14 rule as natal).
+    return not_future(v)
 
 
 def _check_time(v: Optional[str]) -> Optional[str]:
@@ -98,13 +100,6 @@ class _PersonFields(BaseModel):
     def _chart_type(cls, v):
         # Old builds send 'Human' / 'PET'; anything else is refused (422).
         return v.strip().lower() if isinstance(v, str) else v
-
-    @model_validator(mode="after")
-    def _pet_not_born_in_future(self):
-        if self.chart_type == "pet" and self.birth_date:
-            if date_cls.fromisoformat(self.birth_date) > date_cls.today() + timedelta(days=1):
-                raise ValueError("birth_date is in the future")
-        return self
 
 
 class PersonCreate(_PersonFields):

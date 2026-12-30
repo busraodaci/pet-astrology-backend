@@ -1,5 +1,5 @@
 """
-TR / RU / ZH templates for the Galactic Signature reading (mayan_calculator).
+TR / RU / ZH / CS / HI templates for the Galactic Signature reading (mayan_calculator).
 
 The English builder relies on English morphology (_strip_to, _ing_form,
 a/an). Translated tables store `action` as an infinitive (TR -mek/-mak,
@@ -7,7 +7,10 @@ RU infinitive, ZH bare verb) and `power` / `essence` as bare noun phrases,
 so these templates only put them where no inflection is needed.
 
 Russian headline: Dreamspell order is colour + tone + noun with gender
-agreement ("Синяя Магнитная Ночь"), built by ru_headline().
+agreement ("Синяя Магнитная Ночь"), built by ru_headline(). Czech uses the
+same gendered tone forms from mayan_names.json ("tone|tone_f|tone_n" +
+seal gender), so headline() gives "Magnetická Modrá Noc", "Alikvotní Bílé
+Zrcadlo"; Hindi colours already carry the gender ("नीली रात्रि").
 """
 import json
 import os
@@ -20,6 +23,9 @@ COLOUR = {
     "tr": {"red": "Kırmızı", "white": "Beyaz", "blue": "Mavi", "yellow": "Sarı"},
     "ru": {"red": "красный", "white": "белый", "blue": "синий", "yellow": "жёлтый"},
     "zh": {"red": "红", "white": "白", "blue": "蓝", "yellow": "黄"},
+    # cs: feminine predicate ("Tvá pečeť je červená"); hi: masculine, after "का रंग … है".
+    "cs": {"red": "červená", "white": "bílá", "blue": "modrá", "yellow": "žlutá"},
+    "hi": {"red": "लाल", "white": "सफ़ेद", "blue": "नीला", "yellow": "पीला"},
 }
 
 
@@ -31,6 +37,10 @@ COLOUR_FAMILY = {
     "ru": {"Red": "Красная цветовая семья", "White": "Белая цветовая семья",
            "Blue": "Синяя цветовая семья", "Yellow": "Жёлтая цветовая семья"},
     "zh": {"Red": "红色家族", "White": "白色家族", "Blue": "蓝色家族", "Yellow": "黄色家族"},
+    "cs": {"Red": "Červená barevná rodina", "White": "Bílá barevná rodina",
+           "Blue": "Modrá barevná rodina", "Yellow": "Žlutá barevná rodina"},
+    "hi": {"Red": "लाल रंग-परिवार", "White": "सफ़ेद रंग-परिवार",
+           "Blue": "नीला रंग-परिवार", "Yellow": "पीला रंग-परिवार"},
 }
 
 
@@ -100,6 +110,10 @@ def ru_headline(tone_name: str, seal_name: str) -> str:
 
 
 def wave_name(lang: str, seal_no: int) -> str:
+    # Languages whose wavespell name needs the seal in another case (Czech
+    # genitive: "Vlna Žlutého Člověka") list the inflected names in waveSeals.
+    if DS[lang].get("waveSeals"):
+        return DS[lang]["waveFmt"].replace("{seal}", DS[lang]["waveSeals"][seal_no - 1])
     colour, noun, _ = _seal_parts(lang, seal_no)
     seal = DS[lang]["sealFmt"].replace("{colour}", colour).replace("{seal}", noun)
     return DS[lang]["waveFmt"].replace("{seal}", seal)
@@ -165,5 +179,51 @@ T = {
         "morning": "从你调性的问题开始：“{question}”在伸手拿手机之前，和它待上三次呼吸。",
         "midday": "留意{seal}的本质（{essence}）在你周围哪里鲜活——在对话里、在天气里、在你自己的双手中。",
         "evening": "反思：今天我表达出{tone}调性了吗？我在哪里做到了{tone_action}？又在哪里忘记了？",
+    },
+    # Czech: tone / seal names are nominative labels ("Magnetický", "Modrá Noc"); essence /
+    # power are nominative nouns (after "je", or inside „…“); action is an infinitive (only
+    # after "znamená", "chci", "je" or a dash/colon). Gender-neutral towards the user.
+    "cs": {
+        "intro": "Jsi Kin {kin} ze 260: {headline}, v mayském jazyce {maya}. To je tvůj Galaktický podpis — přesná nota, která zněla vesmírem v den tvého příchodu.",
+        "tone": "Tvůj Galaktický tón je {tone} — {n}. tón vlny; jeho podstatou je {essence}. {theme} Tento tón ti klade jednu zásadní otázku: „{question}“ Žít tento tón vědomě znamená {action}, s oporou v kvalitě „{power}“.",
+        "seal": "Tvá Sluneční pečeť je {seal} ({maya}). {theme} Podstatou této pečeti je {essence}; tvým darem je {action}, s oporou v kvalitě „{power}“. Tvá pečeť je {colour}, a proto patříš do této rodiny: {family}.",
+        "family": "Tvým domovem v Tzolkinu je {family_name} a v galaktickém spektru jsi {function}. {chrom_theme}. Do Tzolkinu vstupuješ přes {castle_name} — komnatu, jejímž tématem je {castle_function}. {castle_theme}",
+        "wave": "Při bližším pohledu na 13denní okno tvého narození jsi na {pos}. kroku — {wave_name}. Tato vlna rozvíjí podstatu pečeti „{wave_seal}“ — {essence} — a tvé místo v ní je výrazem tónu „{tone}“ v tomto oblouku.",
+        "oracle": "Tvé orákulum je kříž rezonance kolem tvého vlastního kinu. Tvým Průvodcem je {g} (Kin {gk}) — vyšší síla, která vede tvé volby. Podporujícím Analogem je {a} (Kin {ak}) — energie, ve které ti všechno jde snadno. Posilujícím Antipodem je {b} (Kin {bk}) — tření, které tě vede k celistvosti. Skrytým Okultním darem je {c} (Kin {ck}) — nevědomý poklad, který neseš a který druzí často vidí dřív než ty.",
+        "light": "Světlo, které tu máš sdílet, žije v tomto spojení: „{tone_essence}“ a „{seal_essence}“. Tón „{tone}“ tě vyzývá: {tone_action}; pečeť „{seal}“ ti k tomu dává prostředek — {seal_action}. To jsou tvé vlastní dveře k velké otázce, na kterou tvůj podpis odpovídá.",
+        "wave_theme": "{wave}: jsi na {pos}. pozici — v 13denním oblouku zasvěcení, který vede podstata pečeti „{seal}“ ({essence}).",
+        "gift_guide": "Vyšší síla, která ti osvětluje cestu. Stejný tón, stejná barva — když váháš, obrať se k této energii a cesta se vyjasní.",
+        "label_guide": "Průvodce (vedoucí síla)", "label_analog": "Analog (podpora)",
+        "label_antipode": "Antipod (posílení)", "label_occult": "Okultní (skryté)",
+        "gift_antipode": "Tření, které tě brousí. Stejný tón, opačná pečeť — tato energie tě vybízí začlenit to, v čem se cítíš nejméně doma.",
+        "gift_analog": "Tvůj přirozený spojenec. Stejný tón, doplňující pečeť — s touto energií se těžké stává lehkým a tvé silné stránky se ti zrcadlí zpět.",
+        "gift_occult": "Poklad, který neseš pod povrchem. Opačný tón i opačná pečeť — tvá neviditelná síla, kterou nejčastěji vidí druzí.",
+        "affirmation": "Jsem {headline}. Dnes chci {tone_action} skrze kvalitu „{seal_essence}“ a {seal_action} s oporou v kvalitě „{tone_essence}“.",
+        "morning": "Začni otázkou svého tónu: „{question}“ Pobuď s ní tři nádechy, než sáhneš po telefonu.",
+        "midday": "Všímej si, kde kolem tebe žije podstata pečeti „{seal}“ — {essence}: v rozhovorech, v počasí, ve tvých vlastních rukou.",
+        "evening": "Zamysli se: podařilo se mi dnes vyjádřit tón „{tone}“? Kde se mi podařilo {tone_action}? Kde se na to zapomnělo?",
+    },
+    # Hindi: names sit before a postposition or inside “…”; essence / power are nouns;
+    # action is a "-ना" infinitive at the end of a clause (after a dash). Polite "आप",
+    # gender-neutral phrasing (no करते/करती हैं about the user).
+    "hi": {
+        "intro": "आप 260 में से किन {kin} हैं: {headline}, माया भाषा में {maya}। यह आपका गैलेक्टिक हस्ताक्षर है — वह सटीक सुर, जो आपके आने के दिन ब्रह्मांड में गूँज रहा था।",
+        "tone": "आपका गैलेक्टिक स्वर “{tone}” है — तरंग का स्वर क्रमांक {n}; इसका सार है {essence}। {theme} यह स्वर आपसे एक निर्णायक प्रश्न पूछता है: “{question}” इस स्वर को सचेत होकर जीने का अर्थ है — “{power}” के सहारे {action}।",
+        "seal": "आपकी सौर मुद्रा {seal} ({maya}) है। {theme} इस मुद्रा का सार है {essence}; आपका उपहार है — “{power}” के सहारे {action}। आपकी मुद्रा का रंग {colour} है, इसलिए आप इस परिवार से हैं: {family}।",
+        "family": "आप {family_name} के सदस्य हैं, और गैलेक्टिक स्पेक्ट्रम में आपकी भूमिका है: {function}। {chrom_theme}। त्ज़ोल्किन में आपका प्रवेश-द्वार है {castle_name} — वह कक्ष, जिसका विषय है {castle_function}। {castle_theme}",
+        "wave": "अपने जन्म के 13 दिनों के चक्र को पास से देखें, तो आप “{wave_name}” में क़दम {pos} पर हैं। यह तरंग “{wave_seal}” मुद्रा का सार खोलती है — {essence}, और इसमें आपका स्थान इस चाप में “{tone}” स्वर की अभिव्यक्ति है।",
+        "oracle": "आपकी दैववाणी आपके अपने किन के चारों ओर अनुनाद का एक क्रॉस है। आपका गाइड है {g} (किन {gk}) — वह उच्च शक्ति, जो आपके चुनावों को दिशा देती है। सहारा देने वाला एनालॉग है {a} (किन {ak}) — वह ऊर्जा, जिसमें आपके लिए सब कुछ सहजता से बहता है। मज़बूती देने वाला एंटीपोड है {b} (किन {bk}) — वह घर्षण, जो आपको संपूर्णता की ओर ले जाता है। छिपा हुआ ऑकल्ट उपहार है {c} (किन {ck}) — वह अचेतन ख़ज़ाना, जो आपके भीतर है और जिसे अक्सर दूसरे आपसे पहले देख लेते हैं।",
+        "light": "जिस प्रकाश को बाँटना आपके हिस्से आया है, वह इस मिलन में बसता है: “{tone_essence}” और “{seal_essence}”। “{tone}” स्वर आपको पुकारता है — {tone_action}; “{seal}” मुद्रा इसके लिए माध्यम देती है — {seal_action}। यह उस बड़े प्रश्न तक पहुँचने का आपका अपना द्वार है, जिसका उत्तर आपका गैलेक्टिक हस्ताक्षर आपके जीवन के ज़रिए देता है।",
+        "wave_theme": "{wave}: आप स्थान {pos} पर हैं — यह 13 दिनों का चक्र है, दीक्षा का एक चाप, जिसकी अगुवाई “{seal}” मुद्रा का सार ({essence}) करता है।",
+        "gift_guide": "वह उच्च शक्ति, जो आपकी राह रोशन करती है। वही स्वर, वही रंग — जब मन दुविधा में हो, इस ऊर्जा की ओर मुड़ें, राह साफ़ हो जाएगी।",
+        "label_guide": "गाइड (मार्गदर्शक शक्ति)", "label_analog": "एनालॉग (सहारा)",
+        "label_antipode": "एंटीपोड (मज़बूती)", "label_occult": "ऑकल्ट (छिपा हुआ)",
+        "gift_antipode": "वह घर्षण, जो आपको निखारता है। वही स्वर, विपरीत मुद्रा — यह ऊर्जा आपको उस हिस्से को अपनाने के लिए प्रेरित करती है, जो आपके लिए सबसे कम जाना-पहचाना है।",
+        "gift_analog": "आपका स्वाभाविक साथी। वही स्वर, पूरक मुद्रा — इस ऊर्जा के साथ भारी लगने वाली बात हल्की हो जाती है, और आपकी ताक़तें आपको लौटकर दिखती हैं।",
+        "gift_occult": "सतह के नीचे छिपा आपका ख़ज़ाना। विपरीत स्वर और विपरीत मुद्रा — आपकी अनदेखी शक्ति, जो अक्सर दूसरों को सबसे साफ़ दिखती है।",
+        "affirmation": "मैं {headline} हूँ। आज मेरा इरादा है — “{seal_essence}” के सहारे {tone_action}, और “{tone_essence}” के साथ {seal_action}।",
+        "morning": "अपने स्वर के प्रश्न से दिन शुरू करें: “{question}” फ़ोन उठाने से पहले तीन साँसों तक उसके साथ ठहरें।",
+        "midday": "ग़ौर करें कि “{seal}” मुद्रा का सार — {essence} — आपके आस-पास कहाँ झलकता है: बातचीत में, मौसम में, आपके अपने हाथों में।",
+        "evening": "सोचें: क्या आज “{tone}” स्वर मुझसे व्यक्त हो पाया? कहाँ {tone_action} संभव हुआ? कहाँ यह छूट गया?",
     },
 }

@@ -11,7 +11,7 @@ import transit_calculator as tc
 import transit_interpretations as ti
 from i18n import set_lang, _lang_var
 
-LANGS = ("en", "tr", "ru", "zh")
+LANGS = ("en", "tr", "ru", "zh", "cs", "hi")
 WHEN = datetime(2026, 12, 29, 12)
 BANNED = re.compile(r"challeng|zorlay|挑战|непрост|напряжённ", re.I)
 HEALTH = re.compile(r"therap|depress|\billness|disease|diagnos|terapi|depresyon|hastal|терапи|депресс|болезн|治疗|抑郁|疾病", re.I)
@@ -167,4 +167,8 @@ def test_generic_template_grammar_every_pair(lang):
                         assert not re.search(r"[A-Za-z]{4,}", body), body
                     if lang == "ru":
                         assert "(а)" not in body
-                    assert body.rstrip()[-1] in ".。", body
+                    if lang == "cs":
+                        assert "/a " not in body and "(a)" not in body, body
+                    if lang == "hi":
+                        assert "।।" not in body and ".।" not in body, body
+                    assert body.rstrip()[-1] in ".。।", body

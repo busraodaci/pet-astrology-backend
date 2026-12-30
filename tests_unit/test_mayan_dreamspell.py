@@ -85,7 +85,7 @@ def test_earth_and_colour_families():
     assert md.chromatic_family(20) == "polar" and md.chromatic_family(1) == "cardinal"
 
 
-@pytest.mark.parametrize("code", ["en", "tr", "ru", "zh"])
+@pytest.mark.parametrize("code", ["en", "tr", "ru", "zh", "cs", "hi"])
 def test_signature_fields(lang, code):
     lang(code)
     sig = mc.galactic_signature("1987-07-26")          # Kin 34
@@ -118,7 +118,7 @@ def _texts(obj, key=None):
         yield obj
 
 
-@pytest.mark.parametrize("code", ["en", "tr", "ru", "zh"])
+@pytest.mark.parametrize("code", ["en", "tr", "ru", "zh", "cs", "hi"])
 def test_no_challenge_words(lang, code):
     lang(code)
     for kin_date in ("1987-07-26", "1961-07-01", "2000-02-29", "1990-01-15"):
@@ -134,7 +134,7 @@ def test_no_challenge_words(lang, code):
 def test_locale_files_clean():
     import os
     d = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "locales")
-    for code in ("en", "tr", "ru", "zh"):
+    for code in ("en", "tr", "ru", "zh", "cs", "hi"):
         for f in os.listdir(os.path.join(d, code)):
             if f.startswith("mayan_data."):
                 txt = open(os.path.join(d, code, f), encoding="utf-8").read()

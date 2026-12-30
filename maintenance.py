@@ -19,6 +19,13 @@ machines running them at the same time is harmless.
    30 days later any copy that an older build installed on another device
    re-created is deleted too, and from then on at every run. The 30-day
    window gives old builds time to update before their data disappears.
+4. hash_legacy_reading_keys — GAP-45: rows written by server versions before
+   the keyed hashing (daily_usage.keys, reading_passes.subject_key, the
+   question echoed in oracle_quick_cards) are rewritten to the hashed form,
+   so no clear-text reading key survives the deploy. Bindings and passes of
+   the converted keys are renamed with them, so a reading paid for before
+   the deploy still re-opens for free. Only rows from the last ~2 days can
+   exist (TTL), so after the first run this finds nothing.
 """
 
 import asyncio
@@ -77,8 +84,53 @@ async def purge_migrated_copies(db, now: float = None) -> dict:
     }
 
 
+_HASHED_KEY_RE = r"^[^:]*:h1\."
+
+
+async def hash_legacy_reading_keys(db) -> int:
+    from reading_pass import (HASHED_PREFIX, is_hashed_credit_key,
+                              subject_key_hash, unlock_key_id)
+    changed = 0
+    filt = {"keys": {"$elemMatch": {"$not": {"$regex": _HASHED_KEY_RE}}}}
+    async for row in db.daily_usage.find(filt, {"_id": 1, "user_id": 1, "day": 1,
+                                                "keys": 1, "bindings": 1}):
+        keys, renamed = [], {}
+        for k in row.get("keys") or []:
+            if is_hashed_credit_key(k):
+                keys.append(k)
+                continue
+            feature, _, raw = str(k).partition(":")
+            new = f"{feature}:{subject_key_hash(raw)}"
+            keys.append(new)
+            renamed[unlock_key_id(k)] = unlock_key_id(new)
+        bindings = row.get("bindings") or {}
+        new_bindings = {renamed.get(b, b): v for b, v in bindings.items()}
+        # Only if the row is unchanged since we read it (a reading consumed
+        # meanwhile is not lost; the next run converts that row).
+        res = await db.daily_usage.update_one(
+            {"_id": row["_id"], "keys": row.get("keys"), "bindings": row.get("bindings")},
+            {"$set": {"keys": list(dict.fromkeys(keys)), "bindings": new_bindings}})
+        if not res.modified_count:
+            continue
+        for old, new in renamed.items():
+            await db.reading_passes.update_many(
+                {"user_id": row.get("user_id"), "unlock.day": row.get("day"), "unlock.key": old},
+                {"$set": {"unlock.key": new}})
+        changed += 1
+    async for p in db.reading_passes.find(
+            {"subject_key": {"$exists": True, "$not": {"$regex": "^" + HASHED_PREFIX.replace(".", "\\.")}}},
+            {"_id": 1, "subject_key": 1}):
+        await db.reading_passes.update_one(
+            {"_id": p["_id"]}, {"$set": {"subject_key": subject_key_hash(p.get("subject_key"))}})
+        changed += 1
+    res = await db.oracle_quick_cards.update_many(
+        {"result.question": {"$exists": True}}, {"$unset": {"result.question": ""}})
+    return changed + res.modified_count
+
+
 async def run_once(db) -> dict:
     out = {
+        "reading_keys_hashed": await hash_legacy_reading_keys(db),
         "minimised": await minimise_accounts(db),
         "unverified_purged": await purge_unverified_accounts(db),
         **await purge_migrated_copies(db),

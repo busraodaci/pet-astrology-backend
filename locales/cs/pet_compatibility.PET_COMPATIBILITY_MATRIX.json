@@ -1,0 +1,50 @@
+{
+ "Aries": {
+  "bonding_style": "Pouto stavíš na aktivní hře — baví tě energické činnosti a společná dobrodružství. Nejlépe se vám daří, když blízkost vzniká spontánně, v zážitcích, při kterých se něco děje.",
+  "care_approach": "Tvoje péče je dynamická: hodně pohybu a hraní, které zaměstná i hlavu. Režim držíš pružný a rychle se přizpůsobuješ tomu, co mazlíček zrovna potřebuje."
+ },
+ "Leo": {
+  "bonding_style": "Baví tě být středem světa svého mazlíčka a s radostí ho ukazuješ ostatním. Vřelé, něžné pouto tvoříš štědrou pozorností.",
+  "care_approach": "Štědrá, vřelá péče: oblíbené hračky, vlastní zvláštní místečko, fotky a spousta pochval. Dbáš na to, aby mazlíček věděl, že ho vidíš, a z každého malého úspěchu máš radost."
+ },
+ "Sagittarius": {
+  "bonding_style": "Spojuje vás chuť vyrážet na výpravy — baví tě objevovat venku a zkoušet spolu nové věci. Pouto roste ze společných objevů a ze svobody.",
+  "care_approach": "Svobodomyslný přístup, který mazlíčkovi nechává prostor pro samostatnost. Důraz na pobyt venku, cestování a pestré zážitky."
+ },
+ "Taurus": {
+  "bonding_style": "Stálost a spolehlivost — baví tě klidné chvíle spolu a fyzické pohodlí. Hluboké, trvalé pouto vzniká díky tomu, že jsi tu pořád stejně.",
+  "care_approach": "Stálá, spolehlivá péče zaměřená na pohodlí, pravidelný režim a kvalitu. Investuješ do útulných koutků a do času spolu, bez spěchu. Stabilita je pro tebe hodnota."
+ },
+ "Virgo": {
+  "bonding_style": "Soustředíš se na pozornou péči, uspořádaný denní řád a trpělivé společné učení. Pouto roste z drobných služeb a z toho, že praktické potřeby máš vždy pokryté.",
+  "care_approach": "Metodická péče se smyslem pro detail, čistotu a pohodlí. Držíš přehledný rozvrh a poznamenáváš si, co má mazlíček nejraději."
+ },
+ "Capricorn": {
+  "bonding_style": "Vztah s jasnou strukturou, hranicemi a očekáváními. Pouto roste ze spolehlivého režimu a z důvěry, která se buduje postupně.",
+  "care_approach": "Disciplinovaná péče s dlouhodobým plánem. Investuješ do kvalitního společného učení a stálého režimu. Mazlíčka vedeš s jasným cílem."
+ },
+ "Gemini": {
+  "bonding_style": "Vztah plný komunikace, hravé interakce a podnětů pro hlavu. Baví tě učit mazlíčka triky a vymýšlet hry.",
+  "care_approach": "Pestré činnosti a hry na přemýšlení drží věci zajímavé. Baví tě interaktivní hračky a hlavolamové misky na krmení. Společné schůzky s jinými zvířaty."
+ },
+ "Libra": {
+  "bonding_style": "Harmonické partnerství postavené na vzájemné náklonnosti a rovnováze. Pro vaše pouto vytváříš klidné, krásné prostředí.",
+  "care_approach": "Estetická péče, v níž hraje roli krása i pohodlí. V režimu hledáš harmonii. Při rozhodování bereš ohled na to, co má mazlíček rád."
+ },
+ "Aquarius": {
+  "bonding_style": "Jedinečné přátelství založené na vzájemném respektu a nezávislosti. Vážíš si mazlíčkovy osobnosti i všech jeho zvláštností.",
+  "care_approach": "Nápadité způsoby péče, které respektují mazlíčkovu povahu. Láká tě zkoušet netradiční přístupy a dveře otevíráš i zvířatům z útulku."
+ },
+ "Cancer": {
+  "bonding_style": "Vytváříš hluboká citová pouta a mazlíček je pro tebe člen rodiny. Pečuješ s velkou něhou a své zvířecí společníky chráníš.",
+  "care_approach": "Laskavá péče s citlivým okem pro emoce. Vytváříš bezpečný, útulný domov. Velmi pozorně reaguješ na mazlíčkovy nálady a projevy."
+ },
+ "Scorpio": {
+  "bonding_style": "Intenzivní, věrné pouto s hlubokým vzájemným porozuměním. Vzniká výlučný, ochranitelský vztah se silným citovým propojením.",
+  "care_approach": "Oddaná péče, která si všímá jemných potřeb a preferencí. Mazlíčkovy projevy čteš instinktivně. Chráníš ho s veškerou silou."
+ },
+ "Pisces": {
+  "bonding_style": "Intuitivní, empatické spojení plné citového porozumění. Pouto roste ze sdílených pocitů a něžné společnosti.",
+  "care_approach": "Intuitivní péče postavená na citovém spojení a empatii. Velmi citlivě vnímáš, co mazlíček potřebuje. Vytváříš klidné, zklidňující prostředí."
+ }
+}

@@ -94,7 +94,9 @@ app = FastAPI(
 app.state.db = db
 
 # Create a router with the /api prefix
-api_router = APIRouter(prefix="/api")
+# PassRoute: reading passes are bound / spent only after a successful answer (F1).
+from reading_pass import PassRoute
+api_router = APIRouter(prefix="/api", route_class=PassRoute)
 
 
 # Public privacy policy (linked from the App Store / Google Play listings).
@@ -139,23 +141,11 @@ _DATE_PREFIX = re.compile(r"^\d{4}-\d{2}-\d{2}")
 _TIME_RE = re.compile(r"^([01]?\d|2[0-3]):[0-5]\d(:[0-5]\d)?$")
 
 
-def _valid_birth_date(v: str) -> str:
-    """YYYY-MM-DD (a longer ISO timestamp is accepted), a real calendar
-    date, year 1800–2200 (the supported ephemeris range)."""
-    if not isinstance(v, str) or not _DATE_PREFIX.match(v):
-        raise ValueError("birth_date must be YYYY-MM-DD")
-    d = date_cls.fromisoformat(v[:10])
-    if not (1800 <= d.year <= 2200):
-        raise ValueError("birth_date out of range")
-    return v
-
-
-def _not_future(v: str) -> str:
-    """A person can't be born after today. "Today" is the latest calendar
-    day anywhere on Earth (UTC+14), so a birth today in any timezone passes."""
-    if date_cls.fromisoformat(v[:10]) > (datetime.now(timezone.utc) + timedelta(hours=14)).date():
-        raise ValueError("birth_date is in the future")
-    return v
+# Shared with the pet and persons routes (B3-07): format, range, not future.
+from birth_validation import (
+    valid_birth_date as _valid_birth_date, not_future as _not_future,
+    past_birth_date as _past_birth_date, optional_past_birth_date as _optional_past_birth_date,
+)
 
 
 def _valid_birth_time(v: Optional[str]) -> Optional[str]:
@@ -201,7 +191,8 @@ class SynastryRequest(BaseModel):
     # mapped by calculate_synastry.
     relationship_type: str = Field("romantic", max_length=30)
 
-    _d1 = field_validator("person1_birth_date", "person2_birth_date")(_valid_birth_date)
+    # Both people: format, range and not in the future (B3-07).
+    _d1 = field_validator("person1_birth_date", "person2_birth_date")(_past_birth_date)
     _t1 = field_validator("person1_birth_time", "person2_birth_time")(_valid_birth_time)
 
 
@@ -249,7 +240,7 @@ class LifeCyclesRequest(BaseModel):
     timezone_offset: float = Field(0.0, ge=-14, le=14)
     time_known: bool = True
 
-    _date = field_validator("birth_date")(_valid_birth_date)
+    _date = field_validator("birth_date")(_past_birth_date)
     _time = field_validator("birth_time")(_valid_birth_time)
 
 
@@ -278,6 +269,10 @@ class MayanTzolkinRequest(BaseModel):
     # Optional companion to compute resonance against (e.g. pet birth date).
     companion_birth_date: Optional[str] = None
     companion_name: Optional[str] = Field(None, max_length=100)
+
+    # B3-07: real, past dates only (a bad date used to reach the handler).
+    _date = field_validator("birth_date")(_past_birth_date)
+    _companion = field_validator("companion_birth_date")(_optional_past_birth_date)
 
 
 class TransitChartRequest(BaseModel):
@@ -471,6 +466,7 @@ async def oracle_draw_route(
     Free quick card (metered plans): the card of a paid/free quick-card
     unlock is remembered for that day, so re-opening it ("already unlocked")
     shows the same card instead of minting a new random one each time (N3).
+    Only the cards are kept (2 days), never the question.
     """
     try:
         db: AsyncIOMotorClient = fastapi_request.app.state.db
@@ -481,8 +477,8 @@ async def oracle_draw_route(
             quick_key = f"oracle_quick:{rp.get('user_id')}:{u.get('day')}:{u.get('key')}"
             kept = await db.oracle_quick_cards.find_one({"_id": quick_key}, {"_id": 0, "result": 1})
             if kept:
-                result = kept["result"]
-                return {"success": True, "saved_id": None, "reopened": True, **result}
+                return {"success": True, "saved_id": None, "reopened": True,
+                        **kept["result"], "question": request.question or ""}
 
         result = oracle_draw(
             question=request.question or "",
@@ -493,14 +489,18 @@ async def oracle_draw_route(
         )
         if quick_key:
             try:
+                # The cards only: the question text is never stored (GAP-45);
+                # quick_key is built from hashes (user id, day, hashed unlock key).
                 await db.oracle_quick_cards.insert_one({
-                    "_id": quick_key, "result": result,
+                    "_id": quick_key,
+                    "result": {k: v for k, v in result.items() if k != "question"},
                     "expires_at": datetime.now(timezone.utc) + timedelta(days=2),
                 })
             except DuplicateKeyError:      # a parallel first open won: show its card
                 kept = await db.oracle_quick_cards.find_one({"_id": quick_key}, {"_id": 0, "result": 1})
                 if kept:
-                    return {"success": True, "saved_id": None, "reopened": True, **kept["result"]}
+                    return {"success": True, "saved_id": None, "reopened": True,
+                            **kept["result"], "question": request.question or ""}
 
         saved_id = None
         if request.save:
@@ -980,7 +980,7 @@ app.add_middleware(
     allow_origins=[o.strip() for o in os.environ.get('CORS_ORIGINS', '*').split(',') if o.strip()],
     allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     allow_headers=["Authorization", "Content-Type", "X-Timezone", "X-Reading-Pass", "Accept-Language",
-                   "Idempotency-Key"],
+                   "Idempotency-Key", "X-App-Version"],
 )
 # Response language from Accept-Language (see i18n.current_lang).
 app.add_middleware(LanguageMiddleware)

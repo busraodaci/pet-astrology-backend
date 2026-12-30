@@ -1,0 +1,1300 @@
+{
+ "Sun": {
+  "1": {
+   "title": "Slunce v 1. domě",
+   "text": "Tvá identita je nezaměnitelná — do každé místnosti vstupuješ jako ty. Vymezit se je pro tebe nutnost; lidé rychle poznají tvou podstatu. Prostor k růstu: nechat místo i pro ostatní v místnosti.",
+   "keywords": [
+    "silná identita",
+    "sebevymezení",
+    "viditelnost"
+   ]
+  },
+  "2": {
+   "title": "Slunce ve 2. domě",
+   "text": "Identita se rodí z toho, čeho si ceníš a co budováš. Zdroje, talenty i samo tělo se stávají prodloužením tvého já. Úkol: rozlišit, co opravdu miluješ, a co jen držíš ze zvyku.",
+   "keywords": [
+    "vtělená identita",
+    "ukotvení v hodnotách",
+    "schopnost vydělávat"
+   ]
+  },
+  "3": {
+   "title": "Slunce ve 3. domě",
+   "text": "Identita se projevuje hlasem, učením a nejbližším okolím. Sourozenci, sousedé a každodenní psaní znamenají víc, než se zdá. Úkol: neztratit se v klábosení a najít svou vlastní pravdu.",
+   "keywords": [
+    "komunikace",
+    "zvídavost",
+    "místní kořeny"
+   ]
+  },
+  "4": {
+   "title": "Slunce ve 4. domě",
+   "text": "Identita zakořeněná v domově, rodině a vnitřních základech. Záříš, když pečuješ o to, co je tvoje; skutečné já žije v soukromí. Úkol: dovolit si i viditelnost — tvůj dar není jen pro nejužší kruh.",
+   "keywords": [
+    "zakořeněné já",
+    "soukromí",
+    "rodová linie"
+   ]
+  },
+  "5": {
+   "title": "Slunce v 5. domě",
+   "text": "Identita se projevuje hrou, uměním, romantikou a radostí z tvoření. Záříš, když něco vytváříš, vystupuješ nebo když miluješ. Úkol: hrát si dál, i když přijde odpovědnost.",
+   "keywords": [
+    "tvůrčí záře",
+    "hravost",
+    "výraznost"
+   ]
+  },
+  "6": {
+   "title": "Slunce v 6. domě",
+   "text": "Identita se buduje každodenní oddaností — prací, pohodou a rytmy péče o sebe. Záříš v drobných věcech udělaných dobře. Prostor k růstu: dopřát si odpočinek bez pocitu viny.",
+   "keywords": [
+    "oddané já",
+    "užitečnost",
+    "záře ve službě"
+   ]
+  },
+  "7": {
+   "title": "Slunce v 7. domě",
+   "text": "Identita se formuje v setkání s druhým. Partneři jsou zrcadla; sebe nacházíš tím, že tě někdo skutečně potká. Úkol: poznat se i v samotě — nejen skrze pohled druhého.",
+   "keywords": [
+    "vymezení skrze partnera",
+    "vztahová záře",
+    "diplomacie"
+   ]
+  },
+  "8": {
+   "title": "Slunce v 8. domě",
+   "text": "Identita se buduje proměnou a hloubkou. Záříš v podsvětí, kterému se jiní vyhýbají — v zármutku, tabu, sexualitě, sdílených zdrojích. Úkol: vystoupit i do obyčejného denního světla.",
+   "keywords": [
+    "hloubka",
+    "proměna",
+    "intenzita"
+   ]
+  },
+  "9": {
+   "title": "Slunce v 9. domě",
+   "text": "Identita zaměřená na smysl, cestu a širší pohled. Cestování, filozofie a učení utvářejí to, kým jsi. Prostor k růstu: vstřebat, co se naučíš, místo neustálého hledání dalšího obzoru.",
+   "keywords": [
+    "hledající já",
+    "rozpínavost",
+    "filozofie"
+   ]
+  },
+  "10": {
+   "title": "Slunce v 10. domě",
+   "text": "Identita je veřejná — tvá role ve světě je součástí toho, kým jsi. Kariéra a profese působí jako poslání. Úkol: já, které je skutečné i mimo veřejné jeviště.",
+   "keywords": [
+    "poslání",
+    "viditelnost",
+    "ctižádost"
+   ]
+  },
+  "11": {
+   "title": "Slunce v 11. domě",
+   "text": "Identita se formuje v komunitě a širším poli. Záříš skrze skupiny, ideje a přátelství — skrze budoucnost, kterou tvoříte společně. Úkol: být člověkem, ne jen přínosem.",
+   "keywords": [
+    "kolektivní záře",
+    "lidskost",
+    "pohled do budoucna"
+   ]
+  },
+  "12": {
+   "title": "Slunce ve 12. domě",
+   "text": "Identita žije za oponou — ve vnitřním životě, umění, oddanosti, v neviditelném. Možná záříš víc v soukromí než na veřejnosti. Úkol: věřit, že i skryté se počítá; viditelnost podle vlastních pravidel.",
+   "keywords": [
+    "skrytá záře",
+    "mystika",
+    "v zákulisí"
+   ]
+  }
+ },
+ "Moon": {
+  "1": {
+   "title": "Měsíc v 1. domě",
+   "text": "Nálady se ti zrcadlí ve tváři — cit a identita jsou propletené. Lidé vycítí tvé vnitřní počasí i bez jediného slova. Úkol: najít nádoby dost pevné, aby unesly, co cítíš.",
+   "keywords": [
+    "viditelné city",
+    "náladovost",
+    "citová přítomnost"
+   ]
+  },
+  "2": {
+   "title": "Měsíc ve 2. domě",
+   "text": "Citové bezpečí se buduje skrze zdroje, tělo a věci, kterých se můžeš dotknout. Pohodlí není luxus, ale potřeba. Úkol: rozlišit jistotu od hromadění.",
+   "keywords": [
+    "vtělený cit",
+    "touha po pohodlí",
+    "ukotvení v hodnotách"
+   ]
+  },
+  "3": {
+   "title": "Měsíc ve 3. domě",
+   "text": "Cítíš skrze rozhovor a psaní. Sourozenci, sousedé a každodenní řeč nesou silný citový náboj. Úkol: najít ticho uprostřed života plného slov.",
+   "keywords": [
+    "cit ve slovech",
+    "sourozenecké pouto",
+    "povídavé srdce"
+   ]
+  },
+  "4": {
+   "title": "Měsíc ve 4. domě",
+   "text": "Měsíc doma (ve 4. domě, svém přirozeném území). Rodina, domov, předkové a vnitřní základy jsou jádrem. Cítíš hluboké pouto ke kořenům — i když ty kořeny byly spletité.",
+   "keywords": [
+    "zakořeněný cit",
+    "pouto k domovu",
+    "rodová linie"
+   ]
+  },
+  "5": {
+   "title": "Měsíc v 5. domě",
+   "text": "Cítíš skrze tvořivost, romantiku, hru a děti. Radost je citovou výživou; vyjádření je tvůj způsob, jak prožitky zpracovat. Úkol: chránit svůj vnitřní život před předváděním.",
+   "keywords": [
+    "tvůrčí cit",
+    "hravost",
+    "romantické srdce"
+   ]
+  },
+  "6": {
+   "title": "Měsíc v 6. domě",
+   "text": "Cítíš skrze službu a rutinu. Každodenní projevy péče jsou tvým jazykem lásky. Stín: city se rozpustí v seznamech úkolů; úkolem je nechat cit být prostě citem.",
+   "keywords": [
+    "cit ve službě",
+    "ukotvení v rutině",
+    "péče o druhé"
+   ]
+  },
+  "7": {
+   "title": "Měsíc v 7. domě",
+   "text": "Citový život utváří partnerství. Nejvíc sebe cítíš ve dvou; čas o samotě může působit jako lehká prázdnota. Úkol: umět čerpat citovou oporu i ze sebe, nejen ze vztahů.",
+   "keywords": [
+    "cit ve dvou",
+    "vztahové srdce",
+    "důvěrnost"
+   ]
+  },
+  "8": {
+   "title": "Měsíc v 8. domě",
+   "text": "Cítíš hluboce, soukromě a proměňujícím způsobem. Citová intenzita je tvým médiem; povrchní city tě nudí. Úkol: neměřit lásku hloubkou utrpení.",
+   "keywords": [
+    "hluboký cit",
+    "intenzita",
+    "proměňující emoce"
+   ]
+  },
+  "9": {
+   "title": "Měsíc v 9. domě",
+   "text": "Citové naplnění skrze smysl, cestování a pohled na svět. V cizích místech se cítíš jako doma. Úkol: zakotvit na jednom místě dost dlouho, aby se ukázalo jeho bohatství.",
+   "keywords": [
+    "filozofické srdce",
+    "toulání",
+    "výživa smyslem"
+   ]
+  },
+  "10": {
+   "title": "Měsíc v 10. domě",
+   "text": "Vnitřní život se dotýká veřejné role — tvé nálady ovlivňují, jak tě lidé vidí. Profese má citovou váhu. Úkol: soukromá vnitřní svatyně, kterou svět nevidí.",
+   "keywords": [
+    "veřejný cit",
+    "srdce v poslání",
+    "viditelné nálady"
+   ]
+  },
+  "11": {
+   "title": "Měsíc v 11. domě",
+   "text": "Cítíš skrze přátele, skupiny a sdílené vize. Patřit do komunity je hluboká potřeba. Úkol: citová blízkost i za hranicí přátelského kruhu.",
+   "keywords": [
+    "výživa komunitou",
+    "pouto s přáteli",
+    "kolektivní srdce"
+   ]
+  },
+  "12": {
+   "title": "Měsíc ve 12. domě",
+   "text": "Citový život probíhá ve skrytých komnatách. Živí tě samota, umění a modlitba. Možná neseš zděděnou rodovou bolest, kterou nedokážeš úplně pojmenovat. Úkol: vynést nevědomé na světlo, aniž by se ztratilo tajemství.",
+   "keywords": [
+    "skrytý cit",
+    "mystické srdce",
+    "rodová paměť"
+   ]
+  }
+ },
+ "Mercury": {
+  "1": {
+   "title": "Merkur v 1. domě",
+   "text": "Identita se projevuje řečí, psaním a bystrou myslí. Lidé tě znají podle toho, co říkáš. Úkol: ticho jako zvolený nástroj, ne jako selhání slov.",
+   "keywords": [
+    "identita ve slovech",
+    "pohotový důvtip"
+   ]
+  },
+  "2": {
+   "title": "Merkur ve 2. domě",
+   "text": "Mysl zaměřená na zdroje, tělo a hodnoty. Dokážeš se k bohatství promluvit — i od něj odmluvit. Úkol: sladit slova o hodnotách se skutečnou zkušeností.",
+   "keywords": [
+    "finanční mysl",
+    "vtělené myšlení"
+   ]
+  },
+  "3": {
+   "title": "Merkur ve 3. domě",
+   "text": "Merkur doma. Mysl je na svém přirozeném území — rychlá, zvídavá, neposedná. Psaní, učení a rozhovory v blízkém okolí jsou nezbytné.",
+   "keywords": [
+    "přirozená komunikace",
+    "hbitá mysl"
+   ]
+  },
+  "4": {
+   "title": "Merkur ve 4. domě",
+   "text": "Mysl spjatá s domovem, rodinou a dědictvím. Možná sepíšeš rodinný příběh nebo předáš vědění předků. Úkol: doma umět i mlčet, nejen mluvit.",
+   "keywords": [
+    "rodinné vyprávění",
+    "zděděná mysl"
+   ]
+  },
+  "5": {
+   "title": "Merkur v 5. domě",
+   "text": "Mysl se projevuje tvořivostí, hrou, romantikou a dětmi. Myšlení je divadelní, vtipné, občas koketní. Úkol: hloubka vedle šarmu.",
+   "keywords": [
+    "tvůrčí mysl",
+    "hravý intelekt"
+   ]
+  },
+  "6": {
+   "title": "Merkur v 6. domě",
+   "text": "Mysl zaměřená na práci, pohodu, řemeslo a rutinu. Nejlépe přemýšlíš, když organizuješ. Stín: přílišné přemýšlení o těle; dar: praktické mistrovství.",
+   "keywords": [
+    "praktická mysl",
+    "intelekt ve službě"
+   ]
+  },
+  "7": {
+   "title": "Merkur v 7. domě",
+   "text": "Přemýšlíš v dialogu. Partnerství je místem, kde si brousíš myšlenky; možná si vybereš někoho, kdo je zrcadlem tvé mysli. Úkol: vlastní původní myšlenka ještě před rozhovorem.",
+   "keywords": [
+    "vztahová mysl",
+    "dialog"
+   ]
+  },
+  "8": {
+   "title": "Merkur v 8. domě",
+   "text": "Mysl zkoumá hloubku, tabu a skryté. Výzkum, psychologie a finanční strategie jsou ti vlastní. Úkol: vědět, kdy přestat pátrat a odpočinout si.",
+   "keywords": [
+    "pátravá mysl",
+    "psychologický vhled"
+   ]
+  },
+  "9": {
+   "title": "Merkur v 9. domě",
+   "text": "Mysl stvořená pro myšlení ve velkém — filozofii, cestování, učení. Přitahují tě cizí jazyky a myšlenky. Úkol: přesnost vedle širokého rozhledu.",
+   "keywords": [
+    "filozofická mysl",
+    "polyglot"
+   ]
+  },
+  "10": {
+   "title": "Merkur v 10. domě",
+   "text": "Veřejná mysl — tvé myšlenky utvářejí tvou kariéru. Psaní, mluvení a učení jako poslání. Úkol: soukromá mysl, která nemusí nic předvádět.",
+   "keywords": [
+    "veřejné myšlení",
+    "mysl v poslání"
+   ]
+  },
+  "11": {
+   "title": "Merkur v 11. domě",
+   "text": "Mysl naladěná na komunitu, budoucnost a sítě. Skupinové přemýšlení ti dodává energii. Úkol: nezávislé myšlení vedle společného brainstormingu.",
+   "keywords": [
+    "komunitní mysl",
+    "myšlení pro budoucnost"
+   ]
+  },
+  "12": {
+   "title": "Merkur ve 12. domě",
+   "text": "Mysl, která slyší nevědomí — místnosti, snu i předků. Jemná a obrazná. Úkol: převést to do mluvené řeči, aniž by se ztratilo tajemství.",
+   "keywords": [
+    "snová mysl",
+    "intuitivní myšlení"
+   ]
+  }
+ },
+ "Venus": {
+  "1": {
+   "title": "Venuše v 1. domě",
+   "text": "Okouzlíš každou místnost, do které vstoupíš. Krása je součástí tvého prvního dojmu; vztahovost je vetkaná do identity. Úkol: já, které je i pod tím kouzlem.",
+   "keywords": [
+    "přitažlivé kouzlo",
+    "půvab"
+   ]
+  },
+  "2": {
+   "title": "Venuše ve 2. domě",
+   "text": "Venuše doma (tradičně). Láska skrze smysly, hodnota skrze krásu. Často dar pro umění, peníze nebo smyslové potěšení. Úkol: „dost“ je skutečné slovo.",
+   "keywords": [
+    "smyslná láska",
+    "bohatství hodnot"
+   ]
+  },
+  "3": {
+   "title": "Venuše ve 3. domě",
+   "text": "Láska skrze rozhovor, sousedy, sourozence a každodenní psaní. Slova jsou erotická. Úkol: hluboká láska uprostřed rušného života plného slov.",
+   "keywords": [
+    "láska ve slovech",
+    "okouzlující řeč"
+   ]
+  },
+  "4": {
+   "title": "Venuše ve 4. domě",
+   "text": "Láska zakořeněná v domově a rodině. Vytváříš krásné prostory; na rodové linii záleží. Úkol: láska, která i v soukromých dnech zahrnuje také tebe.",
+   "keywords": [
+    "domácí láska",
+    "rodinná krása"
+   ]
+  },
+  "5": {
+   "title": "Venuše v 5. domě",
+   "text": "Láska se projevuje romantikou, uměním, hrou a dětmi. Potěšení bereš vážně. Úkol: láska, která vydrží i po prvotní jiskře.",
+   "keywords": [
+    "romantická láska",
+    "tvůrčí potěšení"
+   ]
+  },
+  "6": {
+   "title": "Venuše v 6. domě",
+   "text": "Láska skrze péči, opatrování a užitečnou laskavost. Služba je tvým jazykem lásky. Úkol: přijímat péči bez ucuknutí.",
+   "keywords": [
+    "láska ve službě",
+    "pečující oddanost"
+   ]
+  },
+  "7": {
+   "title": "Venuše v 7. domě",
+   "text": "Venuše doma (tradičně). Láska se projevuje partnerstvím, férovostí a krásou ve dvou. Manželství a závazné vztahy jsou jádrem. Úkol: neztratit v poutu sebe.",
+   "keywords": [
+    "partnerská láska",
+    "diplomatická náklonnost"
+   ]
+  },
+  "8": {
+   "title": "Venuše v 8. domě",
+   "text": "Láska skrze hloubku, proměnu a sdílené zdroje. Důvěru dáváš pomalu; blízkost, když přijde, je úplná. Úkol: nezaměňovat intenzitu za lásku samotnou.",
+   "keywords": [
+    "proměňující láska",
+    "hluboká blízkost"
+   ]
+  },
+  "9": {
+   "title": "Venuše v 9. domě",
+   "text": "Láska skrze cestu, filozofii a cizí světy. Vztahy na dálku, přitažlivost napříč kulturami. Úkol: nechat se také vybrat, nejen vybírat.",
+   "keywords": [
+    "filozofická láska",
+    "srdce poutníka"
+   ]
+  },
+  "10": {
+   "title": "Venuše v 10. domě",
+   "text": "Láska vetkaná do veřejného života. Partnery možná potkáváš skrze práci; na postavení a estetice záleží. Úkol: soukromí v lásce, ne jen pár na veřejnosti.",
+   "keywords": [
+    "veřejná láska",
+    "krása v poslání"
+   ]
+  },
+  "11": {
+   "title": "Venuše v 11. domě",
+   "text": "Láska skrze přátelství a sdílené ideje. Z přátel se mohou stát milenci; komunita je prostředím lásky. Úkol: důvěrná blízkost ve dvou vedle skupiny.",
+   "keywords": [
+    "láska z přátelství",
+    "lidské srdce"
+   ]
+  },
+  "12": {
+   "title": "Venuše ve 12. domě",
+   "text": "Láska skrze oddanost, umění, modlitbu a skryté. Lásku si možná necháváš pro sebe. Úkol: pustit lásku i do obyčejného denního světla, nejen do posvátného ústraní.",
+   "keywords": [
+    "tajná láska",
+    "oddaná krása"
+   ]
+  }
+ },
+ "Mars": {
+  "1": {
+   "title": "Mars v 1. domě",
+   "text": "Vůle je vidět. Pohybuješ se světem s razancí a nedáš se přehlédnout. Úkol: vybírat si své bitvy, místo vstupování do každého tření, které se nabízí.",
+   "keywords": [
+    "rázná přítomnost",
+    "identita bojovníka"
+   ]
+  },
+  "2": {
+   "title": "Mars ve 2. domě",
+   "text": "Energie zaměřená na zdroje — vydělávání, ochranu a budování bohatství. Může vzplanout majetnickost. Úkol: rozlišit boj ZA to, co je tvoje, od boje proti domnělé hrozbě.",
+   "keywords": [
+    "boj za zdroje",
+    "ochrana hodnot"
+   ]
+  },
+  "3": {
+   "title": "Mars ve 3. domě",
+   "text": "Čin skrze slova. Ostrý jazyk, zapálené debaty, plodné psaní. Úkol: ticho jako nástroj, ne jen slovní šermování.",
+   "keywords": [
+    "ostrá řeč",
+    "čin ve slovech"
+   ]
+  },
+  "4": {
+   "title": "Mars ve 4. domě",
+   "text": "Energie zaměřená na domov, rodinu a předky. Možná bojuješ za ochranu kořenů — nebo za útěk od nich. Úkol: mír uvnitř domova, nejen ve světě.",
+   "keywords": [
+    "ochrana domova",
+    "síla rodu"
+   ]
+  },
+  "5": {
+   "title": "Mars v 5. domě",
+   "text": "Čin se projevuje tvořivostí, romantikou, hrou a sportem. Usilování je součástí potěšení. Úkol: chránit děti i své výtvory před žárem vlastního zápalu.",
+   "keywords": [
+    "tvůrčí síla",
+    "vášnivost"
+   ]
+  },
+  "6": {
+   "title": "Mars v 6. domě",
+   "text": "Energie se projevuje prací a každodenní disciplínou. Vytrvalost, výkonnost, možná sklon k workoholismu. Úkol: uznat i odpočinek jako platný.",
+   "keywords": [
+    "pracovitost",
+    "pracovní nasazení"
+   ]
+  },
+  "7": {
+   "title": "Mars v 7. domě",
+   "text": "Čin skrze partnerství — někdy harmonický, často žhavý. Možná přitahuješ ohnivé partnery, nebo oni přitahují tebe. Úkol: vášeň bez souboje.",
+   "keywords": [
+    "bojovnost ve vztazích",
+    "vášnivé partnerství"
+   ]
+  },
+  "8": {
+   "title": "Mars v 8. domě",
+   "text": "Energie zaměřená na hloubku, tabu, sdílené zdroje a proměnu. Sex, moc a peníze nesou náboj. Úkol: odevzdání jako součást síly.",
+   "keywords": [
+    "síla hlubin",
+    "proměňující energie"
+   ]
+  },
+  "9": {
+   "title": "Mars v 9. domě",
+   "text": "Energie zaměřená na cestování, filozofii a velké projekty víry. Možné jsou i křížové výpravy. Úkol: cesty dokončovat, ne je jen začínat.",
+   "keywords": [
+    "filozofická síla",
+    "křížová výprava"
+   ]
+  },
+  "10": {
+   "title": "Mars v 10. domě",
+   "text": "Energie zaměřená na kariéru a veřejnou roli. Ctižádost, viditelnost, občas kontroverze. Úkol: sladit zápal se skutečným posláním, ne jen s postavením.",
+   "keywords": [
+    "ctižádostivý zápal",
+    "veřejná síla"
+   ]
+  },
+  "11": {
+   "title": "Mars v 11. domě",
+   "text": "Čin pro celek. Bojuješ za přátele, ideje a budoucnost. Úkol: nevyhořet pro vize, které se naplňují pomalu.",
+   "keywords": [
+    "boj za celek",
+    "síla pro lidi"
+   ]
+  },
+  "12": {
+   "title": "Mars ve 12. domě",
+   "text": "Energie se projevuje uměním, uzdravováním a skrytou prací. Přímý čin ti připadá hrubý. Stín: hněv obrácený dovnitř; úkol: najít čin, který respektuje jemnost.",
+   "keywords": [
+    "skrytá síla",
+    "umělecký zápal"
+   ]
+  }
+ },
+ "Jupiter": {
+  "1": {
+   "title": "Jupiter v 1. domě",
+   "text": "Růst je vidět na tvé osobě — štědrá přítomnost, široký úsměv, klasické „šťastné“ postavení. Stín: přemíra v těle či povaze.",
+   "keywords": [
+    "šťastná přítomnost",
+    "rozpínavé já"
+   ]
+  },
+  "2": {
+   "title": "Jupiter ve 2. domě",
+   "text": "Růst skrze zdroje a hodnoty. Často finanční štěstí nebo štědrost. Úkol: „dost“ je skutečné poučení.",
+   "keywords": [
+    "hojnost",
+    "štědrý výdělek"
+   ]
+  },
+  "3": {
+   "title": "Jupiter ve 3. domě",
+   "text": "Růst skrze učení, psaní a rozhovor. Rosteš díky sourozencům a sousedství. Úkol: hloubka uvnitř šíře.",
+   "keywords": [
+    "růst učením",
+    "hojnost slov"
+   ]
+  },
+  "4": {
+   "title": "Jupiter ve 4. domě",
+   "text": "Růst skrze domov a rodinu. Velký dům, velká rodina, velký rodový příběh. Úkol: nepřekrmovat to, co má zůstat štíhlé.",
+   "keywords": [
+    "rozkvět rodiny",
+    "zakořeněný růst"
+   ]
+  },
+  "5": {
+   "title": "Jupiter v 5. domě",
+   "text": "Růst skrze tvořivost, hru, romantiku a děti. Radost je učitelkou. Úkol: vyvážit potěšení praxí.",
+   "keywords": [
+    "tvůrčí hojnost",
+    "radostný růst"
+   ]
+  },
+  "6": {
+   "title": "Jupiter v 6. domě",
+   "text": "Růst skrze práci a službu. Často široké poslání v pomáhajících oborech. Stín: přepracování; dar: smysluplná práce.",
+   "keywords": [
+    "růst ve službě",
+    "hojnost v práci"
+   ]
+  },
+  "7": {
+   "title": "Jupiter v 7. domě",
+   "text": "Růst skrze partnerství. Svazek s někým moudrým, cizím nebo větším než život. Úkol: přijmout dar partnera, aniž by se z něj stalo zbožňování.",
+   "keywords": [
+    "růst ve vztahu",
+    "vztahový rozmach"
+   ]
+  },
+  "8": {
+   "title": "Jupiter v 8. domě",
+   "text": "Růst skrze hloubku, proměnu a sdílené zdroje. Pojištění, dědictví, léčivá práce. Stín: přílišná závislost na zdrojích druhých; dar: psychologická hloubka.",
+   "keywords": [
+    "růst do hloubky",
+    "proměňující bohatství"
+   ]
+  },
+  "9": {
+   "title": "Jupiter v 9. domě",
+   "text": "Jupiter doma. Růst skrze cestování, filozofii, učení a cizí země. Přirozený rozmach. Úkol: umět dorazit, nejen odjíždět.",
+   "keywords": [
+    "přirozený rozmach",
+    "filozofický růst"
+   ]
+  },
+  "10": {
+   "title": "Jupiter v 10. domě",
+   "text": "Růst skrze veřejnou roli a kariéru. Často „šťastné“ poslání. Stín: přerůst svou roli; dar: viditelný úspěch, z něhož mají užitek mnozí.",
+   "keywords": [
+    "veřejný rozmach",
+    "růst v poslání"
+   ]
+  },
+  "11": {
+   "title": "Jupiter v 11. domě",
+   "text": "Růst skrze komunitu, přátele a ideje. Síť vztahů jako bohatství. Úkol: chránit přátelství před vypočítavostí.",
+   "keywords": [
+    "hojnost komunity",
+    "růst pro lidi"
+   ]
+  },
+  "12": {
+   "title": "Jupiter ve 12. domě",
+   "text": "Růst skrze vnitřní život, ústraní a mystickou praxi. Skrytá štědrost, dávání v zákulisí. Úkol: přinést kus vnitřní hojnosti i do obyčejného dne.",
+   "keywords": [
+    "skrytý růst",
+    "mystická hojnost"
+   ]
+  }
+ },
+ "Saturn": {
+  "1": {
+   "title": "Saturn v 1. domě",
+   "text": "Disciplína je vidět v těle i povaze. Často tělesná zdrženlivost a vyzrálost nad svůj věk. Úkol: odlehčit břemeno, které neseš jako součást identity.",
+   "keywords": [
+    "sebekázeň",
+    "zralá přítomnost"
+   ]
+  },
+  "2": {
+   "title": "Saturn ve 2. domě",
+   "text": "Disciplína zaměřená na zdroje, tělo a hodnoty. Pomalé budování; lekce sebehodnoty. Úkol: vědět, že nejsi tím, co vlastníš nebo vyděláš.",
+   "keywords": [
+    "disciplína ve zdrojích",
+    "zasloužená hodnota"
+   ]
+  },
+  "3": {
+   "title": "Saturn ve 3. domě",
+   "text": "Disciplína zaměřená na mysl a řeč. Pomalý začátek v učení, z něhož se časem stává hluboké předávání vědění. Možná odpovědnost za sourozence. Úkol: důvěřovat vlastnímu myšlení.",
+   "keywords": [
+    "ukázněná mysl",
+    "strukturovaná řeč"
+   ]
+  },
+  "4": {
+   "title": "Saturn ve 4. domě",
+   "text": "Disciplína zaměřená na domov a předky. Těžká rodová linie, možná nepřítomný či přísný otec. Úkol: vybudovat domov, kam opravdu patříš, i když je potřeba ho vymyslet od základů.",
+   "keywords": [
+    "rodová struktura",
+    "domov z vlastních rukou"
+   ]
+  },
+  "5": {
+   "title": "Saturn v 5. domě",
+   "text": "Disciplína zaměřená na tvořivost, romantiku a děti. Pozdně rozkvétající radost; hra brána vážně. Úkol: nechat vnitřní dítě dýchat, aniž by vnitřní kritik řídil zkoušky.",
+   "keywords": [
+    "ukázněná tvořivost",
+    "zasloužená radost"
+   ]
+  },
+  "6": {
+   "title": "Saturn v 6. domě",
+   "text": "Saturn doma (ve své radosti). Disciplína je přirozená v práci, péči o sebe a řemesle. Mistrovství skrze každodenní praxi. Stín: obavy, zda je to dost dobré; dar: spolehlivá kompetence.",
+   "keywords": [
+    "přirozená pracovní disciplína",
+    "mistrovství řemesla"
+   ]
+  },
+  "7": {
+   "title": "Saturn v 7. domě",
+   "text": "Disciplína zaměřená na partnerství. Pozdní sňatek, věkový rozdíl nebo závazek jako poslání. Úkol: láska, která se nesmlouvá za jistotu.",
+   "keywords": [
+    "závazné partnerství",
+    "vztahová disciplína"
+   ]
+  },
+  "8": {
+   "title": "Saturn v 8. domě",
+   "text": "Disciplína zaměřená na hloubku, blízkost a sdílené zdroje. Pomalá důvěra; peníze brané vážně. Úkol: odevzdání vedle struktury.",
+   "keywords": [
+    "disciplína v hloubce",
+    "zasloužená důvěra"
+   ]
+  },
+  "9": {
+   "title": "Saturn v 9. domě",
+   "text": "Disciplína zaměřená na filozofii a smysl. Svůj pohled na svět si zasloužíš zkoušením. Autorita skrze dlouhé učení. Úkol: pokora před tajemstvím.",
+   "keywords": [
+    "zasloužená moudrost",
+    "filozofická disciplína"
+   ]
+  },
+  "10": {
+   "title": "Saturn v 10. domě",
+   "text": "Saturn doma (v radosti v 10. domě). Přirozené volání k veřejné roli, kariéře a mistrovství. Autorita přichází samozřejmě — a má odpovídající váhu. Úkol: já mimo veřejné jeviště.",
+   "keywords": [
+    "mistrovství v poslání",
+    "zasloužená autorita"
+   ]
+  },
+  "11": {
+   "title": "Saturn v 11. domě",
+   "text": "Disciplína zaměřená na komunitu a vizi budoucnosti. V kruhu přátel je na tobě role zodpovědné opory. Úkol: od komunity také přijímat, nejen jí sloužit.",
+   "keywords": [
+    "opora komunity",
+    "strukturovaná vize"
+   ]
+  },
+  "12": {
+   "title": "Saturn ve 12. domě",
+   "text": "Disciplína zaměřená na vnitřní život a skryté. Duchovní praxe jako struktura. Stín: příliš se stáhnout a snažit se ovládat to, čemu lze jen důvěřovat; dar: mystika s pevným tvarem.",
+   "keywords": [
+    "skrytá disciplína",
+    "strukturovaný duch"
+   ]
+  }
+ },
+ "Uranus": {
+  "1": {
+   "title": "Uran v 1. domě",
+   "text": "Identita je nekonvenční, nepředvídatelná, elektrizující. Nevejdeš se do žádné škatulky. Úkol: stabilita, ve které si rebel může odpočinout.",
+   "keywords": [
+    "nekonvenční já",
+    "elektrizující přítomnost"
+   ]
+  },
+  "2": {
+   "title": "Uran ve 2. domě",
+   "text": "Náhlé zvraty ve zdrojích, hodnotách a těle. Příjem může být nekonvenční (technologie, zakázky, průlom). Úkol: pevná půda uprostřed proměnlivosti.",
+   "keywords": [
+    "proměnlivé bohatství",
+    "převrat hodnot"
+   ]
+  },
+  "3": {
+   "title": "Uran ve 3. domě",
+   "text": "Mysl, která udeří jako blesk. Originální řeč i psaní. Neklidná, rychlá mysl. Úkol: klid vedle jiskry.",
+   "keywords": [
+    "bleskurychlá mysl",
+    "originální řeč"
+   ]
+  },
+  "4": {
+   "title": "Uran ve 4. domě",
+   "text": "Rozkolísané kořeny — časté stěhování, netradiční rodina, náhlé změny domova. Úkol: domov, který se dá nosit s sebou, utkaný z praxe spíš než z místa.",
+   "keywords": [
+    "rozkolísané kořeny",
+    "putující domov"
+   ]
+  },
+  "5": {
+   "title": "Uran v 5. domě",
+   "text": "Nekonvenční tvořivost, náhlá romance, překvapivé děti. Hra je elektrizující. Úkol: přicházet k práci i tehdy, když blesk inspirace neuhodí.",
+   "keywords": [
+    "elektrizující tvořivost",
+    "netradiční romance"
+   ]
+  },
+  "6": {
+   "title": "Uran v 6. domě",
+   "text": "Nekonvenční práce, neobvyklé denní rytmy, průlomy v rutině. Stín: neklid v rutině; dar: inovace obyčejné práce.",
+   "keywords": [
+    "převrat v práci",
+    "netradiční rutiny"
+   ]
+  },
+  "7": {
+   "title": "Uran v 7. domě",
+   "text": "Náhlá partnerství, netradiční svazky, průlomové vztahy. Potřeba svobody uvnitř lásky. Úkol: vydržet i v klidném, ustáleném období.",
+   "keywords": [
+    "netradiční partnerství",
+    "svobodné vztahy"
+   ]
+  },
+  "8": {
+   "title": "Uran v 8. domě",
+   "text": "Náhlé proměny, neobvyklá blízkost, průlom ve sdílených zdrojích. Tabu prolomená poctivě. Úkol: vstřebat jeden blesk dřív, než udeří další.",
+   "keywords": [
+    "proměňující zlom",
+    "blesk tabu"
+   ]
+  },
+  "9": {
+   "title": "Uran v 9. domě",
+   "text": "Náhlé cesty, nekonvenční filozofie, průlomové učení. Možná si vytvoříš vlastní víru. Úkol: nehonit novost jako náhradu pravdy.",
+   "keywords": [
+    "filozofický blesk",
+    "svobodné myšlení"
+   ]
+  },
+  "10": {
+   "title": "Uran v 10. domě",
+   "text": "Nekonvenční kariéra, náhlé veřejné zvraty, průlomové poslání. Stín: nestálost ve veřejné roli; dar: průkopnická práce, která otevírá dveře druhým.",
+   "keywords": [
+    "průkopnická kariéra",
+    "veřejný převrat"
+   ]
+  },
+  "11": {
+   "title": "Uran v 11. domě",
+   "text": "Uran doma. Přirozená vize; komunita jako inovace. Přátelé z mnoha světů. Úkol: zakořeněné vztahy vedle otevřených sítí.",
+   "keywords": [
+    "přirozená vize",
+    "inovativní komunita"
+   ]
+  },
+  "12": {
+   "title": "Uran ve 12. domě",
+   "text": "Náhlé vhledy z nevědomí. Mystické průlomy, překvapivé duchovní zážitky. Úkol: vstřebávat je bez odpojení od sebe.",
+   "keywords": [
+    "mystický vhled",
+    "skrytý blesk"
+   ]
+  }
+ },
+ "Neptune": {
+  "1": {
+   "title": "Neptun v 1. domě",
+   "text": "Identita je plynulá, snová, těžko uchopitelná. Lidé na tebe promítají své představy. Úkol: já dost pevné na to, aby projekce přijalo, aniž by se jimi stalo.",
+   "keywords": [
+    "plynulá identita",
+    "mystická přítomnost"
+   ]
+  },
+  "2": {
+   "title": "Neptun ve 2. domě",
+   "text": "Rozostřené zdroje — tajemství kolem peněz, zmatek v hodnotách, možná nerealistické finance. Úkol: jasný pohled tam, kde se bohatství potkává se smyslem.",
+   "keywords": [
+    "plynulé zdroje",
+    "mystika hodnot"
+   ]
+  },
+  "3": {
+   "title": "Neptun ve 3. domě",
+   "text": "Obrazotvorná mysl, poetická řeč, rozmazané detaily. Snová komunikace. Úkol: přesnost vedle představivosti.",
+   "keywords": [
+    "poetická mysl",
+    "řeč v obrazech"
+   ]
+  },
+  "4": {
+   "title": "Neptun ve 4. domě",
+   "text": "Rodina s tajemstvím — nejasný příběh, idealizovaný nebo skrytý rodič, rodová mystika. Úkol: jasno ve vlastních kořenech, příběh po příběhu.",
+   "keywords": [
+    "mystické kořeny",
+    "rodinné tajemství"
+   ]
+  },
+  "5": {
+   "title": "Neptun v 5. domě",
+   "text": "Romantický idealismus, tvůrčí inspirace, vysněné děti. Umění jako oddanost. Stín: idealizace milenců; dar: umění, které otevírá srdce.",
+   "keywords": [
+    "romantická mystika",
+    "tvůrčí inspirace"
+   ]
+  },
+  "6": {
+   "title": "Neptun v 6. domě",
+   "text": "Služba jako oddanost, pečující práce, tichá citlivost pro všední život. Stín: rozostřené hranice v práci; dar: péče o to, co jiní nevidí.",
+   "keywords": [
+    "pečující práce",
+    "oddaná služba"
+   ]
+  },
+  "7": {
+   "title": "Neptun v 7. domě",
+   "text": "Partner jako zachránce či světec — nebo jako iluze. Romantický idealismus. Úkol: vidět skutečného člověka pod projekcí.",
+   "keywords": [
+    "idealizovaný partner",
+    "mystické pouto"
+   ]
+  },
+  "8": {
+   "title": "Neptun v 8. domě",
+   "text": "Mystická hloubka, jasnovidné vnímání, rozpouštění skrze blízkost. Možný zmatek ve sdílených zdrojích. Úkol: jasnost i v hlubinách.",
+   "keywords": [
+    "jasnovidná hloubka",
+    "proměňující rozpouštění"
+   ]
+  },
+  "9": {
+   "title": "Neptun v 9. domě",
+   "text": "Mystická filozofie, duchovní hledání, oddanost cizím tradicím. Možná následuješ guru. Úkol: rozlišování vedle odevzdání.",
+   "keywords": [
+    "mystická filozofie",
+    "duchovní hledání"
+   ]
+  },
+  "10": {
+   "title": "Neptun v 10. domě",
+   "text": "Veřejná role s mystickým či uměleckým rozměrem. Tvůj obraz se může rozostřit a lidé v tobě mohou vidět, co vidět chtějí. Úkol: jasné poslání pod oparem.",
+   "keywords": [
+    "mystické poslání",
+    "veřejný sen"
+   ]
+  },
+  "11": {
+   "title": "Neptun v 11. domě",
+   "text": "Přátelé jako spřízněné duše, komunita jako sangha. Idealizovaný kolektiv. Úkol: rozlišování ve skupinách; ne každá vize se naplní.",
+   "keywords": [
+    "komunitní mystika",
+    "kolektivní sen"
+   ]
+  },
+  "12": {
+   "title": "Neptun ve 12. domě",
+   "text": "Neptun doma. Mystika je ti vlastní od narození — hranice jsou prostupné odmalička. Silné sny, hluboký život modlitby, oceánské vědomí. Úkol: jasné hranice vedle otevřenosti.",
+   "keywords": [
+    "přirozená mystika",
+    "oceánské vědomí"
+   ]
+  }
+ },
+ "Pluto": {
+  "1": {
+   "title": "Pluto v 1. domě",
+   "text": "Identita se proměňuje napříč životem. Intenzivní přítomnost; lidé cítí tvou sílu. Úkol: nezaměňovat moc za kontrolu.",
+   "keywords": [
+    "proměňující přítomnost",
+    "intenzivní identita"
+   ]
+  },
+  "2": {
+   "title": "Pluto ve 2. domě",
+   "text": "Proměněné zdroje — jmění ztracené a znovu vybudované, hodnoty nově vymezené. Peníze jako moc. Úkol: sebehodnota nezávislá na majetku.",
+   "keywords": [
+    "proměna zdrojů",
+    "síla hodnot"
+   ]
+  },
+  "3": {
+   "title": "Pluto ve 3. domě",
+   "text": "Mysl, která jde do hloubky, slova, která mají váhu. Možný stín ve vztahu se sourozenci. Úkol: mluvit přesně, protože tvá slova mají sílu.",
+   "keywords": [
+    "hluboká mysl",
+    "mocná řeč"
+   ]
+  },
+  "4": {
+   "title": "Pluto ve 4. domě",
+   "text": "Rodina proměněná hloubkou, tajemstvími a bolestí generací. Možná právě ty uzdravíš rodovou linii. Úkol: neopakovat to, co přicházíš proměnit.",
+   "keywords": [
+    "uzdravení rodu",
+    "rodinná hloubka"
+   ]
+  },
+  "5": {
+   "title": "Pluto v 5. domě",
+   "text": "Tvořivost, romantika a děti zasažené intenzitou. Umění, které znepokojuje i léčí. Úkol: hra vedle hloubky.",
+   "keywords": [
+    "proměňující tvořivost",
+    "intenzivní romance"
+   ]
+  },
+  "6": {
+   "title": "Pluto v 6. domě",
+   "text": "Práce a každodenní péče procházejí proměnou. Možná cesta léčitelství. Krize jako katalyzátor. Úkol: jemnost uprostřed důslednosti.",
+   "keywords": [
+    "proměna v práci",
+    "léčitelská cesta"
+   ]
+  },
+  "7": {
+   "title": "Pluto v 7. domě",
+   "text": "Partnerství jako proměna. Intenzivní pouta, možná hra o moc, láska jako alchymie. Úkol: neztratit sebe ve splývání.",
+   "keywords": [
+    "proměňující pouto",
+    "důvěrná síla"
+   ]
+  },
+  "8": {
+   "title": "Pluto v 8. domě",
+   "text": "Pluto doma. Přirozená práce s hloubkou. Sex, konce a znovuzrození, tabu a sdílené zdroje jsou tvým územím. Úkol: vnést do tmy trochu světla.",
+   "keywords": [
+    "přirozená hloubka",
+    "proměňující síla"
+   ]
+  },
+  "9": {
+   "title": "Pluto v 9. domě",
+   "text": "Víra a smysl se napříč životem proměňují. Pohled na svět přetvořený zkušeností. Úkol: držet pravdu zlehka, i když její nalezení stálo hodně.",
+   "keywords": [
+    "proměna pravdy",
+    "filozofická hloubka"
+   ]
+  },
+  "10": {
+   "title": "Pluto v 10. domě",
+   "text": "Veřejná role v proměně; možná mocná kariéra. Možné střety s autoritou. Úkol: moc, která slouží, ne moc, která pohlcuje.",
+   "keywords": [
+    "veřejná síla",
+    "proměna poslání"
+   ]
+  },
+  "11": {
+   "title": "Pluto v 11. domě",
+   "text": "Komunita se proměňuje tvou přítomností. Přátelé skrze krize. Úkol: nedělat z každé skupiny politiku; některá přátelství jsou prostě přátelství.",
+   "keywords": [
+    "síla komunity",
+    "proměňující kolektiv"
+   ]
+  },
+  "12": {
+   "title": "Pluto ve 12. domě",
+   "text": "Skryté hlubiny, tajné proměny, hluboká práce s nevědomím. Na povrch vyplouvá to, co se dlouho neslo v hloubce. Úkol: vynést podzemní do poctivého denního světla.",
+   "keywords": [
+    "skrytá proměna",
+    "síla nevědomí"
+   ]
+  }
+ },
+ "North Node": {
+  "1": {
+   "title": "Severní uzel v 1. domě",
+   "text": "Směr duše: přihlas se k sobě. Přestaň mizet v druhých. Jižní uzel v 7. domě: starý vzorec přílišného spoléhání na partnerství.",
+   "keywords": [
+    "přihlášení k sobě",
+    "individuace"
+   ]
+  },
+  "2": {
+   "title": "Severní uzel ve 2. domě",
+   "text": "Směr duše: buduj vlastní zdroje, tělo a hodnoty. Jižní uzel v 8. domě: starý vzorec přílišné závislosti na sdílených zdrojích a hloubce druhých.",
+   "keywords": [
+    "vlastní zdroje",
+    "vtělení"
+   ]
+  },
+  "3": {
+   "title": "Severní uzel ve 3. domě",
+   "text": "Směr duše: blízká mysl, každodenní zvídavost, malé rozhovory. Jižní uzel v 9. domě: starý sklon považovat jednu velkou pravdu za celek.",
+   "keywords": [
+    "zvídavost",
+    "blízké okolí"
+   ]
+  },
+  "4": {
+   "title": "Severní uzel ve 4. domě",
+   "text": "Směr duše: domov, rodina, vnitřní základy. Jižní uzel v 10. domě: starý vzorec hledání identity skrze kariéru a veřejnou roli.",
+   "keywords": [
+    "práce s kořeny",
+    "soukromý domov"
+   ]
+  },
+  "5": {
+   "title": "Severní uzel v 5. domě",
+   "text": "Směr duše: přihlas se ke své tvůrčí radosti. Osobní vyjádření. Jižní uzel v 11. domě: starý sklon schovávat se ve skupině.",
+   "keywords": [
+    "tvůrčí odvaha",
+    "radost"
+   ]
+  },
+  "6": {
+   "title": "Severní uzel v 6. domě",
+   "text": "Směr duše: praktická služba, péče o tělo, každodenní řemeslo. Jižní uzel ve 12. domě: starý sklon rozplývat se v zachraňování či stahování se do ústraní.",
+   "keywords": [
+    "praktická služba",
+    "vtělení"
+   ]
+  },
+  "7": {
+   "title": "Severní uzel v 7. domě",
+   "text": "Směr duše: skutečné partnerství, férová výměna. Jižní uzel v 1. domě: starý zvyk jít automaticky vlastní cestou o samotě.",
+   "keywords": [
+    "partnerství",
+    "výměna"
+   ]
+  },
+  "8": {
+   "title": "Severní uzel v 8. domě",
+   "text": "Směr duše: odevzdání, blízkost, sdílené zdroje. Jižní uzel ve 2. domě: starý sklon příliš pevně držet to, co je „moje“.",
+   "keywords": [
+    "odevzdání",
+    "hloubka"
+   ]
+  },
+  "9": {
+   "title": "Severní uzel v 9. domě",
+   "text": "Směr duše: širší pohled, cesta, smysl. Jižní uzel ve 3. domě: starý sklon ztrácet se v drobnostech a v tom, co je nablízku.",
+   "keywords": [
+    "smysl",
+    "obzor"
+   ]
+  },
+  "10": {
+   "title": "Severní uzel v 10. domě",
+   "text": "Směr duše: přihlas se ke svému poslání a veřejné roli. Jižní uzel ve 4. domě: starý vzorec přílišného spoléhání na bezpečí domova.",
+   "keywords": [
+    "poslání",
+    "veřejná role"
+   ]
+  },
+  "11": {
+   "title": "Severní uzel v 11. domě",
+   "text": "Směr duše: kolektiv, vize budoucnosti, komunita. Jižní uzel v 5. domě: starý vzorec přílišného spoléhání na osobní uznání.",
+   "keywords": [
+    "kolektiv",
+    "budoucnost"
+   ]
+  },
+  "12": {
+   "title": "Severní uzel ve 12. domě",
+   "text": "Směr duše: odevzdání, rozpuštění, oddanost. Jižní uzel v 6. domě: starý vzorec přílišného spoléhání na řád a užitečnost.",
+   "keywords": [
+    "odevzdání",
+    "duch"
+   ]
+  }
+ },
+ "South Node": {
+  "1": {
+   "title": "Jižní uzel v 1. domě",
+   "text": "Známá půda: vlastní vůle, vlastní cesta, všechno po svém. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel v 7. domě tě zve nechat partnery a jiné pohledy spoluutvářet to, co děláš.",
+   "keywords": [
+    "soběstačnost",
+    "známá půda"
+   ]
+  },
+  "2": {
+   "title": "Jižní uzel ve 2. domě",
+   "text": "Známá půda: vlastní peníze, pohodlí a to, co už máš. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel v 8. domě tě zve sdílet, důvěřovat a nechat věci proměňovat společně s druhými.",
+   "keywords": [
+    "jistota",
+    "známá půda"
+   ]
+  },
+  "3": {
+   "title": "Jižní uzel ve 3. domě",
+   "text": "Známá půda: fakta, rozhovory a dobře známý každodenní okruh. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel v 9. domě tě zve hledat smysl, cestovat dál a zvolit si víru, podle které budeš žít.",
+   "keywords": [
+    "informace",
+    "známá půda"
+   ]
+  },
+  "4": {
+   "title": "Jižní uzel ve 4. domě",
+   "text": "Známá půda: domov, rodina a soukromý, chráněný život. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel v 10. domě tě zve vstoupit do veřejné role a vybudovat něco, co svět uvidí.",
+   "keywords": [
+    "domov",
+    "známá půda"
+   ]
+  },
+  "5": {
+   "title": "Jižní uzel v 5. domě",
+   "text": "Známá půda: osobní zábava, romantika a být středem pozornosti. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel v 11. domě tě zve věnovat své talenty přátelům, komunitě a společné budoucnosti.",
+   "keywords": [
+    "sebevyjádření",
+    "známá půda"
+   ]
+  },
+  "6": {
+   "title": "Jižní uzel v 6. domě",
+   "text": "Známá půda: práce, rutiny, užitečnost a opravování věcí. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel ve 12. domě tě zve odpočívat, důvěřovat tomu, co nelze naplánovat, a udělat místo vnitřnímu životu.",
+   "keywords": [
+    "užitečnost",
+    "známá půda"
+   ]
+  },
+  "7": {
+   "title": "Jižní uzel v 7. domě",
+   "text": "Známá půda: partneři, dohody a přizpůsobování se druhým. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel v 1. domě tě zve zjistit, co chceš ty, a podle toho jednat.",
+   "keywords": [
+    "přizpůsobivost",
+    "známá půda"
+   ]
+  },
+  "8": {
+   "title": "Jižní uzel v 8. domě",
+   "text": "Známá půda: intenzita, krize a to, co sdílíš s druhými. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel ve 2. domě tě zve budovat vlastní hodnoty a nacházet klid v jednoduchých věcech.",
+   "keywords": [
+    "intenzita",
+    "známá půda"
+   ]
+  },
+  "9": {
+   "title": "Jižní uzel v 9. domě",
+   "text": "Známá půda: velká přesvědčení, vzdálené obzory a mít vždy odpověď. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel ve 3. domě tě zve klást otázky, naslouchat a zachovat si zvědavost vůči tomu, co je blízko.",
+   "keywords": [
+    "přesvědčení",
+    "známá půda"
+   ]
+  },
+  "10": {
+   "title": "Jižní uzel v 10. domě",
+   "text": "Známá půda: kariéra, postavení a veřejná role. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel ve 4. domě tě zve pečovat o domov, kořeny a své soukromé city.",
+   "keywords": [
+    "postavení",
+    "známá půda"
+   ]
+  },
+  "11": {
+   "title": "Jižní uzel v 11. domě",
+   "text": "Známá půda: skupiny, ideje a splynutí s davem. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel v 5. domě tě zve vystoupit dopředu, tvořit a přihlásit se ke své vlastní radosti.",
+   "keywords": [
+    "skupina",
+    "známá půda"
+   ]
+  },
+  "12": {
+   "title": "Jižní uzel ve 12. domě",
+   "text": "Známá půda: ústraní, představivost a mizení v pozadí. Je to skutečná síla, a zároveň místo, kam se ze zvyku vracíš. Severní uzel v 6. domě tě zve dát své péči každodenní podobu: rutiny, tělo, užitečnou práci.",
+   "keywords": [
+    "ústraní",
+    "známá půda"
+   ]
+  }
+ },
+ "Chiron": {
+  "1": {
+   "title": "Chiron v 1. domě",
+   "text": "Rána: tělo, první dojem, samotný fakt bytí. Dar: pomáhat druhým znovu získat právo být.",
+   "keywords": [
+    "rána těla",
+    "uzdravující přítomnost"
+   ]
+  },
+  "2": {
+   "title": "Chiron ve 2. domě",
+   "text": "Rána: kolem hodnoty, peněz a vtělení. Dar: pomáhat druhým setkat se s vlastní hodnotou.",
+   "keywords": [
+    "rána sebehodnoty",
+    "uzdravení hodnot"
+   ]
+  },
+  "3": {
+   "title": "Chiron ve 3. domě",
+   "text": "Rána: v hlase, učení a sourozeneckém prostoru. Dar: pomáhat druhým najít jejich slova.",
+   "keywords": [
+    "rána hlasu",
+    "uzdravení komunikace"
+   ]
+  },
+  "4": {
+   "title": "Chiron ve 4. domě",
+   "text": "Rána: v rodině, mateřské péči, sounáležitosti. Dar: vytvářet bezpečí, jaké druzí nikdy nepoznali.",
+   "keywords": [
+    "rána rodiny",
+    "uzdravení bezpečím"
+   ]
+  },
+  "5": {
+   "title": "Chiron v 5. domě",
+   "text": "Rána: kolem toho být vidět, tvůrčího vyjádření, romantiky a dětí. Dar: podporovat druhé, když se rodí jejich tvořivost.",
+   "keywords": [
+    "rána viditelnosti",
+    "tvůrčí uzdravení"
+   ]
+  },
+  "6": {
+   "title": "Chiron v 6. domě",
+   "text": "Rána: v těle, práci a denní rutině. Dar: pečovat o to, co jiní odepsali.",
+   "keywords": [
+    "rána těla",
+    "uzdravení službou"
+   ]
+  },
+  "7": {
+   "title": "Chiron v 7. domě",
+   "text": "Rána: v partnerství a férovosti. Dar: držet prostor pro vztahové pravdy, které se těžko vyslovují.",
+   "keywords": [
+    "rána partnerství",
+    "vztahové uzdravení"
+   ]
+  },
+  "8": {
+   "title": "Chiron v 8. domě",
+   "text": "Rána: v důvěře, blízkosti a moci. Dar: provázet druhé jejich podsvětím.",
+   "keywords": [
+    "rána důvěry",
+    "uzdravení v hloubce"
+   ]
+  },
+  "9": {
+   "title": "Chiron v 9. domě",
+   "text": "Rána: ve víře, smyslu, příslušnosti k tradici. Dar: pomáhat druhým najít jejich vlastní pravdu.",
+   "keywords": [
+    "rána víry",
+    "uzdravení smyslem"
+   ]
+  },
+  "10": {
+   "title": "Chiron v 10. domě",
+   "text": "Rána: v autoritě, úspěchu, v tom, aby tě druzí brali vážně. Dar: s laskavostí podporovat ambice druhých.",
+   "keywords": [
+    "rána autority",
+    "uzdravení v poslání"
+   ]
+  },
+  "11": {
+   "title": "Chiron v 11. domě",
+   "text": "Rána: v sounáležitosti a jinakosti. Dar: dělat místo i pro další outsidery.",
+   "keywords": [
+    "rána sounáležitosti",
+    "uzdravení komunity"
+   ]
+  },
+  "12": {
+   "title": "Chiron ve 12. domě",
+   "text": "Rána: duchovní ztracenost, rodová bolest. Dar: přítomnost pro druhé v jejich vlastní ztracenosti.",
+   "keywords": [
+    "duchovní rána",
+    "uzdravení soucitem"
+   ]
+  }
+ }
+}

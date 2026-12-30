@@ -109,6 +109,23 @@ _COMMON = {
         "expires_text": "该验证码将在 15 分钟后失效。",
         "footer_html": "© Pet &amp; Astrology Codex · 宠物占星——让星空与你的伙伴相遇。",
     },
+    # Czech: a greeting without the name. A Czech greeting needs the vocative
+    # ("Ahoj, Petře!"), which can't be built reliably from free input, and the
+    # nominative ("Ahoj, Petr!") reads wrong.
+    "cs": {
+        "hi_html": "Ahoj!",
+        "hi_text": "Ahoj!",
+        "valid_html": "Kód platí <strong>15 minut</strong>.",
+        "expires_text": "Platnost kódu vyprší za 15 minut.",
+        "footer_html": "© Pet &amp; Astrology Codex · Astrologie pro mazlíčky: tam, kde se vesmír potkává s tvým parťákem.",
+    },
+    "hi": {
+        "hi_html": "नमस्ते {name},",
+        "hi_text": "नमस्ते {name},",
+        "valid_html": "यह कोड <strong>15 मिनट</strong> तक मान्य है।",
+        "expires_text": "यह कोड 15 मिनट में समाप्त हो जाएगा।",
+        "footer_html": "© Pet &amp; Astrology Codex · पालतू ज्योतिष, जहाँ ब्रह्मांड आपके साथी से मिलता है।",
+    },
 }
 
 # Per-kind copy in the other languages (English is _EMAIL_COPY above). The
@@ -192,6 +209,61 @@ _EMAIL_COPY_I18N = {
             "text_lead": "你的 Pet & Astrology Codex 邮箱更改验证码是",
         },
     },
+    # Czech: informal "ty"; present tense ("nežádáš ty") instead of a past
+    # tense that would agree with the reader's gender.
+    "cs": {
+        "verify": {
+            "subject": "Tvůj ověřovací kód pro Pet & Astrology Codex: {code}",
+            "subtitle": "Ověř svůj e-mail a pokračuj",
+            "intro": "Pomocí ověřovacího kódu níže potvrď svou e-mailovou adresu.",
+            "ignore": "Pokud účet Pet &amp; Astrology Codex nezakládáš ty, můžeš tento e-mail klidně ignorovat.",
+            "ignore_text": "Pokud účet Pet & Astrology Codex nezakládáš ty, můžeš tento e-mail klidně ignorovat.",
+            "text_lead": "Tvůj ověřovací kód pro Pet & Astrology Codex",
+        },
+        "reset": {
+            "subject": "Obnova hesla pro Pet & Astrology Codex: {code}",
+            "subtitle": "Obnov si heslo",
+            "intro": "Zadej kód níže v aplikaci a zvol si nové heslo.",
+            "ignore": "Pokud o obnovu hesla nežádáš ty, můžeš tento e-mail ignorovat: tvoje heslo zůstane beze změny.",
+            "ignore_text": "Pokud o obnovu hesla nežádáš ty, můžeš tento e-mail ignorovat: tvoje heslo zůstane beze změny.",
+            "text_lead": "Tvůj kód pro obnovu hesla v Pet & Astrology Codex",
+        },
+        "change": {
+            "subject": "Potvrď svůj nový e-mail pro Pet & Astrology Codex: {code}",
+            "subtitle": "Potvrď svou novou e-mailovou adresu",
+            "intro": "Zadej kód níže v aplikaci a potvrď tuto adresu jako svůj nový e-mail.",
+            "ignore": "Pokud o změnu e-mailu nežádáš ty, můžeš tento e-mail ignorovat: nic se nezmění.",
+            "ignore_text": "Pokud o změnu e-mailu nežádáš ty, můžeš tento e-mail ignorovat: nic se nezmění.",
+            "text_lead": "Tvůj kód pro změnu e-mailu v Pet & Astrology Codex",
+        },
+    },
+    # Hindi: polite "आप"; no verb agrees with the reader's gender.
+    "hi": {
+        "verify": {
+            "subject": "आपका Pet & Astrology Codex सत्यापन कोड: {code}",
+            "subtitle": "आगे बढ़ने के लिए अपना ईमेल सत्यापित करें",
+            "intro": "अपना ईमेल पता सत्यापित करने के लिए नीचे दिया गया कोड इस्तेमाल करें।",
+            "ignore": "अगर यह Pet &amp; Astrology Codex खाता आपने नहीं बनाया है, तो इस ईमेल को बेझिझक अनदेखा करें।",
+            "ignore_text": "अगर यह Pet & Astrology Codex खाता आपने नहीं बनाया है, तो इस ईमेल को बेझिझक अनदेखा करें।",
+            "text_lead": "आपका Pet & Astrology Codex सत्यापन कोड",
+        },
+        "reset": {
+            "subject": "अपना Pet & Astrology Codex पासवर्ड रीसेट करें: {code}",
+            "subtitle": "अपना पासवर्ड रीसेट करें",
+            "intro": "नया पासवर्ड चुनने के लिए ऐप में नीचे दिया गया कोड डालें।",
+            "ignore": "अगर पासवर्ड रीसेट करने का अनुरोध आपने नहीं किया है, तो इस ईमेल को अनदेखा करें: आपका पासवर्ड नहीं बदलेगा।",
+            "ignore_text": "अगर पासवर्ड रीसेट करने का अनुरोध आपने नहीं किया है, तो इस ईमेल को अनदेखा करें: आपका पासवर्ड नहीं बदलेगा।",
+            "text_lead": "आपका Pet & Astrology Codex पासवर्ड रीसेट कोड",
+        },
+        "change": {
+            "subject": "Pet & Astrology Codex के लिए अपने नए ईमेल की पुष्टि करें: {code}",
+            "subtitle": "अपने नए ईमेल पते की पुष्टि करें",
+            "intro": "इस पते को अपने नए ईमेल पते के रूप में पक्का करने के लिए ऐप में नीचे दिया गया कोड डालें।",
+            "ignore": "अगर ईमेल बदलने का अनुरोध आपने नहीं किया है, तो इस ईमेल को अनदेखा करें: कुछ भी नहीं बदलेगा।",
+            "ignore_text": "अगर ईमेल बदलने का अनुरोध आपने नहीं किया है, तो इस ईमेल को अनदेखा करें: कुछ भी नहीं बदलेगा।",
+            "text_lead": "आपका Pet & Astrology Codex ईमेल बदलने का कोड",
+        },
+    },
 }
 
 
@@ -229,6 +301,7 @@ def _build_verification_html(code: str, first_name: str = "", kind: str = "verif
     html_open = "<html>" if lang == "en" else f'<html lang="{"zh-CN" if lang == "zh" else lang}">'
     return f"""<!doctype html>
 {html_open}
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
   <body style="margin:0;padding:0;background:#0f0a1f;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background:#0f0a1f;padding:40px 16px;">
       <tr>
@@ -366,6 +439,18 @@ _NOTICE = {
                 "如果这是你本人的操作，无需再做任何事。"
                 "如果不是，请立即通过 {support} 联系我们。",
     },
+    "cs": {
+        "subject": "E-mailová adresa tvého účtu Pet & Astrology Codex se změnila",
+        "body": "E-mailová adresa tvého účtu Pet & Astrology Codex se změnila na {new}. "
+                "Pokud jde o tvou změnu, nemusíš nic dalšího dělat. "
+                "Pokud ne, hned nám napiš na {support}.",
+    },
+    "hi": {
+        "subject": "आपके Pet & Astrology Codex खाते का ईमेल पता बदल दिया गया है",
+        "body": "आपके Pet & Astrology Codex खाते का ईमेल पता बदलकर {new} कर दिया गया है। "
+                "अगर यह बदलाव आपने किया है, तो आगे कुछ करने की ज़रूरत नहीं है। "
+                "अगर नहीं, तो तुरंत {support} पर हमसे संपर्क करें।",
+    },
 }
 
 
@@ -388,7 +473,7 @@ def build_email_changed_notice(new_email: str, first_name: str = "",
     html_open = "<html>" if lang == "en" else f'<html lang="{"zh-CN" if lang == "zh" else lang}">'
     return {
         "subject": copy["subject"],
-        "html": (f"<!doctype html>\n{html_open}<body style=\"font-family:-apple-system,Segoe UI,Roboto,sans-serif;"
+        "html": (f"<!doctype html>\n{html_open}<head><meta charset=\"utf-8\"></head><body style=\"font-family:-apple-system,Segoe UI,Roboto,sans-serif;"
                  f"color:#1f2937;\">{greeting_html}<p>{html.escape(body)}</p>"
                  f"<p style=\"color:#9ca3af;font-size:12px;\">{common['footer_html']}</p></body></html>"),
         "text": f"{greeting_text}{body}\n\n— Pet & Astrology Codex",

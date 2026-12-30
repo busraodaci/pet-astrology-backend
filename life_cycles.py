@@ -135,6 +135,22 @@ TONE_TAGS: Dict[str, Dict[str, str]] = {
         "expansion / opportunity": "扩展／机遇",
         "soul reset": "灵魂重置",
     },
+    "cs": {
+        "threshold/integration": "práh / integrace",
+        "first threshold": "první práh",
+        "midpoint reckoning": "bilance v polovině cesty",
+        "closing threshold": "závěrečný práh",
+        "expansion / opportunity": "rozšíření / příležitost",
+        "soul reset": "restart duše",
+    },
+    "hi": {
+        "threshold/integration": "दहलीज़ / एकीकरण",
+        "first threshold": "पहली दहलीज़",
+        "midpoint reckoning": "आधे रास्ते का हिसाब",
+        "closing threshold": "समापन की दहलीज़",
+        "expansion / opportunity": "विस्तार / अवसर",
+        "soul reset": "आत्मा का रीसेट",
+    },
 }
 
 

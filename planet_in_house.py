@@ -257,7 +257,7 @@ def interpret_planet_in_house(planet: str, house: int) -> Dict:
     if planet in table and house in table[planet]:
         return dict(table[planet][house])
     if lang != "en":
-        kw = dict(planet=nl.planet(lang, planet), n=house,
+        kw = dict(planet=nl.planet(lang, planet), n=nl.house_n(lang, house),
                   area=nl.house_area(lang, house) or "")
         return {
             "title": nl.t(lang, "house_fallback_title", **kw),

@@ -18,7 +18,7 @@ from sabian_data import SABIAN_SYMBOLS
 from sabian_meanings import MEANINGS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LANGS = ("en", "tr", "ru", "zh")
+LANGS = ("en", "tr", "ru", "zh", "cs", "hi")
 
 
 def _norm(s):

@@ -460,8 +460,9 @@ def test_pass_renewal_after_midnight_is_free(mongo_db):
     if not zone:
         pytest.skip("no fixed-offset zone is just past midnight right now")
     mongo_db.users.update_one({"id": u["id"]}, {"$set": {"credit_timezone": zone}})
-    from reading_pass import subject_hash, birth_parts, unlock_key_id
-    key = "natal:person-1"
+    # Needs the server's JWT_SECRET in this process's env (keyed hashes, GAP-45).
+    from reading_pass import subject_hash, birth_parts, unlock_key_id, credit_key
+    key = credit_key("natal", "person-1")
     yesterday = (datetime.now(ZoneInfo(zone)) - timedelta(days=1)).strftime("%Y-%m-%d")
     birth = subject_hash(*birth_parts(NATAL))
     mongo_db.daily_usage.update_one({"user_id": u["id"], "day": yesterday}, {"$set": {

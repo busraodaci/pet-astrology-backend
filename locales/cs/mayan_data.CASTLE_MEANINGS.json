@@ -1,0 +1,32 @@
+{
+ "1": {
+  "name": "Červený východní hrad otáčení",
+  "direction": "Východ",
+  "function": "zrození, čerpání ze zdroje, začínání",
+  "theme": "Prvotní oheň. Tohle je komnata, v níž se poprvé zažehávají nové identity, nápady a podněty. Mít tu své místo znamená nést jiskru začátků — odvahu začít dřív, než je známý tvar."
+ },
+ "2": {
+  "name": "Bílý severní hrad křížení",
+  "direction": "Sever",
+  "function": "zjemňování, očišťování, učení",
+  "theme": "Komnata strážců moudrosti. Tady se syrový oheň Východu zkouší, zjemňuje a předává jako učení. Žít v tomto hradu znamená mít přirozený dar učit se i učit — sbírat poznání a předávat jasnost."
+ },
+ "3": {
+  "name": "Modrý západní hrad spalování",
+  "direction": "Západ",
+  "function": "proměna, uvolňování, konec a obnova",
+  "theme": "Komnata vnitřní alchymie. Cokoli se na Severu naučilo, tu shoří až na svou podstatu. Sedět tady znamená znát proměnu jako své přirozené prostředí — konce nejsou selhání, ale dveře."
+ },
+ "4": {
+  "name": "Žlutý jižní hrad dávání",
+  "direction": "Jih",
+  "function": "zrání, dospívání, obětování",
+  "theme": "Komnata plodnosti. Co se ukovalo na Západě, tu dozrává a nabízí se volně dál. Pobývat tady znamená, že štědrost je tvým výchozím pohybem — dělíš se o plody dřív, než o nich strom vůbec ví."
+ },
+ "5": {
+  "name": "Zelený středový hrad okouzlení",
+  "direction": "Střed",
+  "function": "synchronicita, magie, integrace",
+  "theme": "Skrytý pátý směr — střed kříže, kde se setkávají všechny čtyři. Čas se tu ohýbá a magie se stává všední. Mít místo v Zeleném hradu znamená žít blízko synchronicity, v hluboké integraci celé cesty."
+ }
+}

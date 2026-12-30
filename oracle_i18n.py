@@ -1,5 +1,5 @@
 """
-TR / RU / ZH sentence templates for the Oracle deck (oracle_deck.py).
+TR / RU / ZH / CS / HI sentence templates for the Oracle deck (oracle_deck.py).
 
 The English card text is glued from pieces ("{tone} {seal} arrives as {lens}
 — {essence} expressed through {tone essence}"), which only works with English
@@ -11,6 +11,8 @@ placed where it needs no inflection:
     RU  the card is referred to as «энергия» (feminine) so agreement never
         depends on the seal's gender; seal + tone names sit inside «…».
     ZH  no inflection needed.
+    CS  like RU: „Energie …“ (feminine), names inside „…“, lens after "jako".
+    HI  "“…” की ऊर्जा"; lens after a dash; postpositions never touch a name.
 
 The translated tables themselves (POSITION_LENSES, SPREADS) live in
 locales/<lang>/oracle_deck.*.json and are overlaid with locales.localized().
@@ -60,6 +62,37 @@ T: Dict[str, Dict[str, str]] = {
         ),
         "daily_meaning": "今日能量",
         "daily_short": "今天的牌是{headline}：本质是“{seal_essence}”，调性是“{tone_essence}”。今天可以带着这个问题：“{question}”",
+    },    # cs: the card is „Energie …“ (feminine), names inside „…“; lens is a nominative
+    # noun phrase after "jako"; verb_phase is a predicate after "tato karta".
+    "cs": {
+        "short": "Energie „{headline}“ k tobě přichází jako {lens}. V jádru je „{seal_essence}“, v projevu „{tone_essence}“.",
+        "essence": "V jádru této karty žije „{seal_essence}“. {seal_theme}",
+        "tone_line": "Tato karta v tónu „{tone}“ {verb}. Ptá se tě: „{question}“",
+        "sep": " ",
+        "guidance_random": "Každé vytažení je nový okamžik — karty ožily právě pro tebe a právě teď.",
+        "guidance_stateless": (
+            "Tyto karty platí pro dnešek. Když stejnou otázku položíš zítra, vytáhnou se nové "
+            "karty. Nech to, co přišlo, chvíli doznít — balíček odpovídá na to, na co se ptáš, "
+            "ne vždy na to, po čem toužíš."
+        ),
+        "daily_meaning": "Energie dne",
+        "daily_short": "Karta dne je „{headline}“: v jádru „{seal_essence}“, v tónu „{tone_essence}“. Otázka, kterou si můžeš nést celým dnem: „{question}“",
+    },
+    # hi: "“…” की ऊर्जा" (feminine); lens is a direct-case noun phrase after a dash;
+    # verb_phase is a predicate after "यह कार्ड" (masculine), without "।".
+    "hi": {
+        "short": "“{headline}” की ऊर्जा आपके पास इस रूप में आती है — {lens}। इसके मूल में “{seal_essence}” है, और इसकी अभिव्यक्ति में “{tone_essence}”।",
+        "essence": "इसके मूल में “{seal_essence}” का सार बसता है। {seal_theme}",
+        "tone_line": "“{tone}” स्वर में यह कार्ड {verb}। यह आपसे पूछता है: “{question}”",
+        "sep": " ",
+        "guidance_random": "हर बार कार्ड निकालना एक नया पल है — ये कार्ड अभी, सिर्फ़ आपके लिए जीवंत हुए हैं।",
+        "guidance_stateless": (
+            "आज के लिए ये कार्ड स्थिर हैं। कल वही प्रश्न फिर से पूछने पर नए कार्ड निकलेंगे। "
+            "जो आया है, उसके साथ कुछ देर ठहरें — डेक उसका उत्तर देता है जो पूछा गया है, "
+            "हमेशा उसका नहीं जो चाहा गया है।"
+        ),
+        "daily_meaning": "आज की ऊर्जा",
+        "daily_short": "आज का कार्ड है “{headline}”: इसके मूल में “{seal_essence}”, इसके स्वर में “{tone_essence}”। दिन भर साथ रखने के लिए एक प्रश्न: “{question}”",
     },
 }
 

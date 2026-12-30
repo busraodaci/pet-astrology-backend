@@ -350,6 +350,110 @@ _I18N = {
             "Sesquiquadrate": "压力缓慢累积，需要耐心。",
         },
     },
+    # CS: "tranzitní"/"natální" are soft adjectives (same form for every
+    # gender), so planet names stay nominative; houses as "{n}. domu" (genitive).
+    "cs": {
+        "title": "{tp} (tranzit) — {asp} — {np} (natální)",
+        "lead": "Tranzitní {tp} ({t_theme}) a natální {np}{where} teď tvoří {asp_acc}: {duration}.",
+        "where_sign": " ({sign_in})",
+        "house": "Nejvíc se to projeví v oblasti {n}. domu — „{area}“.",
+        "lens": "Teď je dobrá chvíle všimnout si: {lens}.",
+        "applying": "Aspekt ještě sílí a blíží se k přesnosti.",
+        "separating": "Aspekt už prošel bodem přesnosti a postupně slábne.",
+        "duration": {
+            "Moon": "potrvá to několik hodin", "Sun": "potrvá to několik dní",
+            "Mercury": "potrvá to několik dní", "Venus": "potrvá to několik dní",
+            "Mars": "potrvá to zhruba týden",
+            "Jupiter": "potrvá to několik týdnů, při retrográdním pohybu déle",
+            "Saturn": "jde o týdny a měsíce",
+            "Uranus": "jde o dlouhé období, často v několika průchodech",
+            "Neptune": "jde o dlouhé období, často v několika průchodech",
+            "Pluto": "jde o dlouhé období, často v několika průchodech",
+            "North Node": "jde o několik měsíců",
+        },
+        "default_duration": "potrvá to nějakou dobu",
+        "acc": {"Conjunction": "konjunkci", "Square": "kvadraturu", "Opposition": "opozici",
+                "Semisquare": "semikvadraturu", "Sesquiquadrate": "seskvikvadraturu"},
+        "themes": {
+            "Sun": ("životní síla a identita", "kde chceš zářit po svém"),
+            "Moon": ("citové počasí", "co tvůj vnitřní svět právě prožívá"),
+            "Mercury": ("myšlení a komunikace", "co chce být řečeno, napsáno nebo prozkoumáno"),
+            "Venus": ("láska, hodnoty a krása", "co tě přitahuje a čeho si ceníš"),
+            "Mars": ("vůle, čin a odvaha", "kam se chce pohnout tvoje vůle"),
+            "Jupiter": ("růst a příležitosti", "kde ti život dává víc prostoru"),
+            "Saturn": ("struktura a odpovědnost", "kde se od tebe čeká, že dozraješ"),
+            "Uranus": ("probuzení a změna", "kde se prodírá na povrch tvoje pravé já"),
+            "Neptune": ("představivost a duch", "kde měknou hranice a vynořuje se smysl"),
+            "Pluto": ("proměna a síla", "co je připravené odejít, aby mohlo vyrůst něco pravdivějšího"),
+            "North Node": ("směr duše", "kterým směrem rosteš"),
+            "South Node": ("zděděné dary", "co ti jde snadno a z čeho už vyrůstáš"),
+            "Ascendant": ("sebeprezentace a první dojem", "jak vstupuješ do světa a jak tě lidé vidí na první pohled"),
+            "Midheaven": ("poslání a veřejná role", "tvůj směr v práci a ve veřejném životě"),
+        },
+        "default": ("energie", "energie, která právě působí"),
+        "texture": {
+            "Conjunction": "Obě témata na čas splývají a navzájem se posilují.",
+            "Opposition": "Tah mezi nimi ukazuje, co žádá rovnováhu — často skrze druhé lidi.",
+            "Trine": "Podpora plyne snadno: dar už je tu, stačí ho využít.",
+            "Square": "Je to napětí, které učí: tření si žádá volbu nebo úpravu.",
+            "Sextile": "Otevírají se dveře: malý vědomý krok přinese viditelný pohyb.",
+            "Quincunx": "Témata do sebe sama nezapadnou, proto pomáhají malé, stálé úpravy.",
+            "Semisextile": "Jemné postrčení — sotva znatelné, ale skutečné.",
+            "Semisquare": "Lehký neklid si žádá trochu pozornosti.",
+            "Sesquiquadrate": "Tlak narůstá pomalu a žádá trpělivost.",
+        },
+    },
+    # HI: planet names are all masculine ("बना रहा है"); {n} is the oblique
+    # ordinal from natal_i18n.house_n ("चौथे भाव में").
+    "hi": {
+        "title": "{tp} (गोचर) — {asp} — {np} (जन्म कुंडली)",
+        "lead": "गोचर में चल रहा {tp} ({t_theme}) इस समय आपकी जन्म कुंडली के {np}{where} के साथ {asp_acc} बना रहा है — {duration}।",
+        "where_sign": " ({sign_in})",
+        "house": "इसका असर सबसे ज़्यादा {n} भाव में, यानी “{area}” के क्षेत्र में दिखता है।",
+        "lens": "यह ध्यान देने का अच्छा समय है: {lens}।",
+        "applying": "दृष्टि अभी बन रही है और सटीक बिंदु की ओर बढ़ रही है।",
+        "separating": "दृष्टि सटीक बिंदु पार कर चुकी है और धीरे-धीरे ढीली पड़ रही है।",
+        "duration": {
+            "Moon": "इसका असर कुछ घंटों तक रहता है", "Sun": "इसका असर कुछ दिनों तक रहता है",
+            "Mercury": "इसका असर कुछ दिनों तक रहता है", "Venus": "इसका असर कुछ दिनों तक रहता है",
+            "Mars": "इसका असर लगभग एक सप्ताह तक रहता है",
+            "Jupiter": "यह कुछ सप्ताहों का दौर है, वक्री होने पर इससे लंबा",
+            "Saturn": "यह हफ़्तों और महीनों का दौर है",
+            "Uranus": "यह एक लंबा दौर है, जो अक्सर कई चरणों में गुज़रता है",
+            "Neptune": "यह एक लंबा दौर है, जो अक्सर कई चरणों में गुज़रता है",
+            "Pluto": "यह एक लंबा दौर है, जो अक्सर कई चरणों में गुज़रता है",
+            "North Node": "यह महीनों का दौर है",
+        },
+        "default_duration": "इसका असर कुछ समय तक रहता है",
+        "themes": {
+            "Sun": ("जीवन-शक्ति और पहचान", "अपने ढंग से चमकने की आपकी चाह कहाँ है"),
+            "Moon": ("भावनाओं का मौसम", "आपके मन में इस समय क्या चल रहा है"),
+            "Mercury": ("विचार और संवाद", "क्या कहने, लिखने या सीखने लायक है"),
+            "Venus": ("प्रेम, मूल्य और सौंदर्य", "आपको क्या आकर्षित करता है और क्या प्रिय है"),
+            "Mars": ("ऊर्जा, कर्म और साहस", "आपकी इच्छाशक्ति किस दिशा में बढ़ना चाहती है"),
+            "Jupiter": ("विकास और अवसर", "जीवन आपको कहाँ ज़्यादा जगह दे रहा है"),
+            "Saturn": ("संरचना और ज़िम्मेदारी", "जीवन आपसे कहाँ परिपक्वता माँग रहा है"),
+            "Uranus": ("जागृति और बदलाव", "आपका असली रूप कहाँ से बाहर आ रहा है"),
+            "Neptune": ("कल्पना और आत्मा", "कहाँ सीमाएँ नरम हो रही हैं और अर्थ उभर रहा है"),
+            "Pluto": ("रूपांतरण और शक्ति", "क्या जाने को तैयार है, ताकि कुछ ज़्यादा सच्चा उग सके"),
+            "North Node": ("आत्मा की दिशा", "आपका विकास किस दिशा में हो रहा है"),
+            "South Node": ("विरासत में मिले गुण", "क्या आपको आसानी से आता है और किससे आगे बढ़ने का समय आ गया है"),
+            "Ascendant": ("आत्म-प्रस्तुति और पहली छाप", "दुनिया से आपकी मुलाक़ात कैसी होती है और लोग आपको पहली नज़र में कैसे देखते हैं"),
+            "Midheaven": ("पेशा और सार्वजनिक भूमिका", "काम और सार्वजनिक जीवन में आपकी दिशा"),
+        },
+        "default": ("ऊर्जा", "सक्रिय ऊर्जा"),
+        "texture": {
+            "Conjunction": "दोनों विषय कुछ समय के लिए एक हो जाते हैं और एक-दूसरे को बढ़ाते हैं।",
+            "Opposition": "इनके बीच का खिंचाव दिखाता है कि किस चीज़ को संतुलन चाहिए — अक्सर दूसरे लोगों के ज़रिए।",
+            "Trine": "सहारा आसानी से बहता है: उपहार यहीं है, बस उसका उपयोग करना है।",
+            "Square": "यह सिखाने वाला तनाव है: यह घर्षण कोई चुनाव या बदलाव माँगता है।",
+            "Sextile": "एक दरवाज़ा खुलता है: एक छोटा, सोचा-समझा क़दम साफ़ दिखने वाली हलचल लाता है।",
+            "Quincunx": "दोनों विषय अपने आप मेल नहीं खाते, इसलिए छोटे और लगातार समायोजन मदद करते हैं।",
+            "Semisextile": "यह एक हल्की-सी हलचल है — बहुत धीमी, पर असली।",
+            "Semisquare": "हल्की बेचैनी थोड़ा ध्यान माँगती है।",
+            "Sesquiquadrate": "दबाव धीरे-धीरे बढ़ता है और धैर्य माँगता है।",
+        },
+    },
 }
 
 
@@ -368,7 +472,7 @@ def _tail(lang: str, natal_house: Optional[int], phase: Optional[str],
     if natal_house:
         area = _house_area(lang, natal_house)
         if area:
-            out.append(L["house"].format(n=int(natal_house), area=area))
+            out.append(L["house"].format(n=nl.house_n(lang, natal_house), area=area))
     if lens:
         out.append(L["lens"].format(lens=lens))
     if phase in ("applying", "separating"):

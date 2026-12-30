@@ -1,0 +1,254 @@
+[
+ {
+  "face": "Průkopník",
+  "theme": "První jiskra — čistý začátek. Tam, kde většina lidí váhá, Průkopník vykročí vpřed s odvahou, která je spíš nevinná než vypočítavá. V neznámu je jako doma, vyšlapané cesty mu nesedí.",
+  "shadow": "Jedná dřív, než naslouchá; zaměňuje impulz za pravdu.",
+  "gift": "Zahajuje to, do čeho se nikdo jiný neodváží pustit.",
+  "pet_resonance": "Mazlíčci s tímto dekanem často přicházejí do lidského života přesně ve chvíli, kdy je potřeba odvahy. Doslova vedou — do místností, na cesty, k cizím lidem."
+ },
+ {
+  "face": "Šampion",
+  "theme": "Sebejistý projev vůle. Průkopníkova jiskra rozdmýchaná v plamen, který hřeje i ostatní. Rození performeři, vůdci, sportovci — lidé, jejichž přítomnost postaví celou místnost do pozoru. Vyzařuje z nich důvěra v sebe.",
+  "shadow": "Zaměňuje publikum za potvrzení; vystupování má přednost před přítomností.",
+  "gift": "Ztělesňuje odvahu, kterou jiní teprve hledají.",
+  "pet_resonance": "Tihle mazlíčci se rádi předvádějí — hrdě vykračují, dramaticky se protahují, pózují. Učí své lidi zabírat prostor."
+ },
+ {
+  "face": "Milující bojovník",
+  "theme": "Místo, kde se Mars potkává s Venuší. Divoký v lásce, něžný v boji. Milující bojovník se bije za to, na čem mu záleží, a vnáší vřelost i do těžkých chvil. Vášnivý, smyslný, ochranitelský.",
+  "shadow": "Zaměňuje intenzitu za intimitu; ve jménu lásky napáchá škody kolem sebe.",
+  "gift": "Miluje celým tělem; chrání bez podmínek.",
+  "pet_resonance": "Divoká věrnost spojená s hlubokou náklonností. Zachránci a mazlové v jednom."
+ },
+ {
+  "face": "Stavitel",
+  "theme": "Trpělivý, metodický, ukotvený v těle. Stavitel tvoří věci, které vydrží — domovy, zahrady, přátelství, kariéry. Důvěřuje pomalému času. Kde jiní spěchají, on tesá kámen.",
+  "shadow": "Tvrdohlavě vzdoruje nutné změně; zaměňuje setrvačnost za stabilitu.",
+  "gift": "Tvoří to, co přetrvá i jeho samotného.",
+  "pet_resonance": "Mazlíček, který si zabere jedno konkrétní místo a udělá z něj svatyni."
+ },
+ {
+  "face": "Pěstitel",
+  "theme": "Pečuje o to, co Stavitel započal. Pěstitel živí, prořezává, sytí — vyčte, co která věc potřebuje, a dá jí to. Často bývá hluboce spjatý s rostlinami, jídlem, zvířaty, tělem.",
+  "shadow": "Pečuje přes míru; láskou dusí to, co miluje.",
+  "gift": "Pomáhá lidem, projektům i tvorům dorůst do plnosti.",
+  "pet_resonance": "Tihle mazlíčci pod pozorností rozkvétají — a bez ní viditelně vadnou."
+ },
+ {
+  "face": "Správce",
+  "theme": "Ukázněný strážce. Správce opatruje rodovou linii, recept, zděděnou moudrost. Přijímá odpovědnost za to, co mu bylo svěřeno, a předává to dál neporušené. Tichá autorita.",
+  "shadow": "Ze strachu hromadí; odmítá pustit to, co už skončilo.",
+  "gift": "Předává dál napříč generacemi; zůstává věrný tomu, na čem záleží.",
+  "pet_resonance": "Staré duše. Mazlíčci, kteří působí jako navrátivší se předkové."
+ },
+ {
+  "face": "Posel",
+  "theme": "Most mezi světy. Posel nese informace, slova, signály — vidí souvislosti, které jiným unikají, a překládá je. Vtipný, zvídavý, v neustálém pohybu.",
+  "shadow": "Vyměňuje hloubku za šíři; nikdy se nezastaví dost dlouho, aby to všechno vstřebal.",
+  "gift": "Překládá mezi jazyky — doslovnými, citovými, kosmickými.",
+  "pet_resonance": "Hlasití, výrazní mazlíčci. Kočky, které vedou rozhovory; psi, kteří „vyprávějí příběhy“."
+ },
+ {
+  "face": "Dvojče",
+  "theme": "Ztělesnění polarity. Dvojče drží obě strany — světlo i stín, mysl i cit, vnitřek i vnějšek — aniž by si muselo vybírat. S paradoxem je mu dobře; vynucené jasnosti nedůvěřuje.",
+  "shadow": "Rozpolcuje se; jednomu člověku ukazuje jednu tvář, druhému jinou.",
+  "gift": "Prohlédne falešná dilemata; spojuje to, co jiní staví proti sobě.",
+  "pet_resonance": "Mazlíčci se dvěma zřetelnými náladami či „režimy“. Často žijí v páru s dalším zvířecím parťákem."
+ },
+ {
+  "face": "Svědek",
+  "theme": "Nestranný pozorovatel. Svědek vidí, aniž by se přikláněl na něčí stranu, pojmenovává, aniž by soudil. Rozený posluchač, novinář, terapeut. Už samotná jeho pozornost je darem.",
+  "shadow": "Pozoruje z bezpečné vzdálenosti; vyhýbá se tomu, aby byl viděn on sám.",
+  "gift": "Pozornost tak čistá, že se v jejím zrcadle ostatní nacházejí.",
+  "pet_resonance": "Mazlíček, který pozoruje. Ten, jehož pohled tě dokáže úplně odzbrojit."
+ },
+ {
+  "face": "Matka",
+  "theme": "Prvotní výživa. Matka sytí — těla, srdce, projekty. Vytváří bezpečí, drží prostor, pamatuje si narozeniny všech. Původní útočiště.",
+  "shadow": "Dává, dokud nezůstane prázdná; očekává vděčnost jako platidlo.",
+  "gift": "Vytváří bezpečí, v němž se ostatní bytosti mohou stát samy sebou.",
+  "pet_resonance": "Mazlíčci, kteří své lidi „mateří“ — nosí dárky, drží hlídku, nabízejí útěchu."
+ },
+ {
+  "face": "Nádoba",
+  "theme": "Schránka citů. Nádoba pojme emoce — vlastní i cizí — a nic nevylije. Je to přítel, za kterým ostatní přicházejí v krizi, místnost, kde se věci zpracují.",
+  "shadow": "Pojme toho příliš; stává se houbou, která se nikdy nevyždímá.",
+  "gift": "Proměňuje bolest druhých tím, že ji prostě unese.",
+  "pet_resonance": "Citliví mazlíčci; vstřebávají náladu svého člověka jako počasí."
+ },
+ {
+  "face": "Příliv",
+  "theme": "Rytmus citů. Příliv se pohybuje v cyklech — přibližuje se, stahuje se, vrací se. Jeho vnitřní počasí je upřímné, nikdy vyrobené. Učí ostatní moudrosti cyklů.",
+  "shadow": "Zaměňuje náladu za osobnost; nechá se vlnami stáhnout do spirály.",
+  "gift": "Žije podle vnitřního rytmu, ne podle vnějšího rozvrhu.",
+  "pet_resonance": "Mazlíčci se silným denním či sezónním rytmem. Ti, kteří tě naučí, kdy je čas na šlofíka."
+ },
+ {
+  "face": "Vládce",
+  "theme": "Vláda nad sebou. Vládce se zodpovídá jen své vlastní vnitřní autoritě. Není arogantní — je skutečně odpovědný. Ví, k čemu je na světě, a podle toho žije. Přitahuje bez námahy.",
+  "shadow": "Zaměňuje kontrolu za suverenitu; vládne tam, kde by měl být svědkem.",
+  "gift": "Ztělesňuje autoritu, kterou nikdo nemusí udělovat.",
+  "pet_resonance": "Mazlíčci, kteří si vyberou svého člověka sami, ne naopak."
+ },
+ {
+  "face": "Zářící",
+  "theme": "Štědrý jas. Zářící rozsvítí každou místnost, protože se nedrží zpátky. Jeho radost je nakažlivá. Snadno přiznává zásluhy, dělí se o reflektory, pozvedá druhé do vlastního tepla.",
+  "shadow": "Vřelost hraje, místo aby ji cítil; žije z uznání.",
+  "gift": "Svolení, aby zářili i ostatní.",
+  "pet_resonance": "Mazlíček, se kterým se na každém večírku seznámí všichni. Charisma v kožichu."
+ },
+ {
+  "face": "Hráč",
+  "theme": "Posvátná hra. Hráč si pamatuje, že život je hra. Tvůrčí oheň rozdělá z čehokoli — z nudy, smutku, radosti, potíží. Představivost je jeho přirozeným živlem.",
+  "shadow": "Neustálým vystupováním se vyhýbá hloubce; ostatní unaví.",
+  "gift": "Připomíná světu, že radost není volitelná.",
+  "pet_resonance": "Štěně, které tak úplně nedospělo. Hračky, bláznivé sprinty, nezbednosti."
+ },
+ {
+  "face": "Analytik",
+  "theme": "Přesná pozornost. Analytik si všimne toho, co většině unikne — vzorců, detailů, drobných chyb i drobných správností. Často tiše v zákulisí zajišťuje, aby věci opravdu fungovaly.",
+  "shadow": "Kritizuje pro kritiku samotnou; vady vidí rychleji než dary.",
+  "gift": "Pozornost, která najde opravu dřív, než se něco rozbije.",
+  "pet_resonance": "Mazlíčci, kteří si všimnou ÚPLNĚ VŠEHO — každé změny v denním režimu, každé nové vůně."
+ },
+ {
+  "face": "Léčitel",
+  "theme": "Láskyplná pozornost k drobným každodenním věcem. Léčitel spravuje — domovy, návyky, přátelství, rozbité systémy. Věří v malý každodenní čin a v dlouhý oblouk nápravy.",
+  "shadow": "Ztotožňuje se s rolí zachránce; potřebuje rozbité věci, aby se cítil užitečný.",
+  "gift": "Obnovuje to, co jiní už odepsali.",
+  "pet_resonance": "Mazlíčci, které to táhne k pečujícím lidem; zvířata, která utěšují; mazlíčci, kteří „vědí“."
+ },
+ {
+  "face": "Vidoucí",
+  "theme": "Rozpoznávání vzorců v nejjemnější podobě. Vidoucí čte pole — společenské, energetické, systémové — a pojmenuje, co se skutečně děje. Nejde o jasnovidectví, jen o neobvyklou přesnost.",
+  "shadow": "Vidí tak jasně, že se izoluje; osamělost analytické mysli.",
+  "gift": "Vyslovuje pravdu, kterou už všichni napůl tušili.",
+  "pet_resonance": "Mazlíčci, kteří „vědí věci“ — vnímají návštěvy, počasí, náladu v domě."
+ },
+ {
+  "face": "Diplomat",
+  "theme": "Urovnává rozpory. Diplomat vycítí atmosféru v místnosti a najde slova, díky nimž se znesvářené strany navzájem uslyší. Šarm ve službách skutečného spojení.",
+  "shadow": "Vyhýbá se konfliktu až do té míry, že zradí vlastní pravdu.",
+  "gift": "Staví mosty tam, kde jiní vidí jen zdi.",
+  "pet_resonance": "Mazlíčci-mírotvorci. Urovnávají vztahy mezi členy domácnosti."
+ },
+ {
+  "face": "Zrcadlo",
+  "theme": "Odraz toho druhého. Zrcadlo ukazuje lidem, kým skutečně jsou — někdy nechtěně, jindy záměrně. Vztahy jsou jeho hlavní školou.",
+  "shadow": "Stává se tím, s kým právě je; ztrácí své původní já.",
+  "gift": "V jeho přítomnosti se ostatní setkávají sami se sebou plněji.",
+  "pet_resonance": "Mazlíčci, kteří zrcadlí náladu svého člověka s až neuvěřitelnou přesností."
+ },
+ {
+  "face": "Smiřovatel",
+  "theme": "Širší pravda. Smiřovatel se vzdálí tak, až shora vidí obě strany — a konflikt se ukáže jako menší verze většího vzorce. Moudrý, aniž by kázal.",
+  "shadow": "Dává správné odpovědi na otázky, které nikdo nepoložil.",
+  "gift": "Drží celý obraz.",
+  "pet_resonance": "Klid uprostřed chaosu. Mazlíček, který v místnosti sníží teplotu."
+ },
+ {
+  "face": "Potápěč",
+  "theme": "Sestup do hloubky. Potápěč se nezastaví u povrchu; jde za otázkou až dolů. Je mu dobře se stínem, s tajemstvími, s nepohodlnou skutečností.",
+  "shadow": "Zaměňuje intenzitu za pravdu; je závislý na hlubinách.",
+  "gift": "Vynáší ze dna to, pro co si jiní nedojdou.",
+  "pet_resonance": "Mazlíčci, kteří unesou zármutek svých lidí. Často přicházejí v temných obdobích."
+ },
+ {
+  "face": "Alchymista",
+  "theme": "Proměna jako přirozený živel. Alchymista mění jedno v druhé — bolest v umění, hněv v čin, zármutek v moudrost. Jeho trápení málokdy přijde nazmar.",
+  "shadow": "Romantizuje utrpení; zaměňuje bolest za smysl.",
+  "gift": "Ukazuje, že změna je možná v jakékoli hloubce.",
+  "pet_resonance": "Mazlíčci adoptovaní z útulku nebo z těžkých začátků, z nichž se stanou majáky."
+ },
+ {
+  "face": "Fénix",
+  "theme": "Konce a obnovy. Fénix už v jednom životě mnohokrát nechal odejít staré já, staré lásky i staré jistoty. S každým koncem byl víc sám sebou. Konců se už nebojí.",
+  "shadow": "Pálí za sebou mosty jako rituál; stále začíná znovu.",
+  "gift": "Živý důkaz, že konce jsou dveřmi.",
+  "pet_resonance": "Mazlíčci, kteří přečkali velkou životní kapitolu a byli svědky znovuzrození."
+ },
+ {
+  "face": "Lučištník",
+  "theme": "Mířená moudrost. Lučištníkovy otázky vždy míří přesně — ptá se na to, na co se nikdo jiný neodváží, a už samotná otázka dá věci do pohybu. Zvídavý, aniž by byl povrchní.",
+  "shadow": "Zamíří a zapomene dotáhnout; miluje otázku, ne práci.",
+  "gift": "Správná otázka ve správnou chvíli.",
+  "pet_resonance": "Mazlíčci, kteří tahají za vodítko a dychtí k obzorům."
+ },
+ {
+  "face": "Poutník",
+  "theme": "Cesta za smyslem. Poutník hledá — napříč kulturami, knihami, učiteli, horami. Věří, že pravda se nachází cestou. Často mění země, tradice, identity.",
+  "shadow": "Stále na cestě; nikdy nedorazí; zaměňuje neklid za cestu.",
+  "gift": "Vrací se z cesty proměněný a užitečný ostatním.",
+  "pet_resonance": "Mazlíček na výlety autem. Přizpůsobí se kdekoli."
+ },
+ {
+  "face": "Učitel",
+  "theme": "Ukázněná pravda. Učitel cestu už prošel a teď ji předává. Není guru — je průvodce. Vysvětluje složité věci, aniž by je zjednodušoval.",
+  "shadow": "Učí tam, kde by víc pomohlo naslouchat; jistota se stává vězením.",
+  "gift": "Jeho slova mají váhu, protože je podpírá jeho život.",
+  "pet_resonance": "Mazlíčci se starou duší. Ti, kteří své lidi „vychovávají“."
+ },
+ {
+  "face": "Architekt",
+  "theme": "Vize v podobě. Architekt navrhuje — budovy, podniky, životy, budoucnosti. Myslí v desetiletích. To, co vypadá jako ctižádost, je ve skutečnosti oddanost dlouhému oblouku.",
+  "shadow": "Dokonale postaví nesprávný hrad; zapomene zkontrolovat základy.",
+  "gift": "Uskutečňuje to, co jiní jen načrtli.",
+  "pet_resonance": "Spolehlivý mazlíček. Předvídatelný, stálý, základ každodenních rituálů."
+ },
+ {
+  "face": "Hora",
+  "theme": "Vytrvalost. Hora zůstává. Bouřemi, ročními obdobími i změnami. Její pomalost není lenost — je to geologie. Čím se rozhodne být, tím se stane natrvalo.",
+  "shadow": "Odmítá se ohnout; kamení tam, kde bylo potřeba plynout.",
+  "gift": "Přítomnost, o kterou se ostatní mohou opřít bez ohlášení.",
+  "pet_resonance": "Mazlíček, který přečkal všechno a pořád je tady."
+ },
+ {
+  "face": "Stařešina",
+  "theme": "Suverénní moudrost získaná dlouhou cestou. Stařešina byl zlomen, znovu postaven a znovu zlomen — a teď nabízí, co ví, aniž by potřeboval, aby to bylo přijato. Autorita bez úzkosti.",
+  "shadow": "Hlídá bránu k tomu, co ho stálo tolik; nedovolí ostatním najít zkratky.",
+  "gift": "Svolení stárnout, selhat a znovu povstat.",
+  "pet_resonance": "Starší mazlíčci. Ti, jejichž mlčení naučí víc, než by dokázalo jakékoli štěbetání."
+ },
+ {
+  "face": "Vizionář",
+  "theme": "Krása nového. Vizionář vidí, co je možné, dávno předtím, než se to zdá uvěřitelné. Ve své době přehlížený, později doceněný. Ladí se na frekvenci, kterou většina ještě nezachytila.",
+  "shadow": "Žije v budoucnosti na úkor přítomnosti; izoluje se.",
+  "gift": "Přitahuje blíž to, co čekalo, až přijde.",
+  "pet_resonance": "Svérázní mazlíčci. Neobvyklá plemena, výstřední chování, jedinečné duše."
+ },
+ {
+  "face": "Osvoboditel",
+  "theme": "Prolamování vzorců. Osvoboditel si všimne nevyslovené klece a pojmenuje ji. Není to vzpoura — je to jasné vidění. Osvobozuje druhé tím, že se odmítá podílet na tom, co je nespravedlivé.",
+  "shadow": "Rozbije věci a odejde; zaměňuje rozvrat za osvobození.",
+  "gift": "Svolení, aby i ostatní opustili klec.",
+  "pet_resonance": "Nezávislí mazlíčci. Ti, kteří se odmítají nechat „vycvičit“, ale vycvičí tebe."
+ },
+ {
+  "face": "Orákulum",
+  "theme": "Kolektivní sen. Orákulum zachytí, co skupina cítí, dřív než skupina sama. Mluví za nevědomí místnosti. Často jde o umělce, léčitele či mystiky.",
+  "shadow": "Neustále jen přijímá a předává; nerozliší vlastní myšlenky od myšlenek místnosti.",
+  "gift": "Řekne právě to, co dovolí poli se pohnout.",
+  "pet_resonance": "Mazlíčci, kteří „vědí“ dřív, než se něco stane — návštěvy, bouřky, změnu nálady v domě."
+ },
+ {
+  "face": "Mystik",
+  "theme": "Ukázněné odevzdání. Mystik rozpouští malé já ve službě něčemu většímu. Modlitba, umění, oddanost, hluboká přítomnost. Jeho hloubka není chaos — je to praxe.",
+  "shadow": "Rozplývá se v druhých; ztrácí hranici, která chrání jeho dar.",
+  "gift": "Dotýká se posvátného a činí ho všedním.",
+  "pet_resonance": "Mazlíčci, kteří působí jako bytosti ze světla. Tiší, oddaní, konejšiví."
+ },
+ {
+  "face": "Soucitný",
+  "theme": "Oceán citů. Soucitný nese bolest všech ve vlastním těle, a přesto se nějak nezlomí. Miluje to, co se milovat nedá snadno. Jeho něha je síla.",
+  "shadow": "Topí se v bolesti druhých; zaměňuje empatii za čin.",
+  "gift": "Unese neunesitelné.",
+  "pet_resonance": "Mazlíčci, kteří utěší i neutěšitelné. Vtělení zvířecí terapeuti."
+ },
+ {
+  "face": "Snílek",
+  "theme": "Vášnivá vize. Snílek přináší ze spánku, z transu, z představivosti to, co svět potřebuje. Sny nosí doslova — pro sebe, pro druhé, pro celek.",
+  "shadow": "Žije ve snech, místo aby je stavěl; útěk ze zvyku.",
+  "gift": "Zasévá semínka do půdy představivosti.",
+  "pet_resonance": "Ospalí, měkcí mazlíčci. Ti, jejichž sny jako by přetékaly ven."
+ }
+]

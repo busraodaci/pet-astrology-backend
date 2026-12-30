@@ -14,11 +14,11 @@ import natal_interpreter as ni
 import synastry_i18n as si
 from i18n import set_lang, _lang_var
 
-LANGS = ("en", "tr", "ru", "zh")
+LANGS = ("en", "tr", "ru", "zh", "cs", "hi")
 CHALLENGE = re.compile(r"challeng|zorlayıc|挑战|непрост|напряжённ", re.I)
 HEALTH = re.compile(r"\billness|disease|chronic|depress|addict|substance|dangerous|"
                     r"hastalı|depresyon|süregen|болезн|депресс|хроническ|疾病|抑郁|成瘾|慢性", re.I)
-PET_WORDS = re.compile(r"\bpet|evcil|питом|宠物", re.I)
+PET_WORDS = re.compile(r"\bpet|evcil|питом|宠物|mazlíč|पालतू", re.I)
 
 
 def _in(lang, fn, *a, **k):
@@ -320,7 +320,7 @@ def test_no_challenge_or_health_words_in_my_tables():
     blobs = list(_texts([planet_in_sign.INTERPRETATIONS, planet_in_house.INTERPRETATIONS,
                          ai.ASPECTS, ai.ASPECT_TEXTURE, si.TYPE_LINES, si.PAIR_LINES,
                          si.PAIR_PRED, si.REC, si.PRACTICES, si.PET_TEMPLATES]))
-    for lang in ("tr", "ru", "zh"):
+    for lang in ("tr", "ru", "zh", "cs", "hi"):
         for f in ("aspect_interpretations.ASPECTS", "planet_in_sign.INTERPRETATIONS",
                   "planet_in_house.INTERPRETATIONS"):
             with open(os.path.join(here, "locales", lang, f + ".json"), encoding="utf-8") as fh:

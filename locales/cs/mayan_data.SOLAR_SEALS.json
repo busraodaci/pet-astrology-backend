@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Červený Drak",
+  "essence": "prvotní důvěra",
+  "power": "zrození",
+  "action": "živit",
+  "theme": "Pramatka — prvotní vody. Semeno všeho, co se rodí."
+ },
+ {
+  "name": "Bílý Vítr",
+  "essence": "dech, duch",
+  "power": "komunikace",
+  "action": "inspirovat",
+  "theme": "Duch, který tebou proudí. Řeč pravdy, neviditelný proud."
+ },
+ {
+  "name": "Modrá Noc",
+  "essence": "intuice, sen",
+  "power": "hojnost",
+  "action": "snít",
+  "theme": "Kosmická hojnost ukrytá ve tmě. Vnitřní svatyně."
+ },
+ {
+  "name": "Žluté Semeno",
+  "essence": "vědomí, probuzení",
+  "power": "rozkvět",
+  "action": "mířit k cíli",
+  "theme": "Trpělivé klíčení. Co je zaseto s péčí, rozkvete ve svůj čas."
+ },
+ {
+  "name": "Červený Had",
+  "essence": "životní síla, kundalíní",
+  "power": "instinkt",
+  "action": "přežívat",
+  "theme": "Moudrost těla. Smyslová inteligence, živý proud."
+ },
+ {
+  "name": "Bílý Spojovatel světů",
+  "essence": "příležitost, odevzdání",
+  "power": "vyrovnání",
+  "action": "odevzdat se",
+  "theme": "Práh. Světy končí a začínají v tvých rukou."
+ },
+ {
+  "name": "Modrá Ruka",
+  "essence": "poznání, naplnění",
+  "power": "uzdravování",
+  "action": "poznávat",
+  "theme": "Zručné poznání. Ruka, která spravuje, tvoří a dokončuje."
+ },
+ {
+  "name": "Žlutá Hvězda",
+  "essence": "harmonie, krása",
+  "power": "elegance",
+  "action": "zkrášlovat",
+  "theme": "Osmicípá hvězda. Umění, harmonie, vědomá elegance."
+ },
+ {
+  "name": "Červený Měsíc",
+  "essence": "vesmírná voda",
+  "power": "očištění",
+  "action": "plynout",
+  "theme": "Tělo, které si pamatuje. Příliv a odliv citů, hluboká očista."
+ },
+ {
+  "name": "Bílý Pes",
+  "essence": "věrnost, srdce",
+  "power": "láska",
+  "action": "provázet",
+  "theme": "Věrný průvodce mezi světy. Poznání srdcem, bezpodmínečná láska."
+ },
+ {
+  "name": "Modrá Opice",
+  "essence": "hravá magie",
+  "power": "iluze",
+  "action": "hrát si",
+  "theme": "Šibal a umělec. Posvátná hra, která odhaluje neskutečné."
+ },
+ {
+  "name": "Žlutý Člověk",
+  "essence": "svobodná vůle, moudrost",
+  "power": "vliv",
+  "action": "volit",
+  "theme": "Cesta moudrosti. Vědomá volba, dar lidství."
+ },
+ {
+  "name": "Červený Nebeský poutník",
+  "essence": "objevování, proroctví",
+  "power": "bdělost",
+  "action": "objevovat",
+  "theme": "Pilíř mezi zemí a nebem. Průkopník nových prostorů."
+ },
+ {
+  "name": "Bílý Čaroděj",
+  "essence": "nadčasovost, magie",
+  "power": "okouzlení",
+  "action": "okouzlovat",
+  "theme": "Vnímavý šaman. Ticho hlubší než myšlenka."
+ },
+ {
+  "name": "Modrý Orel",
+  "essence": "vize, mysl",
+  "power": "tvoření",
+  "action": "mít vizi",
+  "theme": "Pohled z výšky. Vzorce napříč širými obzory."
+ },
+ {
+  "name": "Žlutý Bojovník",
+  "essence": "inteligence, odvaha",
+  "power": "tázání",
+  "action": "klást otázky",
+  "theme": "Nebojácné tázání. Statečná mysl, která prochází strachem."
+ },
+ {
+  "name": "Červená Země",
+  "essence": "vývoj, synchronicita",
+  "power": "navigace",
+  "action": "vyvíjet se",
+  "theme": "Živá planeta. Vedení skrze synchronicitu, puls vývoje."
+ },
+ {
+  "name": "Bílé Zrcadlo",
+  "essence": "nekonečnost, odraz",
+  "power": "rozlišování",
+  "action": "odrážet",
+  "theme": "Bezchybné zrcadlo. To, co je, přesně tak, jak to je."
+ },
+ {
+  "name": "Modrá Bouře",
+  "essence": "proměna, katalýza",
+  "power": "sebeobnova",
+  "action": "být katalyzátorem",
+  "theme": "Očistná bouře. Tření, z něhož se rodí nové."
+ },
+ {
+  "name": "Žluté Slunce",
+  "essence": "osvícení, život",
+  "power": "vzestup",
+  "action": "osvěcovat",
+  "theme": "Dovršený plamen. Světlo zdroje, plná přítomnost."
+ }
+]

@@ -13,9 +13,11 @@ from fastapi import APIRouter, Depends, Query, Request
 from fastapi.responses import JSONResponse
 
 from api_messages import is_input_error
-from reading_pass import require_reading_pass, subjects_pet_chart, subjects_pet_synastry
+from reading_pass import PassRoute, require_reading_pass, subjects_pet_chart, subjects_pet_synastry
 from security import client_ip, enforce_rate_limit
-from pydantic import BaseModel
+from pydantic import BaseModel, Field, field_validator
+
+from birth_validation import past_birth_date, valid_birth_date
 from typing import Optional
 import logging
 
@@ -87,16 +89,18 @@ def _fail(where: str, e: Exception) -> JSONResponse:
 
 
 # Create router for pet synastry endpoints
-pet_synastry_router = APIRouter(prefix="/astrology/pet", tags=["pet-synastry"])
+pet_synastry_router = APIRouter(prefix="/astrology/pet", tags=["pet-synastry"], route_class=PassRoute)
 
 
 # Pydantic Models
 class OwnerData(BaseModel):
-    birth_date: str  # YYYY-MM-DD
+    birth_date: str  # YYYY-MM-DD: a real, past day (B3-07, shared validator)
     birth_time: Optional[str] = None  # HH:MM; unknown → no owner Ascendant, owner Moon only if certain
-    latitude: float
-    longitude: float
-    timezone_offset: float
+    latitude: float = Field(ge=-90, le=90, allow_inf_nan=False)
+    longitude: float = Field(ge=-180, le=180, allow_inf_nan=False)
+    timezone_offset: float = Field(ge=-14, le=14, allow_inf_nan=False)
+
+    _date = field_validator("birth_date")(lambda v: past_birth_date(valid_birth_date(v, exact=True)))
 
 
 class PetBirthFields(BaseModel):
@@ -110,9 +114,9 @@ class PetBirthFields(BaseModel):
     birth_date_precision: Optional[str] = None
     birth_season: Optional[str] = None
     adoption_date: Optional[str] = None
-    latitude: Optional[float] = 0.0
-    longitude: Optional[float] = 0.0
-    timezone_offset: Optional[float] = 0.0
+    latitude: Optional[float] = Field(0.0, ge=-90, le=90, allow_inf_nan=False)
+    longitude: Optional[float] = Field(0.0, ge=-180, le=180, allow_inf_nan=False)
+    timezone_offset: Optional[float] = Field(0.0, ge=-14, le=14, allow_inf_nan=False)
 
 
 class PetData(PetBirthFields):
@@ -317,6 +321,7 @@ async def calculate_synastry(request: PetSynastryRequest):
             "band": syn['band'],
             "score_scale": syn['score_scale'],
             "explanation": syn['explanation'],
+            "breed_only": syn['breed_only'],      # app chip; score capped at 85
             "certainty": syn['certainty'],
             "owner_chart": result['owner_chart'],
             "pet_chart": result['pet_chart'],
@@ -373,11 +378,12 @@ async def quick_compatibility_check(request: QuickCompatibilityRequest, http_req
 
         sign_disp = pi.sign_name(lang, owner_sign)
         breed_disp = pi.breed_name(lang, pet_type, breed)
+        breed_inline = pi.inline_breed(lang, breed_disp)   # mid-sentence form (cs lowercase)
         tips = []
         if relation == 'natural':
-            tips.append(pi.say(lang, 'tip_compat', sign=sign_disp, breed=breed_disp))
+            tips.append(pi.say(lang, 'tip_compat', sign=sign_disp, breed=breed_inline))
         elif relation == 'growth':
-            tips.append(pi.say(lang, 'tip_growth', sign=sign_disp, breed=breed_disp))
+            tips.append(pi.say(lang, 'tip_growth', sign=sign_disp, breed=breed_inline))
         if energy_tier(bd['energy_level']) == 'active':
             if pet_type == 'dog':
                 tips.append(tx(lang, 'tip_energy_dog', "High-energy breed: a long walk or a run most days suits it."))
@@ -427,6 +433,7 @@ async def quick_compatibility_check(request: QuickCompatibilityRequest, http_req
                 "score_breakdown": result['components'],
                 "score_breakdown_text": breakdown_texts(result['components'], bd, lang),
                 "explanation": result['explanation'],
+                "breed_only": bool(result.get('breed_only')),   # app chip; capped at 85
                 "certainty": certainty_notes(birth, astro, pet_type, lang, has_adoption=True)
                              + score_basis_notes(result, pet_type, lang),
             }

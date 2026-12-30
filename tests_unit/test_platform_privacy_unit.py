@@ -71,13 +71,15 @@ NEW = [
 ]
 
 
-@pytest.mark.parametrize("lang", ["tr", "ru", "zh"])
+@pytest.mark.parametrize("lang", ["tr", "ru", "zh", "cs", "hi"])
 def test_new_messages_are_translated(lang):
     for key in NEW:
         assert key in MESSAGES[lang], (lang, key)
     import re
     assert not re.search(r"\b(Вы|Вас|Ваш\w*)\b", " ".join(MESSAGES["ru"][k] for k in NEW))   # ты-form
     assert "您" not in " ".join(MESSAGES["zh"][k] for k in NEW)           # 你-form
+    assert not re.search(r"\b(Vy|Vás|Vám|Váš|Vaše)\b", " ".join(MESSAGES["cs"][k] for k in NEW))  # ty-form
+    assert "तुम" not in " ".join(MESSAGES["hi"][k] for k in NEW)          # आप-form
 
 
 def test_error_text_wording_per_context():
@@ -85,7 +87,7 @@ def test_error_text_wording_per_context():
     assert "birth details" in error_text(e, "en")
     assert "birth" not in error_text(e, "en", context="generic")
     assert "place" in error_text(e, "en", context="place")
-    for lang in ("tr", "ru", "zh"):
+    for lang in ("tr", "ru", "zh", "cs", "hi"):
         assert error_text(e, lang, context="generic") == MESSAGES[lang]["_invalid_input_generic"]
     assert "1990" not in error_text(e, "tr")
 

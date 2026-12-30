@@ -456,7 +456,8 @@ def _house_keyword(house: int) -> str:
 
 PERSONAL_POINTS = {"Sun", "Moon", "Mercury", "Venus", "Mars"}
 
-_WITH = {"en": " (with {p})", "tr": " ({p} eşliğinde)", "ru": " (а также {p})", "zh": "（另有{p}）"}
+_WITH = {"en": " (with {p})", "tr": " ({p} eşliğinde)", "ru": " (а также {p})", "zh": "（另有{p}）",
+         "cs": " (a také {p})", "hi": " (साथ में {p})"}
 
 
 def _with_outer(lang: str, outer) -> str:
@@ -467,6 +468,11 @@ def _with_outer(lang: str, outer) -> str:
     return _WITH.get(lang, _WITH["en"]).format(p=p)
 
 
+def _orb(lang: str, orb):
+    """Orb for display: decimal comma in Czech (0,3°)."""
+    return str(orb).replace(".", ",") if lang == "cs" and orb is not None else orb
+
+
 def _headlines_i18n(lang, stell, dignities, loud, receptions) -> List[str]:
     """analyze_chart headlines from natal_i18n templates (same order as English)."""
     out: List[str] = []
@@ -475,7 +481,7 @@ def _headlines_i18n(lang, stell, dignities, loud, receptions) -> List[str]:
                         sign_in=nl.sign_in(lang, st["sign"]),
                         planets=nl.join_planets(lang, st["planets"]) + _with_outer(lang, st.get("with"))))
     for h in stell["house_stelliums"]:
-        out.append(nl.t(lang, "stellium_house", n=h["house"],
+        out.append(nl.t(lang, "stellium_house", n=nl.house_n(lang, h["house"]),
                         planets=nl.join_planets(lang, h["planets"]) + _with_outer(lang, h.get("with")),
                         area=nl.house_area(lang, h["house"]) or ""))
     strong = sorted([d for d in dignities if d["strength"] >= 4], key=lambda d: -d["strength"])
@@ -486,6 +492,6 @@ def _headlines_i18n(lang, stell, dignities, loud, receptions) -> List[str]:
         out.append(nl.t(lang, "partile", p1=nl.planet(lang, p1), p2=nl.planet(lang, p2),
                         aspect=lower(lang, nl.aspect(lang, a.get("aspect", ""))) if lang != "zh"
                         else nl.aspect(lang, a.get("aspect", "")),
-                        orb=a.get("orb")))
+                        orb=_orb(lang, a.get("orb"))))
     out.extend(nl.T[lang]["reception_prefix"] + r["details"] for r in receptions)
     return out

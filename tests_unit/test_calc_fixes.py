@@ -96,7 +96,7 @@ def test_frontend_aspect_shape_is_canonicalised():
     norm = natal_shape.aspects(fe)
     assert all(a["aspect"] in natal_shape.ASPECT_NAMES for a in norm)
     assert not any({a["planet1"], a["planet2"]} == {"North Node", "South Node"} for a in norm)
-    for lang in ("en", "tr", "ru", "zh"):
+    for lang in ("en", "tr", "ru", "zh", "cs", "hi"):
         r = _in(lang, ni.interpret_natal, fe)
         for a in r["tight_aspects"] + r["partile_aspects"]:
             meaning = a["interpretation"]["meaning"]
@@ -122,7 +122,7 @@ def test_polar_charts_fall_back_to_porphyry(lat, lon):
     chart = ac.calculate_natal_chart(datetime(1990, 1, 1), "12:00", lat, lon, 1)
     assert chart["house_system"] == "Porphyry"
     assert len(chart["houses"]["houses"]) == 12
-    for lang in ("en", "tr", "ru", "zh"):
+    for lang in ("en", "tr", "ru", "zh", "cs", "hi"):
         note = _in(lang, ac.house_system_note, chart["house_system"])
         assert note and "Porph" in note or "Порфир" in note or "波菲力" in note
         r = _in(lang, ni.interpret_natal, chart)
@@ -204,7 +204,7 @@ def test_pet_birth_validation(m, y, d, key):
     with pytest.raises(ps.PetInputError) as ei:
         ps.calculate_pet_chart("cat", "Persian", m, y, d)
     assert ei.value.key == key
-    for lang in ("tr", "ru", "zh"):
+    for lang in ("tr", "ru", "zh", "cs", "hi"):
         assert ei.value.message(lang) != ei.value.en
 
 
@@ -233,7 +233,7 @@ def test_english_synthesis_reads_with_any_keyword():
 
 def test_pet_synthesis_speaks_about_the_pet():
     chart = _real_chart()
-    expect = {"tr": "Evcil dostunun", "ru": "твоего питомца", "zh": "你家宠物的"}
+    expect = {"tr": "Evcil dostunun", "ru": "твоего питомца", "zh": "你家宠物的", "cs": "tvého mazlíčka", "hi": "आपके पालतू"}
     for lang, marker in expect.items():
         r = _in(lang, ni.interpret_natal, chart, subject_kind="pet", time_known=False)
         assert all(marker in p["synthesis"] for p in r["placements"])
@@ -252,7 +252,7 @@ def test_pet_moon_uncertainty_uses_minutes():
     assert ni.moon_near_sign_edge({"longitude": 36.0})
 
 
-@pytest.mark.parametrize("lang", ["en", "tr", "ru", "zh"])
+@pytest.mark.parametrize("lang", ["en", "tr", "ru", "zh", "cs", "hi"])
 def test_transit_text_never_has_empty_lens(lang):
     for np_ in ("Sun", "North Node", "South Node", "Unknown"):
         body = _in(lang, ti._generic_interpretation, "Saturn", "Square", np_)["body"]

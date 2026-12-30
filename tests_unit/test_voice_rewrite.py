@@ -8,7 +8,7 @@ import pet_i18n as pi
 import synastry_i18n as si
 from test_content_policy import hits_in
 
-LANGS = ("en", "tr", "ru", "zh")
+LANGS = ("en", "tr", "ru", "zh", "cs", "hi")
 ELS = ("Fire", "Earth", "Air", "Water")
 
 

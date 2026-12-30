@@ -1,7 +1,7 @@
 """
 Language selection for API responses.
 
-The app sends `Accept-Language: en|tr|ru|zh` on every request (see
+The app sends `Accept-Language: en|tr|ru|zh|cs|hi` on every request (see
 frontend/src/i18n/LanguageContext.js). Reading modules keep their English
 text as the source and look translations up per language; anything not yet
 translated falls back to English, so a missing entry never breaks a reading.
@@ -9,16 +9,19 @@ translated falls back to English, so a missing entry never breaks a reading.
 
 from typing import Optional
 
-SUPPORTED = ("en", "tr", "ru", "zh")
+SUPPORTED = ("en", "tr", "ru", "zh", "cs", "hi")
+# Non-standard tags some clients send.
+_ALIASES = {"cz": "cs"}
 DEFAULT = "en"
 
 
 def parse_lang(header: Optional[str]) -> str:
-    """'tr', 'tr-TR', 'zh-Hans-CN', 'ru;q=0.9, en' → a supported code."""
+    """'tr', 'tr-TR', 'zh-Hans-CN', 'cs-CZ', 'hi-IN', 'ru;q=0.9, en' → a supported code."""
     if not header:
         return DEFAULT
     for part in header.split(","):
         code = part.split(";")[0].strip().lower().replace("_", "-").split("-")[0]
+        code = _ALIASES.get(code, code)
         if code in SUPPORTED:
             return code
     return DEFAULT
@@ -85,3 +88,26 @@ def lower(lang: str, text: str) -> str:
     if lang == "tr":
         text = text.replace("I", "ı").replace("İ", "i")
     return text.lower()
+
+
+# ── Sentence punctuation ──────────────────────────────────────────────
+# Hindi ends sentences with the danda "।", Chinese with "。".
+FULL_STOP = {"zh": "。", "hi": "।"}
+_STOPS = ".。।"
+
+
+def full_stop(lang: str) -> str:
+    return FULL_STOP.get(lang, ".")
+
+
+def strip_stop(text: str) -> str:
+    """Drop a trailing full stop in any script: 'x.' / 'x。' / 'x।' → 'x'."""
+    return (text or "").rstrip().rstrip(_STOPS).rstrip()
+
+
+def end_sentence(lang: str, text: str) -> str:
+    """Make sure `text` ends with a sentence mark (never doubled)."""
+    t = (text or "").rstrip()
+    if not t or t[-1] in _STOPS + "!?…»“”\"'）)":
+        return t
+    return t + full_stop(lang)

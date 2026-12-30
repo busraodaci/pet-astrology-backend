@@ -19,7 +19,7 @@ from security import UnhandledErrorMiddleware
 
 def test_error_text_hides_exception_text_in_every_language():
     raw = ValueError("Invalid isoformat string: '1990-13-45' (secret detail)")
-    for lang in ("en", "tr", "ru", "zh"):
+    for lang in ("en", "tr", "ru", "zh", "cs", "hi"):
         text = am.error_text(raw, lang)
         assert "isoformat" not in text and "1990-13-45" not in text and text
     assert am.error_text(RuntimeError("db exploded"), "en") == am._EN_FALLBACK["_generic"]
@@ -43,7 +43,7 @@ def test_new_messages_are_translated():
         "Something went wrong. Please try again.", "Please try again later.",
         "This email is already verified. Please sign in.",
     ]
-    for lang in ("tr", "ru", "zh"):
+    for lang in ("tr", "ru", "zh", "cs", "hi"):
         for k in keys:
             assert am.MESSAGES[lang].get(k) and am.MESSAGES[lang][k] != k, (lang, k)
 
@@ -87,7 +87,7 @@ def test_dev_mode_log_has_no_raw_address(caplog, monkeypatch):
 
 
 def test_change_and_notice_emails_in_every_language():
-    for lang in ("en", "tr", "ru", "zh"):
+    for lang in ("en", "tr", "ru", "zh", "cs", "hi"):
         m = es.build_email("654321", "Ada", kind="change", lang=lang)
         assert "654321" in m["subject"] and "654321" in m["html"]
         n = es.build_email_changed_notice("new.person@example.com", "<b>Ada</b>", lang)

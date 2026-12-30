@@ -648,12 +648,18 @@ def _generic_interpretation(p1: str, aspect: str, p2: str) -> Dict:
         v2 = nl.voice(lang, p2) or {"domain": nl.planet(lang, p2), "question": ""}
         n1, n2, an = nl.planet(lang, p1), nl.planet(lang, p2), nl.aspect(lang, aspect)
         texture = nl.ASPECT_TEXTURE[lang].get(aspect, "")
-        sep = "" if lang == "zh" else " "
+        an_l = an if lang in ("zh", "hi") else lower(lang, an)
+        if lang == "hi":      # "सूर्य–चंद्रमा केंद्र"
+            title = f"{n1}–{n2} {an}"
+        elif lang == "cs":    # "Slunce a Měsíc: kvadratura" (no case changes)
+            title = f"{n1} a {n2}: {an_l}"
+        else:
+            title = ("" if lang == "zh" else " ").join([n1, an_l, n2])
         return {
-            "title": sep.join([n1, an if lang == "zh" else lower(lang, an), n2]),
+            "title": title,
             "meaning": nl.t(lang, "aspect_generic", p1=n1, p2=n2, d1=v1["domain"],
                             d2=v2["domain"], q1=v1["question"], texture=texture),
-            "keywords": [v1["domain"], v2["domain"], an if lang == "zh" else lower(lang, an)],
+            "keywords": [v1["domain"], v2["domain"], an_l],
         }
 
     v1 = planet_voice(p1)

@@ -537,5 +537,49 @@
    "curious",
    "active"
   ]
+ },
+ "Indian Spitz": {
+  "description": "Cheerful, alert little watchdog from India - affectionate with family, quick to learn and always ready to sound a friendly alarm",
+  "traits": [
+   "cheerful",
+   "alert",
+   "affectionate",
+   "playful",
+   "loyal",
+   "quick-witted"
+  ]
+ },
+ "Indian Pariah Dog (Indie)": {
+  "description": "India's ancient native dog - clever, alert and deeply loyal once trust is earned, with a calm, self-reliant streak",
+  "traits": [
+   "intelligent",
+   "alert",
+   "loyal",
+   "independent",
+   "resilient",
+   "calm"
+  ]
+ },
+ "Rajapalayam": {
+  "description": "Graceful white guardian hound from Tamil Nadu - devoted to their family, reserved with strangers and happiest with room to run",
+  "traits": [
+   "loyal",
+   "protective",
+   "dignified",
+   "athletic",
+   "reserved",
+   "watchful"
+  ]
+ },
+ "Mudhol Hound": {
+  "description": "Lean, swift sighthound from the Deccan - gentle and dignified at home, quietly independent and built to run",
+  "traits": [
+   "swift",
+   "graceful",
+   "gentle",
+   "dignified",
+   "independent",
+   "athletic"
+  ]
  }
 }

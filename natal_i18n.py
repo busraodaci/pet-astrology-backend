@@ -34,7 +34,20 @@ def name(lang: str, group: str, value: str) -> str:
         or NAMES[DEFAULT].get(group, {}).get(value, value)
 
 
-def planet(lang, p):  return name(lang, "planet", p)
+def planet(lang, p):
+    """Planet / point name for prose. Points whose display label carries a
+    gloss ("Medium coeli (MC)") use their short form from names.json
+    `planet_short`, so templates like "{planet} ({gloss})" never read
+    "(MC) (…)"."""
+    short = (NAMES.get(lang, {}).get("planet_short") or {}).get(p)
+    return short or name(lang, "planet", p)
+
+
+def planet_label(lang, p):
+    """Full display label, as in the UI tables ("Medium coeli (MC)")."""
+    return name(lang, "planet", p)
+
+
 def sign(lang, s):    return name(lang, "sign", s)
 def aspect(lang, a):  return name(lang, "aspect", a)
 
@@ -52,15 +65,71 @@ SIGN_IN_RU = {
 }
 
 
+# Czech: "in <sign>" — locative with v/ve.
+SIGN_IN_CS = {
+    "Aries": "v Beranu", "Taurus": "v Býku", "Gemini": "v Blížencích", "Cancer": "v Raku",
+    "Leo": "ve Lvu", "Virgo": "v Panně", "Libra": "ve Vahách", "Scorpio": "ve Štíru",
+    "Sagittarius": "ve Střelci", "Capricorn": "v Kozorohu", "Aquarius": "ve Vodnáři",
+    "Pisces": "v Rybách",
+}
+
+
 def sign_in(lang: str, s: str) -> str:
-    """'in <sign>' phrase: TR 'Aslan burcunda', RU 'во Льве', ZH '狮子座'."""
+    """'in <sign>' phrase: TR 'Aslan burcunda', RU 'во Льве', ZH '狮子座',
+    CS 've Lvu', HI 'सिंह राशि में'."""
     if lang == "tr":
         return f"{sign(lang, s)} burcunda"
     if lang == "ru":
         return SIGN_IN_RU.get(s, f"в знаке {sign(lang, s)}")
     if lang == "zh":
         return sign(lang, s)
+    if lang == "cs":
+        return SIGN_IN_CS.get(s, f"ve znamení {sign(lang, s)}")
+    if lang == "hi":
+        return f"{sign(lang, s)} राशि में"
     return f"in {s}"
+
+
+# Hindi ordinals for houses. Oblique form ("चौथे भाव में") before a
+# postposition; direct form ("चौथा भाव") as a subject/label.
+HI_ORD_OBLIQUE = {1: "पहले", 2: "दूसरे", 3: "तीसरे", 4: "चौथे", 5: "पाँचवें", 6: "छठे",
+                  7: "सातवें", 8: "आठवें", 9: "नौवें", 10: "दसवें", 11: "ग्यारहवें", 12: "बारहवें"}
+HI_ORD_DIRECT = {1: "पहला", 2: "दूसरा", 3: "तीसरा", 4: "चौथा", 5: "पाँचवाँ", 6: "छठा",
+                 7: "सातवाँ", 8: "आठवाँ", 9: "नौवाँ", 10: "दसवाँ", 11: "ग्यारहवाँ", 12: "बारहवाँ"}
+
+
+def house_in(lang: str, n) -> str:
+    """'in the <n>th house' phrase: CS 'v 4. domě', HI 'चौथे भाव में'
+    (other languages keep their own templates)."""
+    n = int(n)
+    if lang == "cs":
+        # "ve" before a cluster: ve 2. (druhém), ve 3. (třetím), ve 4. (čtvrtém), ve 12. (dvanáctém)
+        return f"{'ve' if n in (2, 3, 4, 12) else 'v'} {n}. domě"
+    if lang == "hi":
+        return f"{HI_ORD_OBLIQUE.get(n, n)} भाव में"
+    if lang == "tr":
+        return f"{n}. evde"
+    if lang == "ru":
+        return f"в {n}-м доме"
+    if lang == "zh":
+        return f"第{n}宫"
+    return f"in House {n}"
+
+
+def house_ordinal(lang: str, n, oblique: bool = True) -> str:
+    """Bare ordinal: HI 'चौथे' / 'चौथा', CS '4.'; else str(n)."""
+    n = int(n)
+    if lang == "hi":
+        return (HI_ORD_OBLIQUE if oblique else HI_ORD_DIRECT).get(n, str(n))
+    if lang == "cs":
+        return f"{n}."
+    return str(n)
+
+
+def house_n(lang: str, n):
+    """Value for a template's {n}: HI gets the oblique ordinal ("चौथे", the
+    templates read "{n} भाव में"); every other language the number."""
+    return HI_ORD_OBLIQUE.get(int(n), str(n)) if lang == "hi" else int(n)
 
 
 # ─── House areas (synthesis) and pet equivalents ────────────────────
@@ -87,6 +156,22 @@ HOUSE_AREA: Dict[str, Dict[int, str]] = {
         7: "伴侣与一对一关系", 8: "深度、亲密与共享资源", 9: "意义、远行与高等学问",
         10: "事业、公众角色与天职", 11: "社群、朋友与未来", 12: "内在生活、消融与隐藏之物",
     },
+    "cs": {
+        1: "já a první dojem", 2: "zdroje, tělo a hodnoty",
+        3: "hlas, učení a každodenní myšlení", 4: "domov, rodina a vnitřní základ",
+        5: "tvořivost, romantika a hra", 6: "práce, pohoda a denní rytmus",
+        7: "partnerství a vztahy jeden na jednoho", 8: "hloubka, intimita a sdílené zdroje",
+        9: "smysl, cesty a vyšší vzdělání", 10: "kariéra, veřejná role a poslání",
+        11: "komunita, přátelé a budoucnost", 12: "vnitřní život, rozpouštění a skryté věci",
+    },
+    "hi": {
+        1: "स्वयं और पहली छाप", 2: "संसाधन, शरीर और मूल्य",
+        3: "अभिव्यक्ति, सीखना और रोज़मर्रा की सोच", 4: "घर, परिवार और भीतरी नींव",
+        5: "रचनात्मकता, प्रेम और खेल", 6: "काम, खुशहाली और दैनिक लय",
+        7: "साझेदारी और आमने-सामने के रिश्ते", 8: "गहराई, आत्मीयता और साझा संसाधन",
+        9: "अर्थ, यात्राएँ और उच्च शिक्षा", 10: "करियर, सार्वजनिक भूमिका और पेशा",
+        11: "समुदाय, मित्र और भविष्य", 12: "भीतरी जीवन, विलय और जो छिपा है",
+    },
 }
 
 PET_HOUSE_AREA: Dict[str, Dict[int, str]] = {
@@ -112,6 +197,24 @@ PET_HOUSE_AREA: Dict[str, Dict[int, str]] = {
         4: "家、家人与内心的小窝", 5: "玩耍、亲昵与创造性的表达", 6: "日常照料、安适与规律",
         7: "最亲密的伙伴与一对一的联结", 8: "深度、本能与共享资源", 9: "探索、意义与更广阔的经历",
         10: "在家中的角色与在外界的存在感", 11: "家庭成员、群体联结与未来", 12: "内在生活、梦境与隐藏之物",
+    },
+    "cs": {
+        1: "osobnost a to, jak toto zvíře působí na první pohled",
+        2: "tělesné pohodlí, tělo a to, čeho si cení",
+        3: "komunikace, zvědavost a každodenní zvyky", 4: "domov, rodina a vlastní pelíšek",
+        5: "hra, mazlení a tvořivé vyjádření", 6: "každodenní péče, pohoda a režim",
+        7: "nejbližší společník a blízká pouta", 8: "hloubka, instinkty a sdílené zdroje",
+        9: "objevování, smysl a nové zážitky", 10: "role v domácnosti a přítomnost ve vnějším světě",
+        11: "celá domácnost, pouto ke skupině a to, co přijde", 12: "vnitřní život, sny a skryté věci",
+    },
+    "hi": {
+        1: "व्यक्तित्व और यह कि पहली नज़र में यह जानवर कैसा लगता है",
+        2: "शारीरिक आराम, शरीर और वह जो इसे प्रिय है",
+        3: "संवाद, जिज्ञासा और रोज़ की आदतें", 4: "घर, परिवार और भीतर का अपना कोना",
+        5: "खेल, दुलार और रचनात्मक अभिव्यक्ति", 6: "रोज़ की देखभाल, खुशहाली और दिनचर्या",
+        7: "सबसे करीबी साथी और गहरे रिश्ते", 8: "गहराई, सहज प्रवृत्तियाँ और साझा संसाधन",
+        9: "खोजबीन, अर्थ और नए अनुभव", 10: "घर में भूमिका और बाहरी दुनिया में मौजूदगी",
+        11: "घर के सदस्य, झुंड का अपनापन और आने वाला समय", 12: "भीतरी जीवन, सपने और जो छिपा है",
     },
 }
 
@@ -245,6 +348,103 @@ PLANET_VOICES: Dict[str, Dict[str, Dict[str, str]]] = {
         "Midheaven": {"domain": "公众使命", "metaphor": "你可见人生的正午",
                       "question": "我被召唤以什么样的身份被看见？", "expressed": "体现在你的事业、声誉和公众角色之中"},
     },
+    # CS frame: "Zde {planet} {expressed}." — `expressed` starts with a finite
+    # verb (no reflexive "se": it would have to move before the subject).
+    "cs": {
+        "Sun": {"domain": "vnitřní podstata", "metaphor": "oheň v samém středu toho, kým jsi",
+                "question": "Kdo jsem ve své podstatě?", "expressed": "září v tom, čím nemůžeš nebýt"},
+        "Moon": {"domain": "vnitřní život", "metaphor": "tajné počasí tvého srdce",
+                 "question": "Co tiše potřebuji k pocitu bezpečí?",
+                 "expressed": "plyne v rytmech pod tvou každodenní tváří"},
+        "Mercury": {"domain": "myšlení a hlas", "metaphor": "posel tvé mysli",
+                    "question": "Jak přemýšlím, jak se učím a jak to vkládám do slov?",
+                    "expressed": "žije v tvých rozhovorech, čtení a psaní"},
+        "Venus": {"domain": "láska a hodnoty", "metaphor": "přitažlivost toho, co považuješ za krásné a cenné",
+                  "question": "Co miluji a jak miluji?",
+                  "expressed": "zaznívá v tvém vkusu, ve vztazích a ve smyslu pro krásu"},
+        "Mars": {"domain": "hnací síla a čin", "metaphor": "oheň, který tě ráno zvedá z postele",
+                 "question": "Kde stojí za to bojovat za to, co chci?",
+                 "expressed": "proudí tvou odvahou, hněvem, touhou i úsilím"},
+        "Jupiter": {"domain": "růst a smysl", "metaphor": "široký obzor, ke kterému se natahuješ",
+                    "question": "Kde se můj život chce rozšířit?",
+                    "expressed": "rozkvétá v tvých přesvědčeních, cestách, učitelích a odvážných krocích"},
+        "Saturn": {"domain": "struktura a odpovědnost", "metaphor": "architekt toho, co stavíš",
+                   "question": "Čemu se tu mám zavázat a v čem dosáhnout mistrovství?",
+                   "expressed": "žije v tvé disciplíně, tvých hranicích a dlouhé cestě"},
+        "Uranus": {"domain": "probuzení a převrat", "metaphor": "blesk, který rozbíjí staré formy",
+                   "question": "Kde moje pravé já odmítá nechat se zkrotit?",
+                   "expressed": "vystupuje v náhlých vhledech, vzpourách a v tom, jak se znovu vynalézáš"},
+        "Neptune": {"domain": "rozpouštění a sen", "metaphor": "oceán, který nese ducha, mlhu a touhu",
+                    "question": "Kde se rozpouštím, aby se ukázalo to skutečné?",
+                    "expressed": "dýchá v tvém umění, modlitbě, romantice i únicích"},
+        "Pluto": {"domain": "proměna a síla", "metaphor": "podzemní řeka tvého znovuzrození",
+                  "question": "Co musím pustit, aby mohlo žít to pravdivé?",
+                  "expressed": "hoří v tvých posedlostech, práci se stínem a znovuzrozeních"},
+        "North Node": {"domain": "směr duše", "metaphor": "střelka kompasu tvého růstu",
+                       "question": "Jaký růst mám v tomto životě naplnit?",
+                       "expressed": "zprvu působí nezvykle a pak neomylně jako domov"},
+        "South Node": {"domain": "dědictví předků", "metaphor": "to, co už umíš",
+                       "question": "O co se už nemusím tolik opírat?",
+                       "expressed": "jde snadno, ale když na něj spoléháš příliš, potichu tě vyčerpává"},
+        "Chiron": {"domain": "posvátná rána", "metaphor": "místo, kde se zlom stal začátkem zacelení",
+                   "question": "Která moje bolest se stává darem pro druhé?",
+                   "expressed": "žije v pomoci, kterou nabízíš ze svých zacelených míst"},
+        "Ascendant": {"domain": "první dojem", "metaphor": "dveře, kterými k tobě cizí lidé vcházejí jako první",
+                      "question": "S čím se lidé setkají dřív než se mnou?",
+                      "expressed": "žije v tvém těle, stylu a v první energii, kterou vyzařuješ"},
+        "Midheaven": {"domain": "veřejné poslání", "metaphor": "poledne tvého viditelného života",
+                      "question": "Co ve mně má svět vidět?",
+                      "expressed": "se projevuje v tvé kariéře, pověsti a roli ve společnosti"},
+    },
+    # HI frame: "यहाँ {planet} {expressed}।" — every planet/point name is
+    # masculine in Hindi, so `expressed` ends in a masculine verb.
+    "hi": {
+        "Sun": {"domain": "मूल स्वरूप", "metaphor": "आपके अस्तित्व के केंद्र की अग्नि",
+                "question": "अपने मूल में मैं कौन हूँ?",
+                "expressed": "आपके उस सच्चे रूप में चमकता है जिसे छिपाया नहीं जा सकता"},
+        "Moon": {"domain": "भीतरी जीवन", "metaphor": "आपके दिल का निजी मौसम",
+                 "question": "सुरक्षित महसूस करने के लिए मुझे चुपचाप किस चीज़ की ज़रूरत है?",
+                 "expressed": "आपके रोज़ के चेहरे के नीचे की लय में बहता है"},
+        "Mercury": {"domain": "विचार और वाणी", "metaphor": "आपके मन का संदेशवाहक",
+                    "question": "मेरी सोच, मेरी सीख और मेरे शब्द किस तरह बनते हैं?",
+                    "expressed": "आपकी बातचीत, पढ़ने और लिखने में बसता है"},
+        "Venus": {"domain": "प्रेम और मूल्य", "metaphor": "उन चीज़ों का आकर्षण जो आपको सुंदर और क़ीमती लगती हैं",
+                  "question": "मुझे क्या प्यारा है, और मेरा प्यार कैसा है?",
+                  "expressed": "आपकी रुचि, रिश्तों और सौंदर्य-बोध में दिखता है"},
+        "Mars": {"domain": "ऊर्जा और कर्म", "metaphor": "वह आग जो आपको सुबह बिस्तर से उठाती है",
+                 "question": "अपनी चाहत के लिए मेरा संघर्ष कहाँ सार्थक है?",
+                 "expressed": "आपके साहस, गुस्से, इच्छा और मेहनत में चलता है"},
+        "Jupiter": {"domain": "विकास और अर्थ", "metaphor": "वह खुला क्षितिज जिसकी ओर आपका मन बढ़ता है",
+                    "question": "मेरा जीवन कहाँ फैलना चाहता है?",
+                    "expressed": "आपके विश्वासों, यात्राओं, शिक्षकों और जोखिमों के ज़रिए खुलता है"},
+        "Saturn": {"domain": "संरचना और ज़िम्मेदारी", "metaphor": "आपके हर निर्माण का वास्तुकार",
+                   "question": "मुझे किस चीज़ के प्रति समर्पित होना है और किसमें महारत पानी है?",
+                   "expressed": "आपके अनुशासन, आपकी सीमाओं और लंबे सफ़र में बसता है"},
+        "Uranus": {"domain": "जागृति और उथल-पुथल", "metaphor": "पुराने साँचों को तोड़ने वाली बिजली",
+                   "question": "मेरा असली रूप कहाँ बँधने से इनकार करता है?",
+                   "expressed": "अचानक मिली अंतर्दृष्टियों, विद्रोहों और ख़ुद को नए सिरे से गढ़ने में दिखता है"},
+        "Neptune": {"domain": "विलय और स्वप्न", "metaphor": "आत्मा, धुँध और तड़प को साथ लिए बहता सागर",
+                    "question": "सच्चाई तक पहुँचने के लिए मुझे कहाँ घुल जाना होता है?",
+                    "expressed": "आपकी कला, प्रार्थना, रूमानियत और पलायन में साँस लेता है"},
+        "Pluto": {"domain": "रूपांतरण और शक्ति", "metaphor": "आपके बार-बार नए होने की भूमिगत नदी",
+                  "question": "सच को जीने देने के लिए मुझे क्या छोड़ना होगा?",
+                  "expressed": "आपके जुनून, अपनी छाया से सामना करने और नए सिरे से उभरने में जलता है"},
+        "North Node": {"domain": "आत्मा की दिशा", "metaphor": "आपके विकास की कंपास-सुई",
+                       "question": "इस जीवन में मुझे कौन-सा विकास जीना है?",
+                       "expressed": "पहले अनजाना लगता है और फिर बिना शक घर जैसा लगने लगता है"},
+        "South Node": {"domain": "पुरखों से मिली विरासत", "metaphor": "वह जो आपको पहले से आता है",
+                       "question": "अब मुझे किस चीज़ पर ज़रूरत से ज़्यादा टिकना छोड़ देना चाहिए?",
+                       "expressed": "आसानी से आता है, पर उस पर ज़रूरत से ज़्यादा भरोसा हो तो चुपचाप थका देता है"},
+        "Chiron": {"domain": "पवित्र घाव", "metaphor": "वह जगह जहाँ टूटन से भरने की शुरुआत हुई",
+                   "question": "मेरा कौन-सा दर्द दूसरों के लिए उपहार बन रहा है?",
+                   "expressed": "उस सहारे में दिखता है जो आपके भरे हुए घावों से दूसरों तक पहुँचता है"},
+        "Ascendant": {"domain": "पहली छाप", "metaphor": "आपका वह दरवाज़ा जिससे अजनबी सबसे पहले गुज़रते हैं",
+                      "question": "मुझसे मिलने से पहले लोग किससे मिलते हैं?",
+                      "expressed": "आपके शरीर, अंदाज़ और आपकी पहली ऊर्जा में बसता है"},
+        "Midheaven": {"domain": "सार्वजनिक बुलावा", "metaphor": "आपके दिखाई देने वाले जीवन की दोपहर",
+                      "question": "दुनिया के सामने मुझे किस रूप में आने के लिए बुलाया जा रहा है?",
+                      "expressed": "आपके करियर, प्रतिष्ठा और समाज में भूमिका में दिखता है"},
+    },
 }
 
 # ─── Sentence templates ──────────────────────────────────────────────
@@ -330,6 +530,63 @@ T: Dict[str, Dict[str, str]] = {
         "house_fallback_text": "{planet}通过{area}的领域来表达。请结合星座一起阅读，看到完整的画面。",
         "aspect_generic": "你的{p1}（{d1}）与{p2}（{d2}）之间：{texture}。当{p1}问“{q1}”时，{p2}用{d2}的方式回答——反之亦然。把这两个声音放在一起读；相位就是它们之间的对话。",
     },
+    # CS: planets/signs stay nominative or go through sign_in(); house numbers
+    # sit in "{n}. dům" (nominative) or "{n}. domu" (genitive), so v/ve never varies.
+    "cs": {
+        "dash": " — ",
+        "domicile_label": "{planet} {sign_in} — ve svém domovském znamení",
+        "domicile_note": "Tomuto znamení ({sign}) vládne {planet}. Energie je tu v plné síle: projevuje se přirozeně a cítí se jako doma.",
+        "exalt_label": "{planet} {sign_in} — v exaltaci",
+        "exalt_note": "Tady energie, kterou nese {planet}, sílí a zjemňuje se — někdy je dokonce výraznější než ve vlastním znamení.",
+        "fall_label": "{planet} {sign_in} — v pádu",
+        "fall_note": "{planet} {sign_in} naráží na odpor. Není to slabost, ale pozvání vědomě rozvíjet to, co nepřichází samo.",
+        "detr_label": "{planet} {sign_in} — naproti svému domovskému znamení",
+        "detr_note": "{planet} tu stojí naproti svému domovskému znamení. Projev tu žádá víc úsilí: mistrovství tu není dar, získává se prací.",
+        "stellium_sign": "Stellium {sign_in}: {planets} — toto znamení zní v horoskopu nejhlasitěji.",
+        "stellium_house": "{n}. dům hostí stellium: {planets} — oblast „{area}“ tu má neobvyklou váhu.",
+        "partile": "Přesný aspekt: {p1} — {aspect} — {p2} (orbis {orb}°). Je tak těsný, že v horoskopu dominuje.",
+        "reception_details": "{p1} {s1_in} (vládce: {p2}) + {p2} {s2_in} (vládce: {p1})",
+        "reception_prefix": "Vzájemná recepce: ",
+        "reception_note": "Vzájemná recepce: každá z planet stojí ve znamení té druhé. Chovají se, jako by byly propojené, a podporují se napříč horoskopem i bez aspektu.",
+        "detr_fall_label": "{planet} {sign_in} — naproti domovskému znamení i znamení exaltace",
+        "detr_fall_note": "{planet} tu stojí naproti svému domovskému znamení i znamení své exaltace. Obvyklý způsob fungování nepřichází hotový: rozvíjí se vědomou praxí a to, co vzniká takovou cestou, bývá nezvykle osobité.",
+        "ruler": "Tvůj Ascendent je {asc_in} a tradičním vládcem tohoto znamení je {ruler} — kormidlo tvého horoskopu tedy drží tahle planeta. U tebe stojí {sign_in}{house_part}: {image}. Všechno, co si o tomto postavení přečteš, si přečti dvakrát, protože zabarvuje všechno ostatní.",
+        "ruler_house": ", v oblasti {n}. domu („{area}“)",
+        "list_sep": ", ",
+        "sign_fallback_title": "{planet} {sign_in}",
+        "sign_fallback_text": "{planet} {sign_in} přebírá vlastnosti tohoto znamení.",
+        "house_fallback_title": "{planet} — {n}. dům",
+        "house_fallback_text": "{planet} se projevuje skrze oblast „{area}“. Čti to spolu s postavením ve znamení — tak uvidíš celý obraz.",
+        "aspect_generic": "{p1} ({d1}) a {p2} ({d2}): {texture}. Tam, kde se {p1} ptá: „{q1}“, odpovídá {p2} jazykem tématu „{d2}“ — a naopak. Čti tyhle dva hlasy jedním dechem: aspekt je rozhovor mezi nimi.",
+    },
+    # HI: {n} receives the oblique ordinal (house_n → "चौथे"), read "{n} भाव में".
+    "hi": {
+        "dash": " — ",
+        "domicile_label": "{planet} {sign_in} — अपनी स्वराशि में",
+        "domicile_note": "{sign} राशि का स्वामी {planet} है। यहाँ इस ग्रह की ऊर्जा पूरी ताक़त में है: वह सहज रूप से व्यक्त होती है और घर जैसा महसूस करती है।",
+        "exalt_label": "{planet} {sign_in} — उच्च स्थिति में",
+        "exalt_note": "{planet} की ऊर्जा यहाँ बढ़ती और निखरती है — कभी-कभी अपनी स्वराशि से भी ज़्यादा।",
+        "fall_label": "{planet} {sign_in} — पतन की स्थिति में",
+        "fall_note": "{sign_in} {planet} की ऊर्जा को प्रतिरोध मिलता है। यह कमज़ोरी नहीं, बल्कि उस चीज़ को सचेत रूप से विकसित करने का निमंत्रण है जो अपने आप नहीं आती।",
+        "detr_label": "{planet} {sign_in} — अपनी स्वराशि के ठीक सामने",
+        "detr_note": "{planet} यहाँ अपनी स्वराशि के ठीक सामने है। यहाँ अभिव्यक्ति ज़्यादा प्रयास माँगती है: महारत मुफ़्त नहीं मिलती, कमाई जाती है।",
+        "stellium_sign": "{sign_in} स्टेलियम: {planets} — यह राशि इस कुंडली में सबसे ऊँची आवाज़ में बोलती है।",
+        "stellium_house": "{n} भाव में स्टेलियम: {planets} — “{area}” का क्षेत्र यहाँ ख़ास वज़न रखता है।",
+        "partile": "सटीक दृष्टि: {p1} — {aspect} — {p2} (ऑर्ब {orb}°)। यह इतनी सटीक है कि पूरी कुंडली पर छाई रहती है।",
+        "reception_details": "{p1} {s1_in} (स्वामी: {p2}) + {p2} {s2_in} (स्वामी: {p1})",
+        "reception_prefix": "परस्पर रिसेप्शन: ",
+        "reception_note": "परस्पर रिसेप्शन: हर ग्रह दूसरे की राशि में बैठा है। दोनों के बीच कोई दृष्टि न हो, तब भी वे जुड़े हुए की तरह काम करते हैं और कुंडली के दो छोरों से एक-दूसरे को सहारा देते हैं।",
+        "detr_fall_label": "{planet} {sign_in} — स्वराशि और उच्च राशि, दोनों के सामने",
+        "detr_fall_note": "{planet} यहाँ अपनी स्वराशि और अपनी उच्च राशि, दोनों के ठीक सामने है। इसका सामान्य तरीक़ा तैयार रूप में नहीं मिलता: वह सचेत अभ्यास से विकसित होता है, और इस तरह सीखी गई बात अक्सर असाधारण रूप से मौलिक होती है।",
+        "ruler": "आपका लग्न {asc_in} है, और इस राशि का पारंपरिक स्वामी {ruler} है — यानी आपकी कुंडली की पतवार इसी ग्रह के हाथ में है। आपकी कुंडली में यह {sign_in}{house_part} है: {image}। इस स्थिति के बारे में आप जो भी पढ़ें, उसे दो बार पढ़ें, क्योंकि यह बाक़ी सब कुछ रंग देती है।",
+        "ruler_house": ", {n} भाव में (“{area}”)",
+        "list_sep": ", ",
+        "sign_fallback_title": "{sign_in} {planet}",
+        "sign_fallback_text": "{sign_in} {planet} इस राशि के गुण अपना लेता है।",
+        "house_fallback_title": "{n} भाव में {planet}",
+        "house_fallback_text": "{planet} “{area}” के क्षेत्र के ज़रिए व्यक्त होता है। पूरी तस्वीर देखने के लिए इसे राशि की स्थिति के साथ पढ़ें।",
+        "aspect_generic": "{p1} ({d1}) और {p2} ({d2}): {texture}। जहाँ {p1} पूछता है “{q1}”, वहाँ {p2} “{d2}” की भाषा में जवाब देता है — और उलटा भी। इन दोनों आवाज़ों को एक साथ पढ़ें: दृष्टि इन दोनों के बीच की बातचीत है।",
+    },
 }
 
 # Aspect textures for the generic aspect fallback (natal + transit).
@@ -366,6 +623,28 @@ ASPECT_TEXTURE: Dict[str, Dict[str, str]] = {
         "Semisextile": "细微的丝线——几乎感觉不到，却真实存在",
         "Semisquare": "轻微而持续的推动——值得留意的小火花",
         "Sesquiquadrate": "慢慢累积的推动——越早调整越有回报",
+    },
+    "cs": {
+        "Conjunction": "splývají v jedno — v tvém životě se tyto energie nedají oddělit",
+        "Sextile": "mezi nimi jsou lehké dveře — stačí malé úsilí a otevře se skutečné plynutí",
+        "Square": "dvě potřeby, z nichž každá chce jít první — bod růstu, kde malé vědomé volby dávají sílu",
+        "Trine": "mezi nimi je přirozené plynutí — dar už je daný, otázkou je jen, jestli ho využíváš",
+        "Opposition": "dva konce jedné houpačky — rovnováha přichází, když každá strana dostane svůj čas, a skrze most, který mezi nimi stavíš",
+        "Quincunx": "neladí spolu automaticky — pomáhají malé, pravidelné úpravy",
+        "Semisextile": "mezi nimi je jemné vlákno — sotva znatelné, ale skutečné",
+        "Semisquare": "mezi nimi je lehké, stálé popichování — drobné jiskry, kterých stojí za to si všímat",
+        "Sesquiquadrate": "mezi nimi pomalu narůstá tlak — vyplácí se včasné doladění",
+    },
+    "hi": {
+        "Conjunction": "दोनों एक हो जाते हैं — आपके जीवन में इन ऊर्जाओं को अलग नहीं किया जा सकता",
+        "Sextile": "इनके बीच एक आसान दरवाज़ा है — थोड़ी-सी कोशिश से सच्चा प्रवाह खुल जाता है",
+        "Square": "दो ज़रूरतें, और दोनों पहले जाना चाहती हैं — यह एक विकास बिंदु है, जहाँ छोटे, सचेत फ़ैसले ताक़त बन जाते हैं",
+        "Trine": "इनके बीच स्वाभाविक प्रवाह है — उपहार मिल चुका है, सवाल बस उसके उपयोग का है",
+        "Opposition": "एक ही झूले के दो छोर — संतुलन तब आता है जब हर पक्ष को उसकी बारी मिले, और उस पुल से, जो इन दोनों के बीच बनता है",
+        "Quincunx": "ये अपने आप एक लय में नहीं आते — छोटे, नियमित समायोजन इन्हें साथ काम करने में मदद करते हैं",
+        "Semisextile": "इनके बीच एक महीन धागा है — बहुत हल्का, पर असली",
+        "Semisquare": "इनके बीच हल्की पर लगातार चुभन है — छोटी चिंगारियाँ, जिन पर ध्यान देना अच्छा है",
+        "Sesquiquadrate": "इनके बीच धीरे-धीरे बढ़ता दबाव है — समय रहते किया गया छोटा बदलाव फल देता है",
     },
 }
 

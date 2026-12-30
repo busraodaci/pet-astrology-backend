@@ -1,0 +1,18 @@
+{
+ "conjunction": {
+  "label": "Návrat Saturnu",
+  "voice": "Saturn se vrací tam, kde stál při tvém narození. Svět tě žádá o začlenění toho, čím se skutečně stáváš — práci, závazky, celou stavbu svého života. Co bylo provizorní, teď žádá základy. Mnoho lidí tu překračuje velký životní práh."
+ },
+ "square_first": {
+  "label": "Otevírající kvadratura Saturnu",
+  "voice": "První velký práh tvého saturnského cyklu. Struktury, které jsou tvým dílem, teď stojí před otázkou upřímnosti. Je to konstruktivní tření — co neunese váhu, bude znovu prozkoumáno."
+ },
+ "opposition": {
+  "label": "Opozice Saturnu",
+  "voice": "Polovina cesty mezi návraty Saturnu. Semínko zasazené při posledním návratu teď dosahuje svého nejplnějšího projevu — a ukazuje i to, čím není. Vrcholný rok, který často žádá buď závazek, nebo upřímné pouštění."
+ },
+ "square_last": {
+  "label": "Uzavírající kvadratura Saturnu",
+  "voice": "Poslední práh před návratem Saturnu. Staré závazky si žádají poctivé zhodnocení. Tohle je rok, kdy dotáhneš to, co chceš nést dál, a pustíš to, co bylo jen cvičením."
+ }
+}

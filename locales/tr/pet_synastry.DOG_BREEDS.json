@@ -537,5 +537,49 @@
    "meraklı",
    "hareketli"
   ]
+ },
+ "Indian Spitz": {
+  "description": "Hindistan'ın neşeli, tetikte küçük bekçisi — ailesine düşkün, çabuk öğrenen ve her an dostça bir uyarı vermeye hazır",
+  "traits": [
+   "neşeli",
+   "tetikte",
+   "sevecen",
+   "oyuncu",
+   "sadık",
+   "zeki"
+  ]
+ },
+ "Indian Pariah Dog (Indie)": {
+  "description": "Hindistan'ın kadim yerli köpeği — zeki, tetikte ve güveni kazanıldığında derinden sadık; sakin, kendine yeten bir yanı var",
+  "traits": [
+   "zeki",
+   "tetikte",
+   "sadık",
+   "bağımsız",
+   "dayanıklı",
+   "sakin"
+  ]
+ },
+ "Rajapalayam": {
+  "description": "Tamil Nadu'nun zarif, beyaz bekçi tazısı — ailesine bağlı, yabancılara mesafeli ve koşacak alanı olduğunda en mutlu",
+  "traits": [
+   "sadık",
+   "koruyucu",
+   "ağırbaşlı",
+   "atletik",
+   "mesafeli",
+   "gözcü"
+  ]
+ },
+ "Mudhol Hound": {
+  "description": "Dekkan'ın ince yapılı, hızlı tazısı — evde nazik ve ağırbaşlı, sessizce bağımsız ve koşmak için yaratılmış",
+  "traits": [
+   "hızlı",
+   "zarif",
+   "nazik",
+   "ağırbaşlı",
+   "bağımsız",
+   "atletik"
+  ]
  }
 }

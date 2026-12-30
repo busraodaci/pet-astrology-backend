@@ -95,7 +95,7 @@ def main():
                 continue
             if f"{mod}.{t}" in CODE_TEMPLATED:
                 continue
-            for lang in ("tr", "ru", "zh"):
+            for lang in ("tr", "ru", "zh", "cs", "hi"):
                 p = os.path.join(_DIR, lang, name)
                 if not os.path.exists(p):
                     print(f"{lang} {name}: MISSING FILE"); continue

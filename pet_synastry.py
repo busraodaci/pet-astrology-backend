@@ -921,6 +921,43 @@ DOG_BREEDS = {
         'needs': ['mental_stimulation', 'interactive_play', 'companionship', 'training_challenges'],
         'dislikes': ['boredom', 'being_alone', 'rough_handling']
     },
+    # --- INDIAN BREEDS ---
+    'Indian Spitz': {
+        'description': 'Cheerful, alert little watchdog from India - affectionate with family, quick to learn and always ready to sound a friendly alarm',
+        'energy_level': 4, 'independence': 2, 'affection': 5, 'playfulness': 4,
+        'vocalization': 4, 'intelligence': 4, 'grooming_needs': 3, 'social_with_strangers': 3,
+        'adaptability': 5, 'trainability': 4,
+        'traits': ['cheerful', 'alert', 'affectionate', 'playful', 'loyal', 'quick-witted'],
+        'needs': ['companionship', 'exercise', 'mental_stimulation', 'consistent_training'],
+        'dislikes': ['being_alone', 'boredom', 'rough_handling']
+    },
+    'Indian Pariah Dog (Indie)': {
+        'description': "India's ancient native dog - clever, alert and deeply loyal once trust is earned, with a calm, self-reliant streak",
+        'energy_level': 4, 'independence': 4, 'affection': 4, 'playfulness': 3,
+        'vocalization': 3, 'intelligence': 5, 'grooming_needs': 1, 'social_with_strangers': 2,
+        'adaptability': 5, 'trainability': 3,
+        'traits': ['intelligent', 'alert', 'loyal', 'independent', 'resilient', 'calm'],
+        'needs': ['exercise', 'time_to_trust', 'consistent_routine', 'mental_stimulation'],
+        'dislikes': ['confinement', 'harsh_treatment', 'boredom']
+    },
+    'Rajapalayam': {
+        'description': 'Graceful white guardian hound from Tamil Nadu - devoted to their family, reserved with strangers and happiest with room to run',
+        'energy_level': 4, 'independence': 4, 'affection': 3, 'playfulness': 3,
+        'vocalization': 3, 'intelligence': 4, 'grooming_needs': 1, 'social_with_strangers': 1,
+        'adaptability': 3, 'trainability': 3,
+        'traits': ['loyal', 'protective', 'dignified', 'athletic', 'reserved', 'watchful'],
+        'needs': ['space', 'exercise', 'early_socialization', 'experienced_owner'],
+        'dislikes': ['confinement', 'harsh_treatment', 'strangers']
+    },
+    'Mudhol Hound': {
+        'description': 'Lean, swift sighthound from the Deccan - gentle and dignified at home, quietly independent and built to run',
+        'energy_level': 5, 'independence': 4, 'affection': 3, 'playfulness': 3,
+        'vocalization': 2, 'intelligence': 4, 'grooming_needs': 1, 'social_with_strangers': 2,
+        'adaptability': 3, 'trainability': 3,
+        'traits': ['swift', 'graceful', 'gentle', 'dignified', 'independent', 'athletic'],
+        'needs': ['space_to_run', 'lots_of_exercise', 'gentle_handling', 'early_socialization'],
+        'dislikes': ['confinement', 'cold', 'harsh_treatment']
+    },
 }
 
 # =============================================================================
@@ -1613,13 +1650,13 @@ def _compute_inter_aspects(owner_planets: Dict, pet_planets: Dict, pet_type: str
     `pet_planets` must already be limited to what the pet's birth data
     supports (calculate_pet_chart does this). The aspects describe the bond;
     they are not part of the harmony index (`scored: False`)."""
-    aspect_defs = {
-        'Conjunction': (0, 10),
-        'Sextile': (60, 6),
-        'Square': (90, 8),
-        'Trine': (120, 8),
-        'Opposition': (180, 10)
-    }
+    # Same orbs as the human synastry (F6): majors 6°, 7° with the Sun or
+    # Moon, the sextile 4° / 5° (astro_calculator.synastry_orb_limit), and
+    # no outer–outer contacts: owner and pet Uranus / Neptune / Pluto aspects
+    # are shared by everyone born in those years, not a trait of this bond.
+    from astro_calculator import GENERATIONAL, SYNASTRY_MAJORS, synastry_orb_limit
+    targets = {name: SYNASTRY_MAJORS[name]
+               for name in ('Conjunction', 'Sextile', 'Square', 'Trine', 'Opposition')}
     aspects = []
     pet_label = "dog" if pet_type == "dog" else "cat"
     # The ten planets only (no nodes, no angles); an owner Moon whose sign is
@@ -1633,6 +1670,8 @@ def _compute_inter_aspects(owner_planets: Dict, pet_planets: Dict, pet_type: str
 
     for o_name, o_data in owner_planets.items():
         for p_name, p_data in pet_planets.items():
+            if o_name in GENERATIONAL and p_name in GENERATIONAL:
+                continue
             o_lon = o_data.get('longitude', 0)
             p_lon = p_data.get('longitude', 0)
             angle = _sep(o_lon, p_lon)
@@ -1641,7 +1680,8 @@ def _compute_inter_aspects(owner_planets: Dict, pet_planets: Dict, pet_type: str
             # a fast Moon (≈13° a day) or a month of Jupiter is never listed
             # as certain from one guessed moment.
             window = [_sep(o_lon, x) for x in (p_data.get('longitude_window') or [])]
-            for asp_name, (target, orb) in aspect_defs.items():
+            for asp_name, target in targets.items():
+                orb = synastry_orb_limit(o_name, p_name, asp_name)
                 if abs(angle - target) <= orb:
                     if any(abs(w - target) > orb for w in window):
                         break
@@ -1973,6 +2013,9 @@ def calculate_pet_owner_synastry(owner_chart: Dict, pet_chart: Dict) -> Dict:
         'score_breakdown': result['components'],
         'score_breakdown_text': breakdown_texts(result['components'], breed_data, lang),
         'explanation': result['explanation'],
+        # Only the breed is known (no birth data): the app shows a chip; the
+        # index is capped at 85 (pet_model.BREED_ONLY_RAW_CAP).
+        'breed_only': bool(result.get('breed_only')),
         'certainty': (pet_chart.get('certainty') or []) + score_basis_notes(result, pet_type, lang)
                      + owner_certainty(owner_time_known, owner_moon is None, lang),
         'owner_chinese_zodiac': owner_cn,
@@ -2474,12 +2517,16 @@ import unicodedata as _ud
 
 def norm_text(text: str) -> str:
     """Fold case, Turkish ı/İ, accents, ё and punctuation so 'Dalmaçyalı',
-    'dalmacyali' and 'DALMAÇYALI' compare equal."""
+    'dalmacyali' and 'DALMAÇYALI' compare equal; Devanagari keeps its
+    vowel signs and viramas."""
     t = str(text or '').replace('İ', 'i').replace('I', 'i').replace('ı', 'i').casefold()
     t = t.replace('ё', 'е')
-    t = ''.join(c for c in _ud.normalize('NFKD', t) if not _ud.combining(c))
-    t = ''.join(c if c.isalnum() else ' ' for c in t)
-    return ' '.join(t.split())
+    # Drop Latin/Cyrillic accents (U+0300–U+036F) but keep the vowel signs,
+    # viramas and nuktas of Indic scripts (Mn/Mc) — 'लैब्राडोर' must stay
+    # one word, not 'ल बर ड र'.
+    t = ''.join(c for c in _ud.normalize('NFKD', t) if not ('\u0300' <= c <= '\u036f'))
+    t = ''.join(c if c.isalnum() or _ud.category(c) in ('Mn', 'Mc') else ' ' for c in t)
+    return _ud.normalize('NFC', ' '.join(t.split()))
 
 
 def _build_breed_index() -> Dict[str, List[Tuple[str, str]]]:
@@ -2514,6 +2561,23 @@ def resolve_breed(pet_type: str, text: str) -> str:
     return _EXACT.get(pet_type, {}).get(norm_text(text), '')
 
 
+def _within_one_edit(a: str, b: str) -> bool:
+    """Damerau–Levenshtein distance ≤ 1 (one insertion, deletion,
+    substitution or swap of neighbours), O(len)."""
+    if a == b:
+        return True
+    la, lb = len(a), len(b)
+    if abs(la - lb) > 1:
+        return False
+    i = 0
+    while i < min(la, lb) and a[i] == b[i]:
+        i += 1
+    if la == lb:
+        return (a[i + 1:] == b[i + 1:]
+                or (i + 1 < la and a[i] == b[i + 1] and a[i + 1] == b[i] and a[i + 2:] == b[i + 2:]))
+    return a[i + 1:] == b[i:] if la > lb else a[i:] == b[i + 1:]
+
+
 def search_breeds(pet_type: str, query: str, limit: int = 10) -> List[str]:
     """Breed ids ranked for a free-text query: exact > prefix > word prefix >
     substring > close spelling. Deterministic (ties by id)."""
@@ -2530,6 +2594,8 @@ def search_breeds(pet_type: str, query: str, limit: int = 10) -> List[str]:
             sc = 70
         elif q in n:
             sc = 60
+        elif len(q) >= 4 and _within_one_edit(q, n):
+            sc = 55                       # one typo away ("dalmatyali", "huskey")
         else:
             r = _difflib.SequenceMatcher(None, q, n).ratio()
             sc = 50 * r if r >= 0.72 else 0

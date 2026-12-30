@@ -1,0 +1,138 @@
+{
+ "1": {
+  "traits": [
+   "odolný",
+   "odhodlaný",
+   "nezávislý"
+  ],
+  "health_considerations": [
+   "v chladných dnech ocení obzvlášť útulné místo k odpočinku",
+   "často miluje teplé, klidné hry doma"
+  ],
+  "personality_notes": "Mazlíčci narození v lednu mívají silný instinkt přežití a bývají samostatnější."
+ },
+ "2": {
+  "traits": [
+   "intuitivní",
+   "jedinečný",
+   "citlivý"
+  ],
+  "health_considerations": [
+   "všímá si drobných změn v domácnosti — drž režim jemný"
+  ],
+  "personality_notes": "Únoroví mazlíčci mívají jedinečnou povahu a silnou intuici."
+ },
+ "3": {
+  "traits": [
+   "přizpůsobivý",
+   "zasněný",
+   "probouzející se energie"
+  ],
+  "health_considerations": [
+   "miluje nové jarní vůně — procházka s čicháním nebo místo u okna je pro něj svátek"
+  ],
+  "personality_notes": "Březnovým mazlíčkům s příchodem jara přibývá energie a často jsou velmi přizpůsobiví."
+ },
+ "4": {
+  "traits": [
+   "energický",
+   "průkopnický",
+   "hravý"
+  ],
+  "health_considerations": [
+   "živá jarní energie",
+   "miluje první výpravy ven"
+  ],
+  "personality_notes": "Dubnoví mazlíčci bývají plní energie a průkopnického ducha — přišli na svět v ideální čas."
+ },
+ "5": {
+  "traits": [
+   "dobře socializovaný",
+   "zvídavý",
+   "vyrovnaný"
+  ],
+  "health_considerations": [
+   "narodil se v živém, společenském období",
+   "rád poznává nové přátele, ale svým tempem"
+  ],
+  "personality_notes": "Květnoví mazlíčci těží z období, kdy je socializace v plném proudu, a bývají dobře vyrovnaní."
+ },
+ "6": {
+  "traits": [
+   "komunikativní",
+   "pečující",
+   "hravý"
+  ],
+  "health_considerations": [
+   "miluje sluneční místečka a čas venku",
+   "užívá si dlouhé, světlé večery"
+  ],
+  "personality_notes": "Červnoví mazlíčci bývají velmi společenští a komunikativní a od začátku se skvěle rozvíjejí."
+ },
+ "7": {
+  "traits": [
+   "sebejistý",
+   "vřelý",
+   "ochranitelský"
+  ],
+  "health_considerations": [
+   "v horkých dnech ocení chladné, stinné místo k odpočinku"
+  ],
+  "personality_notes": "Červencoví mazlíčci často rozvinou sebejistou, vřelou povahu s ochranitelskými instinkty."
+ },
+ "8": {
+  "traits": [
+   "vznešený",
+   "pozorný",
+   "důstojný"
+  ],
+  "health_considerations": [
+   "ocení chladná místa k odpočinku a klidné polední hodiny"
+  ],
+  "personality_notes": "Srpnoví mazlíčci mívají vznešené držení těla a bedlivě sledují své okolí."
+ },
+ "9": {
+  "traits": [
+   "vyrovnaný",
+   "společenský",
+   "vybíravý"
+  ],
+  "health_considerations": [
+   "snadno si zvyká na klidný režim"
+  ],
+  "personality_notes": "Zářijoví mazlíčci často projevují vyrovnanou povahu a společenskou eleganci."
+ },
+ "10": {
+  "traits": [
+   "tajemný",
+   "intenzivní",
+   "okouzlující"
+  ],
+  "health_considerations": [
+   "když se dny zkracují, miluje útulné skrýše"
+  ],
+  "personality_notes": "Říjnoví mazlíčci mívají tajemnou, intenzivní a hlubokou povahu."
+ },
+ "11": {
+  "traits": [
+   "hluboký",
+   "dobrodružný",
+   "odolný"
+  ],
+  "health_considerations": [
+   "s blížící se zimou si užívá teplé deky a hraní doma"
+  ],
+  "personality_notes": "Listopadoví mazlíčci si vytvářejí hluboká pouta a mají odolného ducha."
+ },
+ "12": {
+  "traits": [
+   "filozofický",
+   "odhodlaný",
+   "moudrý"
+  ],
+  "health_considerations": [
+   "miluje útulný zimní pelíšek a pomalé, hřejivé večery"
+  ],
+  "personality_notes": "Prosincoví mazlíčci často působí jako moudré, staré duše."
+ }
+}

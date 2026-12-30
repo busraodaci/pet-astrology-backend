@@ -342,7 +342,7 @@ def build_narrative(sig: Dict, oracle: Dict, wave: Dict) -> Dict:
     )
 
     chrom_function = chrom_info.get("function", "")
-    chrom_theme = (chrom_info.get("theme", "") or "").rstrip(".")
+    chrom_theme = (chrom_info.get("theme", "") or "").rstrip(".。।").rstrip()
     family_para = (
         f"You belong to the {chrom_info.get('name', '')}: you are {_a_or_an(chrom_function)} "
         f"{chrom_function} of the galactic spectrum. {chrom_theme}. "
@@ -563,7 +563,7 @@ def _narrative_i18n(lang: str, sig: Dict, oracle: Dict, wave: Dict) -> Dict:
                                            colour=mi.COLOUR[lang].get(seal["colour"], ""), family=family),
         "family_paragraph": t["family"].format(family_name=chrom.get("name", ""),
                                                function=chrom.get("function", ""),
-                                               chrom_theme=(chrom.get("theme", "") or "").rstrip(".。"),
+                                               chrom_theme=(chrom.get("theme", "") or "").rstrip(".。।").rstrip(),
                                                castle_name=castle.get("name", ""),
                                                castle_function=castle.get("function", ""),
                                                castle_theme=castle.get("theme", "")),

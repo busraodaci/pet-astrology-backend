@@ -16,7 +16,7 @@ import natal_shape
 
 from sabian_data import symbol_for_longitude
 from planet_voices import voice as _voice
-from i18n import current_lang, lower
+from i18n import current_lang, lower, strip_stop
 import natal_i18n as nl
 
 
@@ -161,6 +161,12 @@ _NOTES = {
     "zh": {"angles": "没有出生时间，无法确定上升点和天顶及其符号，因此不纳入解读。",
            "moon_out": "那天月亮靠近星座交界处，连它所在的星座都取决于出生时刻，所以我们不猜测它的符号，暂不纳入。",
            "moon_noon": "月亮每天大约移动13°，这里给出的是正午度数的符号——只是那一天几个可能画面中的一个。"},
+    "cs": {"angles": "Bez času narození nelze určit Ascendent a Medium coeli (MC) — ani jejich symboly; proto ve výkladu nejsou.",
+           "moon_out": "Měsíc byl ten den blízko hranice znamení, takže na hodině závisí i jeho znamení: jeho symbol raději vynecháváme, než abychom hádali.",
+           "moon_noon": "Měsíc urazí asi 13° za den, a tak je tu jeho symbol uveden pro polední stupeň — jeden z několika možných obrazů toho dne."},
+    "hi": {"angles": "जन्म-समय न होने से लग्न और मध्याकाश (MC) — और उनके प्रतीक — जाने नहीं जा सकते; इसलिए इन्हें शामिल नहीं किया गया।",
+           "moon_out": "उस दिन चंद्रमा राशि की सीमा के पास था, इसलिए उसकी राशि भी जन्म के घंटे पर निर्भर है: अनुमान लगाने के बजाय उसका प्रतीक छोड़ दिया गया है।",
+           "moon_noon": "चंद्रमा दिन में लगभग 13° चलता है, इसलिए यहाँ उसका प्रतीक दोपहर के अंश का है — उस दिन की कई संभावित छवियों में से एक।"},
 }
 
 
@@ -174,6 +180,10 @@ _SOURCES = {
            "note": "Краткие описания образов и толкования написаны авторами приложения."},
     "zh": {"tradition": "萨比恩符号——由马克·埃德蒙·琼斯与埃尔茜·惠勒接收，圣迭戈，1925年",
            "note": "画面概述与解读均为本应用自己的文字。"},
+    "cs": {"tradition": "Sabiánské symboly — přijali Marc Edmund Jones a Elsie Wheelerová, San Diego, 1925",
+           "note": "Shrnutí obrazů a výklady jsou vlastními slovy aplikace."},
+    "hi": {"tradition": "सेबियन प्रतीक — Marc Edmund Jones और Elsie Wheeler द्वारा प्राप्त, सैन डिएगो, 1925",
+           "note": "छवियों के सार और व्याख्याएँ ऐप के अपने शब्दों में हैं।"},
 }
 
 
@@ -233,7 +243,7 @@ def _build_narrative(triplet: List[Dict]) -> Dict:
     return {"intro": intro, "core": core}
 
 
-# ─── TR / RU / ZH ────────────────────────────────────────────────────
+# ─── TR / RU / ZH / CS / HI ────────────────────────────────────────────────────
 _T = {
     "tr": {
         "opening": "{planet} senin {domain} alanın — {metaphor}. Bu yerleşimde {planet} {expressed}.",
@@ -258,6 +268,23 @@ _T = {
         "intro": "黄道上的每一度都有自己的萨比恩符号——出自1925年马克·埃德蒙·琼斯与埃尔茜·惠勒接收的那套符号，是一个简短而富有诗意的画面，这里用我们自己的话加以概括。它们读起来像专属于你的公案：每一个都需要你静静与之相处，而不是去破解。",
         "core_item": "你的{planet}（{sign} {degree}°）——“{symbol}”",
         "closing": "三个画面，一同勾勒出一个人生的形状：你来此要做什么（太阳）、你私下需要什么（月亮），以及你如何走进任何一个房间（上升点）。和最让你惊讶的那个画面待在一起——它通常是最懂你的那一个。",
+    },    # cs: planet as nominative subject; domain inside „…“ (no case change).
+    "cs": {
+        "opening": "{planet} představuje tvou oblast „{domain}“ — {metaphor}. V tomto postavení {planet} {expressed}.",
+        "bridge_kw": "Na tomto stupni nese {planet_short} energii „{keyword}“.",
+        "invitation": "Polož obraz „{symbol}“ vedle otázky tohoto bodu — „{question}“ — a všimni si, co vyplouvá na povrch. Tento symbol je orákulum, které vesmír svěřil tvé oblasti „{domain}“.",
+        "intro": "Každý stupeň zvěrokruhu má svůj sabiánský symbol — krátký básnický obraz ze souboru, který v roce 1925 přijali Marc Edmund Jones a Elsie Wheelerová; tady ho shrnujeme vlastními slovy. Čtou se jako osobní kóany: s každým je dobré chvíli pobýt, ne ho luštit.",
+        "core_item": "{planet} ({sign} {degree}°) — „{symbol}“",
+        "closing": "Tři obrazy. Společně načrtávají tvar jednoho života: proč jsi tady (Slunce), co ve skrytu potřebuješ (Měsíc) a jak vstupuješ do jakékoli místnosti (Ascendent). Pobuď s obrazem, který tě nejvíc překvapí — obvykle je to ten, který tě zná nejlépe.",
+    },
+    # hi: names before postpositions / inside “…”; sentences end with "।".
+    "hi": {
+        "opening": "{planet} आपके जीवन में “{domain}” का क्षेत्र है — {metaphor}। यहाँ {planet} {expressed}।",
+        "bridge_kw": "इस अंश पर {planet_short} “{keyword}” की ऊर्जा लिए हुए है।",
+        "invitation": "“{symbol}” छवि को इस बिंदु के प्रश्न — “{question}” — के साथ रखें और देखें कि भीतर क्या उभरता है। यह प्रतीक वह दैववाणी है, जो ब्रह्मांड ने आपके “{domain}” के क्षेत्र को सौंपी है।",
+        "intro": "राशिचक्र के हर अंश का अपना सेबियन प्रतीक है — एक छोटी काव्यात्मक छवि, उस संग्रह से जिसे 1925 में मार्क एडमंड जोन्स और एल्सी व्हीलर ने प्राप्त किया था; यहाँ उसे हमारे अपने शब्दों में संक्षेप में कहा गया है। ये निजी कोआन की तरह पढ़े जाते हैं: हर एक के साथ ठहरना है, उसे सुलझाना नहीं।",
+        "core_item": "{planet} ({sign} राशि, {degree}°) — “{symbol}”",
+        "closing": "तीन छवियाँ। साथ मिलकर ये एक जीवन का आकार खींचती हैं: आप यहाँ किसलिए हैं (सूर्य), भीतर से आपको क्या चाहिए (चंद्रमा), और किसी भी कमरे में आपका आगमन कैसा होता है (लग्न)। जो छवि आपको सबसे ज़्यादा चौंकाए, उसके साथ ठहरें — अक्सर वही आपको सबसे अच्छी तरह जानती है।",
     },
 }
 
@@ -267,13 +294,20 @@ def _placement_i18n(lang: str, point: str, e: Dict) -> str:
     v = nl.voice(lang, point) or {"domain": nl.planet(lang, point), "metaphor": "",
                                   "expressed": "", "question": ""}
     pname = nl.planet(lang, point)
+    if lang in ("cs", "hi"):
+        # The templates add their own full stop ("." / "।"): no doubled stops.
+        v = {**v, "metaphor": strip_stop(v.get("metaphor", "")),
+             "expressed": strip_stop(v.get("expressed", ""))}
     keyword = e.get("keyword") or ""
     if lang != "zh":
         keyword = lower(lang, keyword)
     parts = [t["opening"].format(planet=pname, **v)]
     if keyword:   # meaning is shown on its own line (no repeat)
         parts.append(t["bridge_kw"].format(keyword=keyword, planet_short=pname))
-    parts.append(t["invitation"].format(symbol=e.get("symbol", ""), question=v["question"],
+    symbol = e.get("symbol", "")
+    if lang in ("cs", "hi"):
+        symbol = strip_stop(symbol)   # quoted mid-sentence: no stop inside „…“ / “…”
+    parts.append(t["invitation"].format(symbol=symbol, question=v["question"],
                                         domain=v["domain"]))
     return ("" if lang == "zh" else " ").join(parts)
 

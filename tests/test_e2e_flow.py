@@ -154,7 +154,9 @@ def test_full_user_journey():
 
     # 9) Delete the account; login fails afterwards
     # Deleting needs the current password (a session alone isn't enough)
-    no_pw = requests.delete(f"{BASE_URL}/api/auth/account", headers=_auth(token)).json()
+    # (current build: X-App-Version set; legacy builds see test_round4_api.py)
+    no_pw = requests.delete(f"{BASE_URL}/api/auth/account",
+                            headers={**_auth(token), "X-App-Version": "1.0"}).json()
     assert no_pw["success"] is False and no_pw["code"] == "password_required"
     d = requests.delete(f"{BASE_URL}/api/auth/account", headers=_auth(token),
                         json={"password": password}).json()

@@ -8,7 +8,7 @@ import pytest
 from i18n import _lang_var, set_lang
 from locales import localized
 
-LANGS = ("en", "tr", "ru", "zh")
+LANGS = ("en", "tr", "ru", "zh", "cs", "hi")
 SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio",
          "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
 
@@ -59,7 +59,7 @@ def test_fallbacks_have_correct_ordinals_and_no_house_hint(lang):
     assert ph.interpret_planet_in_house("Vesta", 2)["keywords"][1] == "2nd house"
     assert ph.interpret_planet_in_house("Vesta", 11)["keywords"][1] == "11th house"
     assert "house" not in ps.interpret_planet_in_sign("Vesta", "Leo")["text"]
-    for code in ("tr", "ru", "zh"):
+    for code in ("tr", "ru", "zh", "cs", "hi"):
         lang(code)
         t = ps.interpret_planet_in_sign("Vesta", "Leo")["text"]
         assert "планет" not in t and "ev yerleşim" not in t and "宫位" not in t
@@ -88,7 +88,7 @@ def test_sabian_gemini_12_and_libra_28_images():
     assert MEANINGS[71]["keyword"] == "SELF-ASSERTION"
     assert "Light" in l28["symbol"] and "gloomy" not in l28["symbol"]
     assert MEANINGS[207]["keyword"] == "BRIGHTENING"
-    for code in ("tr", "ru", "zh"):
+    for code in ("tr", "ru", "zh", "cs", "hi"):
         sym = localized(SABIAN_SYMBOLS, "sabian_data", "SABIAN_SYMBOLS", code)
         mean = localized(MEANINGS, "sabian_meanings", "MEANINGS", code)
         for i in (71, 207):
@@ -242,7 +242,7 @@ def test_small_wording_fixes():
     import pet_i18n
     import planet_in_house as ph
     assert "scandal" not in ph.INTERPRETATIONS["Neptune"][10]["text"]
-    for code in ("tr", "ru", "zh"):
+    for code in ("tr", "ru", "zh", "cs", "hi"):
         t = localized(ph.INTERPRETATIONS, "planet_in_house", "INTERPRETATIONS", code)["Neptune"][10]["text"]
         assert "skandal" not in t and "скандал" not in t and "丑闻" not in t
     assert ns.STORY["ru"]["room"][5] == "в игровой комнате"

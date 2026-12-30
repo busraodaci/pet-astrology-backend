@@ -84,6 +84,8 @@ NATURE_LABEL: Dict[str, Dict[str, str]] = {
     "tr": {"harmonious": "akış", "challenging": "gelişim noktası", "neutral": "vurgu"},
     "ru": {"harmonious": "поток", "challenging": "точка роста", "neutral": "акцент"},
     "zh": {"harmonious": "顺流", "challenging": "成长点", "neutral": "强调"},
+    "cs": {"harmonious": "plynutí", "challenging": "bod růstu", "neutral": "důraz"},
+    "hi": {"harmonious": "प्रवाह", "challenging": "विकास बिंदु", "neutral": "ज़ोर"},
 }
 
 # Shown when the birth time is unknown (pets, or a person without a time).
@@ -99,6 +101,12 @@ NO_TIME_NOTE: Dict[str, str] = {
            "транзита, поэтому её точное положение неизвестно."),
     "zh": ("出生时间未知：不显示宫位、上升点和天顶，也不显示对本命月亮的行运——"
            "月亮一天大约移动13°，超过行运的容许度，因此无法确定它的准确位置。"),
+    "cs": ("Čas narození není známý: domy, Ascendent a Medium coeli (MC) nejsou zobrazeny, "
+           "stejně jako tranzity k natálnímu Měsíci — během dne narození urazí Měsíc asi 13°, "
+           "víc než orbis tranzitu, takže jeho přesná poloha není známá."),
+    "hi": ("जन्म का समय अज्ञात है: भाव, लग्न और मध्याकाश (MC) नहीं दिखाए गए हैं, और न ही "
+           "जन्म कुंडली के चंद्रमा पर गोचर — जन्म के दिन चंद्रमा लगभग 13° चलता है, जो गोचर के "
+           "ऑर्ब से ज़्यादा है, इसलिए उसकी सटीक स्थिति ज्ञात नहीं है।"),
 }
 
 # How long a transit planet stays on a point: Moon hours, inner planets

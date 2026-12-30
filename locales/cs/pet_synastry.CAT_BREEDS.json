@@ -1,0 +1,464 @@
+{
+ "Tekir (Tabby)": {
+  "description": "Klasická turecká pouliční kočka — nezávislá, ostřílená ulicí a odolná přeživší",
+  "traits": [
+   "ostřílená ulicí",
+   "odolná",
+   "nezávislá",
+   "vynalézavá",
+   "teritoriální",
+   "přizpůsobivá"
+  ]
+ },
+ "Calico": {
+  "description": "Temperamentní, drzé a jedinečně barevné kočky se silnou osobností",
+  "traits": [
+   "temperamentní",
+   "drzá",
+   "nezávislá",
+   "umíněná",
+   "mazlivá, když sama chce",
+   "bojovná"
+  ]
+ },
+ "Tuxedo": {
+  "description": "Okouzlující, chytré a společenské kočky s nezaměnitelnou černobílou kresbou",
+  "traits": [
+   "okouzlující",
+   "chytrá",
+   "společenská",
+   "sebejistá",
+   "hravá",
+   "výrazná"
+  ]
+ },
+ "Smoke": {
+  "description": "Tajemné, elegantní a tiše pozorné kočky se stříbřitě tónovanou srstí",
+  "traits": [
+   "tajemná",
+   "pozorná",
+   "tichá",
+   "elegantní",
+   "intuitivní",
+   "vybíravá"
+  ]
+ },
+ "Tortoiseshell": {
+  "description": "Proslulé svou bojovností, věrností a osobitostí — typická „želvovinová“ povaha",
+  "traits": [
+   "bojovná",
+   "věrná",
+   "svéhlavá",
+   "vášnivá",
+   "upovídaná",
+   "kočka jednoho člověka"
+  ]
+ },
+ "Mixed Breed": {
+  "description": "Jedinečné kombinace s nejrůznějšími povahami — každá je opravdu jediná svého druhu",
+  "traits": [
+   "jedinečná",
+   "přizpůsobivá",
+   "odolná",
+   "rozmanitá",
+   "překvapivá",
+   "otužilá"
+  ]
+ },
+ "Domestic Shorthair": {
+  "description": "Nejrozšířenější kočka na světě — všestranná, pohodová a nekonečně rozmanitá",
+  "traits": [
+   "všestranná",
+   "otužilá",
+   "přizpůsobivá",
+   "vyrovnaná",
+   "nezávislá",
+   "rozmanitá"
+  ]
+ },
+ "Domestic Longhair": {
+  "description": "Nadýchané, jemné a rozmanité dlouhosrsté kočky s nejrůznějšími povahami",
+  "traits": [
+   "jemná",
+   "nadýchaná",
+   "rozmanitá",
+   "mazlivá",
+   "klidná",
+   "krásná"
+  ]
+ },
+ "Unknown / Stray": {
+  "description": "Přeživší narozené na ulici, s divokou moudrostí — přistupuj trpělivě a získáš oddanou věrnost",
+  "traits": [
+   "přeživší",
+   "opatrná",
+   "věrná, když přilne",
+   "nezávislá",
+   "divoká moudrost",
+   "odolná"
+  ]
+ },
+ "Persian": {
+  "description": "Jemné, tiché a mírné kočky na klín",
+  "traits": [
+   "klidná",
+   "jemná",
+   "věrná",
+   "tichá",
+   "mazlivá",
+   "miluje pravidelnost"
+  ]
+ },
+ "Maine Coon": {
+  "description": "Jemní obři s povahou trochu jako pes",
+  "traits": [
+   "přátelská",
+   "inteligentní",
+   "hravá",
+   "věrná",
+   "společenská",
+   "dobrodružná"
+  ]
+ },
+ "Siamese": {
+  "description": "Upovídané, inteligentní a hluboce přilnavé společnice",
+  "traits": [
+   "upovídaná",
+   "žádá si pozornost",
+   "inteligentní",
+   "věrná",
+   "společenská",
+   "zvídavá"
+  ]
+ },
+ "British Shorthair": {
+  "description": "Klidné, pohodové a důstojné společnice",
+  "traits": [
+   "důstojná",
+   "klidná",
+   "nezávislá",
+   "věrná",
+   "zdrženlivá",
+   "trpělivá"
+  ]
+ },
+ "Ragdoll": {
+  "description": "Poddajné, mazlivé a uvolněné kočky na klín",
+  "traits": [
+   "poddajná",
+   "důvěřivá",
+   "mazlivá",
+   "uvolněná",
+   "jemná",
+   "oddaná"
+  ]
+ },
+ "Bengal": {
+  "description": "Atletické, energické společnice s divokým vzhledem",
+  "traits": [
+   "atletická",
+   "energická",
+   "zvídavá",
+   "inteligentní",
+   "divoká",
+   "hravá"
+  ]
+ },
+ "Abyssinian": {
+  "description": "Aktivní, hravé a velmi inteligentní objevitelky",
+  "traits": [
+   "zvídavá",
+   "aktivní",
+   "inteligentní",
+   "hravá",
+   "společenská",
+   "dobrodružná"
+  ]
+ },
+ "Scottish Fold": {
+  "description": "Mírné, přizpůsobivé a mazlivé společnice",
+  "traits": [
+   "sladká",
+   "přizpůsobivá",
+   "věrná",
+   "jemná",
+   "zvídavá",
+   "mazlivá"
+  ]
+ },
+ "Sphynx": {
+  "description": "Energické, mazlivé extrovertky, které stojí o pozornost",
+  "traits": [
+   "extrovertní",
+   "mazlivá",
+   "hravá",
+   "vřelá",
+   "společenská",
+   "vyhledává pozornost"
+  ]
+ },
+ "Russian Blue": {
+  "description": "Jemné, plaché a oddané kočky jednoho člověka",
+  "traits": [
+   "plachá",
+   "věrná",
+   "jemná",
+   "inteligentní",
+   "zdrženlivá",
+   "oddaná"
+  ]
+ },
+ "Burmese": {
+  "description": "Společnice zaměřené na lidi, hravé a trochu jako pes",
+  "traits": [
+   "společenská",
+   "hravá",
+   "věrná",
+   "energická",
+   "mazlivá",
+   "jako pes"
+  ]
+ },
+ "Birman": {
+  "description": "Jemné, tiché a mazlivé posvátné kočky",
+  "traits": [
+   "jemná",
+   "spirituální",
+   "mazlivá",
+   "tichá",
+   "oddaná",
+   "mírumilovná"
+  ]
+ },
+ "Norwegian Forest Cat": {
+  "description": "Nezávislé, atletické a jemné lesní bytosti",
+  "traits": [
+   "nezávislá",
+   "atletická",
+   "jemná",
+   "trpělivá",
+   "přirozená",
+   "odolná"
+  ]
+ },
+ "Exotic Shorthair": {
+  "description": "Klidné, sladké a pohodové příbuzné perské kočky",
+  "traits": [
+   "klidná",
+   "sladká",
+   "hravá",
+   "mazlivá",
+   "pohodová",
+   "tichá"
+  ]
+ },
+ "Tonkinese": {
+  "description": "Společenské, inteligentní a uličnické bavičky",
+  "traits": [
+   "společenská",
+   "inteligentní",
+   "uličnická",
+   "mazlivá",
+   "hravá",
+   "upovídaná"
+  ]
+ },
+ "Turkish Angora": {
+  "description": "Elegantní, hravé a odhodlané přírodní poklady",
+  "traits": [
+   "elegantní",
+   "hravá",
+   "odhodlaná",
+   "inteligentní",
+   "půvabná",
+   "svéhlavá"
+  ]
+ },
+ "Turkish Van": {
+  "description": "Energické turecké kočky, které milují vodu a jsou zarytě nezávislé",
+  "traits": [
+   "energická",
+   "miluje vodu",
+   "nezávislá",
+   "atletická",
+   "věrná",
+   "odvážná"
+  ]
+ },
+ "Bombay": {
+  "description": "Mazlivé, hravé kočky trochu jako pes, podobné malému panterovi",
+  "traits": [
+   "mazlivá",
+   "hravá",
+   "inteligentní",
+   "věrná",
+   "vyhledává pozornost",
+   "vřelá"
+  ]
+ },
+ "Devon Rex": {
+  "description": "Skřítkovské, hravé a velmi společenské klaunky",
+  "traits": [
+   "hravá",
+   "uličnická",
+   "mazlivá",
+   "inteligentní",
+   "klaunská",
+   "společenská"
+  ]
+ },
+ "Ragamuffin": {
+  "description": "Poddajní, trpěliví a nesmírně mazliví plyšoví medvídci",
+  "traits": [
+   "poddajná",
+   "trpělivá",
+   "mazlivá",
+   "důvěřivá",
+   "jemná",
+   "láskyplná"
+  ]
+ },
+ "American Shorthair": {
+  "description": "Pohodové, přizpůsobivé společnice, které se hodí do rodiny",
+  "traits": [
+   "přizpůsobivá",
+   "přátelská",
+   "nezávislá",
+   "otužilá",
+   "pohodová",
+   "vyrovnaná"
+  ]
+ },
+ "Himalayan": {
+  "description": "Sladcí, poddajní a oddaní kříženci perské a siamské kočky",
+  "traits": [
+   "sladká",
+   "poddajná",
+   "oddaná",
+   "klidná",
+   "jemná",
+   "krásná"
+  ]
+ },
+ "Somali": {
+  "description": "Aktivní, inteligentní dlouhosrsté habešské kočky, trochu podobné lišce",
+  "traits": [
+   "aktivní",
+   "inteligentní",
+   "zvídavá",
+   "hravá",
+   "jako liška",
+   "dobrodružná"
+  ]
+ },
+ "Chartreux": {
+  "description": "Tiché, pozorné francouzské společnice s úsměvem ve tváři",
+  "traits": [
+   "tichá",
+   "pozorná",
+   "věrná",
+   "jemná",
+   "inteligentní",
+   "trpělivá"
+  ]
+ },
+ "Oriental Shorthair": {
+  "description": "Upovídané, inteligentní a nesmírně společenské příbuzné siamské kočky",
+  "traits": [
+   "upovídaná",
+   "inteligentní",
+   "společenská",
+   "žádá si pozornost",
+   "věrná",
+   "výrazná"
+  ]
+ },
+ "Cornish Rex": {
+  "description": "Atletické, dobrodružné a navždy kotěcí",
+  "traits": [
+   "atletická",
+   "dobrodružná",
+   "hravá",
+   "zvídavá",
+   "energická",
+   "akrobatická"
+  ]
+ },
+ "Aegean Cat": {
+  "description": "Společenská, čilá ostrovní kočka z egejského pobřeží — zvídavá, hravá a u vody spokojená",
+  "traits": [
+   "společenská",
+   "hravá",
+   "zvídavá",
+   "přizpůsobivá",
+   "miluje vodu",
+   "inteligentní"
+  ]
+ },
+ "Anatolian Cat": {
+  "description": "Otužilá, přizpůsobivá krátkosrstá kočka z Anatolie — nezávislá, hravá a báječně snadná na soužití",
+  "traits": [
+   "přizpůsobivá",
+   "nezávislá",
+   "hravá",
+   "zvídavá",
+   "otužilá",
+   "vynalézavá"
+  ]
+ },
+ "Siberian": {
+  "description": "Silná, mazlivá lesní kočka s hustou srstí a hravou, trochu psí povahou",
+  "traits": [
+   "mazlivá",
+   "hravá",
+   "atletická",
+   "jako pes",
+   "inteligentní",
+   "věrná"
+  ]
+ },
+ "British Longhair": {
+  "description": "Klidná sestřenice britské krátkosrsté kočky s plyšovou srstí — pohodová a tiše mazlivá",
+  "traits": [
+   "klidná",
+   "důstojná",
+   "pohodová",
+   "zdrženlivá",
+   "trpělivá",
+   "jemná"
+  ]
+ },
+ "Egyptian Mau": {
+  "description": "Rychlá, tečkovaná a citlivá — věrná kočka, která silně přilne ke své rodině",
+  "traits": [
+   "atletická",
+   "věrná",
+   "citlivá",
+   "hravá",
+   "inteligentní",
+   "vybíravá"
+  ]
+ },
+ "Korat": {
+  "description": "Jemná stříbrně modrá kočka z Thajska — tichá, oddaná a nejšťastnější v blízkosti svého člověka",
+  "traits": [
+   "jemná",
+   "oddaná",
+   "tichá",
+   "inteligentní",
+   "věrná",
+   "citlivá"
+  ]
+ },
+ "Ocicat": {
+  "description": "Tečkovaná kočka divokého vzhledu, která miluje lidi — otevřená, učenlivá a plná energie",
+  "traits": [
+   "otevřená",
+   "atletická",
+   "společenská",
+   "hravá",
+   "inteligentní",
+   "sebejistá"
+  ]
+ }
+}

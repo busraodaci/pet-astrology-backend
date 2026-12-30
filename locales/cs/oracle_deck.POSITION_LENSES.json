@@ -1,0 +1,74 @@
+{
+ "past": {
+  "lens": "to, co odchází",
+  "voice": "Energie „{tone_name} {seal_name}“ bděla nad tím, co teď necháváš za sebou.",
+  "verb_phase": "už vykonala své dílo",
+  "invitation": "Vzdej čest tomu, co ti dala. Pusť to bez smutku."
+ },
+ "present": {
+  "lens": "to, kde energie žije teď",
+  "voice": "Energie „{tone_name} {seal_name}“ je v tobě dnes živá.",
+  "verb_phase": "právě teď tebou prochází",
+  "invitation": "Pobuď s otázkou, kterou ti tato karta klade právě teď."
+ },
+ "future": {
+  "lens": "to, co se blíží",
+  "voice": "Energie „{tone_name} {seal_name}“ je dar, který se k tobě blíží.",
+  "verb_phase": "je už na cestě",
+  "invitation": "Připrav se ji přivítat se zvědavostí, ne s touhou ji ovládat."
+ },
+ "east": {
+  "lens": "to, co se rodí",
+  "voice": "Z Východu — z komnaty začátků — se ohlašuje energie „{tone_name} {seal_name}“.",
+  "verb_phase": "je jiskra, která se právě zažíná",
+  "invitation": "Začni dřív, než je známý tvar."
+ },
+ "north": {
+  "lens": "to, co se učíš",
+  "voice": "Ze Severu — z komnaty jasnosti — přináší energie „{tone_name} {seal_name}“ svou lekci.",
+  "verb_phase": "je učení, které se kolem tebe formuje",
+  "invitation": "Zpomal natolik, aby k tobě mohlo dojít to, co chce být poznáno."
+ },
+ "west": {
+  "lens": "to, co se spaluje",
+  "voice": "Ze Západu — z komnaty vnitřní alchymie — stojí na prahu energie „{tone_name} {seal_name}“.",
+  "verb_phase": "je oheň, který očišťuje",
+  "invitation": "Nech skončit to, co končí. Tvar se vrací ke svému zdroji."
+ },
+ "south": {
+  "lens": "to, co se dává",
+  "voice": "Z Jihu — z komnaty obětování — je energie „{tone_name} {seal_name}“ plodem, který teď neseš.",
+  "verb_phase": "je to, co máš dát druhým",
+  "invitation": "Rozdej dar dřív, než ho přestaneš potřebovat pro sebe."
+ },
+ "centre": {
+  "lens": "srdce otázky",
+  "voice": "Ve středu výkladu drží energie „{tone_name} {seal_name}“ srdce toho, na co se ptáš.",
+  "verb_phase": "je tichá osa, kolem níž se otáčejí ostatní",
+  "invitation": "Vrať se k této kartě, kdykoli tě některá z ostatních rozruší. Je to odpověď otázky na sebe samu."
+ },
+ "self": {
+  "lens": "energie, kterou přinášíš",
+  "voice": "Energie „{tone_name} {seal_name}“ je frekvence, kterou vysíláš.",
+  "verb_phase": "je to, co vysíláš do pole",
+  "invitation": "Všimni si části sebe, která je teď nejhlasitější — s tou se druzí setkají jako první."
+ },
+ "other": {
+  "lens": "energie, která se s tebou setkává",
+  "voice": "Energie „{tone_name} {seal_name}“ je to, co se ukazuje naproti tobě.",
+  "verb_phase": "je to, co se střetává s tvým pohledem",
+  "invitation": "Naslouchej tomu, co druhá strana říká, aniž by to vyslovila."
+ },
+ "bond": {
+  "lens": "pole mezi vámi",
+  "voice": "Mezi vámi dvěma tvoří energie „{tone_name} {seal_name}“ třetí přítomnost.",
+  "verb_phase": "je energie, kterou spolu tkáte",
+  "invitation": "Pečuj o to pole. Za to, čím se stane, odpovídáte oba společně."
+ },
+ "card": {
+  "lens": "odpověď, kterou karty nabízejí",
+  "voice": "Energie „{tone_name} {seal_name}“ je karta, kterou ti balíček nabídl pro tuto chvíli.",
+  "verb_phase": "je energie, která teď promlouvá",
+  "invitation": "Pobuď s tím, co přichází, a všimni si, co to v tobě probouzí."
+ }
+}

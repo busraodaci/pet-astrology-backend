@@ -118,7 +118,8 @@ def get_ideal_pet_types(sun_sign: str, moon_sign: str = None, ascendant: str = N
     
     return tx(lang, 'pc_ideal',
               f"Cats: {', '.join(cat_breeds)}. Dogs: {', '.join(dog_breeds)}. These breeds naturally resonate with your {sun_sign} energy.",
-              cats=pi.join_list(lang, cat_breeds), dogs=pi.join_list(lang, dog_breeds),
+              cats=pi.join_list(lang, [pi.inline_breed(lang, pi.breed_name(lang, "cat", b)) for b in cat_breeds]),
+              dogs=pi.join_list(lang, [pi.inline_breed(lang, pi.breed_name(lang, "dog", b)) for b in dog_breeds]),
               sign=pi.sign_name(lang, sun_sign))
 
 

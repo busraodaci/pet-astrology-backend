@@ -33,118 +33,226 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Pet Astrology (Pet &amp; Astrology Codex) · Effective 29 November 2026</p>
+  <p class="meta">Pet Astrology (Pet &amp; Astrology Codex) · Effective date: 30 December 2026</p>
 
   <div class="summary">
     <strong>In short</strong>
     <ul>
-      <li>We collect what the app needs to work: your account details and the birth details of the people and pets you add.</li>
-      <li>We don't sell your data, show targeted ads, or use analytics or tracking tools.</li>
-      <li>You can delete your account and all its data at any time from inside the app.</li>
+      <li>The people and pets you add, and your Oracle journal, are stored <strong>only on your phone</strong>. We can't see them.</li>
+      <li>Birth details are sent to our server only to calculate a reading. We don't store them: only one-way hashes, for at most about 48 hours.</li>
+      <li>Our server keeps a small account: your first name, email, a hashed password, your plan and daily counters.</li>
+      <li>Anonymous usage counts are <strong>off unless you say yes</strong>, and you can switch them off at any time.</li>
+      <li>No advertising, no tracking, and we never sell your data.</li>
+      <li>You can download your data, or delete your account, at any time in the app.</li>
       <li>Questions: <a href="mailto:privacy@petastrology.co">privacy@petastrology.co</a></li>
     </ul>
   </div>
 
   <h2>1. Who we are</h2>
-  <p>Pet Astrology is an astrology app for people and their pets, published on the App Store and Google Play by
-     Busra Odaci Pavlicek ("we", "us"). We are the data controller for the personal data described in this policy.
-     You can reach us at <a href="mailto:privacy@petastrology.co">privacy@petastrology.co</a>.</p>
+  <p>Pet Astrology is an astrology app for people and their pets, distributed through the Apple App Store by
+     Busra Odaci Pavlicek ("we", "us"), established in the Czech Republic. We are the data controller for the
+     personal data described in this policy. You can reach us at
+     <a href="mailto:privacy@petastrology.co">privacy@petastrology.co</a>.</p>
+  <p>Because we are established in the EU, we have not appointed an EU representative. We have not appointed a data
+     protection officer, because the law does not require one for an app like ours. Our lead supervisory authority
+     is the Czech Office for Personal Data Protection (Úřad pro ochranu osobních údajů, ÚOOÚ).</p>
 
-  <h2>2. What we collect</h2>
-  <h3>Information you give us</h3>
+  <h2>2. What stays on your phone</h2>
+  <p>These are stored in the app's own storage on your device. They are not sent to our server for storage, and we
+     have no copy of them:</p>
   <ul>
-    <li><strong>Account:</strong> first name, last name, email address and password. Passwords are stored only as a
-        salted, one-way hash (PBKDF2-SHA256); we can't read them.</li>
-    <li><strong>Profile (optional):</strong> phone number if you add one, and app preferences such as language, theme and notifications.</li>
-    <li><strong>People and pets you add:</strong> name, birth date, birth time, birth place (place name and coordinates),
-        time zone, and for pets their species and breed. You decide whose details to enter; please only add other
-        people's details if you have their permission.</li>
-    <li><strong>Oracle readings:</strong> if you save an oracle draw, the question you asked and the cards drawn.</li>
+    <li><strong>People and pets you add:</strong> name, birth date, birth time, birth place (place name and
+        coordinates), time zone, and for pets their species and breed.</li>
+    <li><strong>Your Oracle journal:</strong> the questions you asked and the cards drawn.</li>
+    <li><strong>Pet photos</strong> you choose for a share card, your daily reminder settings and other app settings.</li>
   </ul>
-  <h3>Information created when you use the app</h3>
+  <p>Because this data is only on your phone, you are in control of it:</p>
   <ul>
-    <li><strong>Usage counters:</strong> how many readings you used today and your time zone, so daily limits reset at your midnight.</li>
-    <li><strong>Subscription status:</strong> your plan, its period, and, if you buy a subscription, the store's transaction identifiers. We never receive your card or payment details.</li>
-    <li><strong>Security data:</strong> to stop password guessing and abuse we keep short-lived counters keyed on a
-        one-way hash of your IP address and email, and our hosting provider keeps standard server logs (IP address,
-        time, requested address) for a limited period.</li>
+    <li><strong>Download my data</strong> (Account) saves a file with your account data from our server and
+        everything stored on the phone. Keep it safe: it contains birth details.</li>
+    <li><strong>Restore from a file</strong> brings that data back, for example on a new phone. Nothing already on
+        the phone is changed or deleted.</li>
+    <li><strong>Signing out</strong> keeps this data on the phone. If a different account signs in on the same phone,
+        the data is removed first. <strong>Remove my data from this phone</strong> (Account) and deleting your
+        account remove it.</li>
+    <li>If you delete the app or lose the phone without a saved file, we cannot restore this data for you.</li>
   </ul>
-  <p>We do <strong>not</strong> collect your precise location, contacts, photos, health data or advertising identifiers,
-     and we do not use analytics, advertising or tracking SDKs.</p>
+  <p><strong>Moving from older versions.</strong> Older versions of the app saved people, pets and the Oracle journal
+     on our server. When you open the current version, it copies them to your phone and then deletes them from our
+     server. If an older version still installed on another device saves new copies on our server, those are
+     deleted automatically 30 days after the move, and regularly from then on.</p>
 
-  <h2>3. How we use it</h2>
+  <h2>3. What our server processes</h2>
+  <h3>Your account</h3>
+  <ul>
+    <li><strong>Account details:</strong> first name, email address and password. Passwords are stored only as a
+        salted, one-way hash (PBKDF2-SHA256); we can't read them. We do not ask for your surname or phone number.</li>
+    <li><strong>Account settings:</strong> app preferences, whether to keep you signed in, and the time zone used to
+        reset your daily limit at your midnight. A referral code is created for your account.</li>
+    <li><strong>Verification codes:</strong> the 6-digit codes we email you (to confirm your address, reset your
+        password or change your email) are stored only as a hash, for 15 minutes.</li>
+    <li><strong>Plan and daily counters:</strong> your plan and its status; how many readings you used today and which
+        readings you have already opened today, so you aren't charged twice. If you buy a subscription: the store's
+        transaction identifiers. We never receive your card or payment details.</li>
+  </ul>
+  <h3>Readings</h3>
+  <p>To calculate a chart or reading, the app sends the birth details of the person or pet (and, for the Oracle, your
+     question) to our server. The server calculates the result and sends it back; it does not store the birth
+     details, names or your question. To stop misuse of reading credits it keeps only one-way hashes (made with a
+     secret key, so they can't be turned back into the details) in two short-lived records:</p>
+  <ul>
+    <li>a <strong>reading pass</strong> (valid 30 minutes), so one credit unlocks one chart;</li>
+    <li>your <strong>daily counter</strong>, with one hash per reading opened that day, so re-opening the same
+        reading is free. It is deleted automatically about a day after your local midnight (at most about 48 hours).</li>
+  </ul>
+  <h3>Security data</h3>
+  <p>To stop password guessing and abuse we keep short-lived counters keyed on a one-way hash of your IP address,
+     email address or account ID. Our own server logs are filtered so that they don't contain email addresses,
+     IP addresses, dates, times or coordinates. Our hosting provider sees your IP address when it routes traffic to
+     our server and keeps standard technical logs for a limited period.</p>
+
+  <h2>4. Anonymous usage counts (only if you say yes)</h2>
+  <p>When you first start the app we ask once: <em>"Help us improve the app with anonymous counts? No name, email or
+     account link, and you can change this any time in Account."</em> "No thanks" and "Yes, share counts" are shown side by side
+     with the same weight. Until you answer yes, nothing is sent and no usage ID is stored. You can change your
+     answer at any time in <strong>Account → Share anonymous usage counts</strong>.</p>
+  <p>If you say yes, the app sends a message when one of six things happens: onboarding started, a pet added, a first
+     reading shown, a share card made, the subscription screen viewed, a trial started. Each message contains only
+     the event name, the app version, the app language and a random install ID created on your phone. It contains no
+     account ID, name, email, birth details or advertising identifier.</p>
+  <p>Our server keeps only daily totals per event, language and app version (kept for about 25 months). To count how
+     many different installs did something on a day, it stores a keyed hash of the install ID that is made with a
+     new random key every day; the key and the hashes are deleted about an hour after that day ends (UTC), so days
+     cannot be linked to each other or back to you. Switching the counts off deletes the install ID on your phone;
+     deleting your account also resets it.</p>
+
+  <h2>5. What we don't collect</h2>
+  <p>We do not collect your device location, contacts, photos, health data or advertising identifiers. We do not use
+     advertising, tracking or third-party analytics tools, and we don't track you across other apps or websites.
+     The daily reminder is a local notification scheduled on your phone: there is no push server, and its text never
+     contains a name.</p>
+
+  <h2>6. Why we use it and our legal basis</h2>
   <table>
-    <tr><th>Purpose</th><th>Data</th><th>Legal basis (GDPR / KVKK)</th></tr>
-    <tr><td>Create and secure your account, send the email verification code</td><td>Account</td><td>Performance of our contract with you</td></tr>
-    <tr><td>Calculate charts and readings (natal, transits, synastry, pets, oracle and more)</td><td>People and pets, readings</td><td>Performance of contract</td></tr>
-    <tr><td>Apply daily limits and your subscription</td><td>Usage counters, subscription status</td><td>Performance of contract</td></tr>
-    <tr><td>Prevent fraud, abuse and attacks</td><td>Security data</td><td>Our legitimate interest in keeping the service safe</td></tr>
-    <tr><td>Answer your messages and requests</td><td>What you send us</td><td>Legitimate interest / legal obligation</td></tr>
+    <tr><th>Purpose</th><th>Data</th><th>Legal basis (GDPR)</th></tr>
+    <tr><td>Create and secure your account, send verification and reset codes</td><td>Account</td><td>Performance of our contract with you, Art. 6(1)(b)</td></tr>
+    <tr><td>Calculate charts and readings you ask for</td><td>Your birth details sent with the request</td><td>Contract, Art. 6(1)(b)</td></tr>
+    <tr><td>Calculate readings for other people you add</td><td>Their birth details sent with the request</td><td>Our and your legitimate interest in providing the readings you ask for, Art. 6(1)(f)</td></tr>
+    <tr><td>Apply daily limits and your subscription</td><td>Counters, plan, store identifiers</td><td>Contract, Art. 6(1)(b)</td></tr>
+    <tr><td>Keep accounting records for purchases</td><td>Purchase records</td><td>Legal obligation, Art. 6(1)(c)</td></tr>
+    <tr><td>Anonymous usage counts</td><td>Event, app version, language, install ID</td><td>Your consent, Art. 6(1)(a), and for the install ID on your phone the consent required by the ePrivacy rules (in the Czech Republic, § 89(3) of Act No. 127/2005 Coll.)</td></tr>
+    <tr><td>Prevent fraud, abuse and attacks</td><td>Security data</td><td>Our legitimate interest in keeping the service safe, Art. 6(1)(f)</td></tr>
+    <tr><td>Answer your messages and requests</td><td>What you send us</td><td>Legal obligation, Art. 6(1)(c), or legitimate interest, Art. 6(1)(f)</td></tr>
   </table>
-  <p>Astrology readings are for entertainment and self-reflection. We don't use your data for automated decisions that
-     have legal or similarly significant effects on you.</p>
+  <p>You need to give your first name, email and a password to create an account. Birth date is needed to calculate a
+     chart; birth time and place are optional, and without them some parts of a reading are left out.</p>
+  <p><strong>People you add.</strong> If you add someone else, please only do so if they agree, and add children only
+     if you are their parent or guardian. Their details stay on your phone; we use them only, for a moment, to
+     calculate the readings you ask for. We have no way to contact them, so we inform them through this policy.</p>
+  <p>Readings are produced by fixed rules and texts written in advance; no artificial intelligence generates them.
+     They are for entertainment and self-reflection, not professional, medical or veterinary advice. We don't make
+     automated decisions that have legal or similarly significant effects on you.</p>
 
-  <h2>4. Who processes your data for us</h2>
+  <h2>7. Who processes data for us</h2>
   <p>We use a small number of service providers who process data only on our instructions:</p>
   <table>
     <tr><th>Provider</th><th>What for</th><th>Where</th></tr>
-    <tr><td>Fly.io</td><td>Hosting our server</td><td>Frankfurt, Germany (EU)</td></tr>
-    <tr><td>MongoDB Atlas</td><td>Database</td><td>Cloud data centre operated by MongoDB, Inc.</td></tr>
-    <tr><td>Resend</td><td>Sending verification emails</td><td>United States</td></tr>
-    <tr><td>Apple App Store, Google Play and RevenueCat</td><td>Processing and verifying subscriptions, only if you buy one</td><td>United States / global</td></tr>
+    <tr><td>Fly.io, Inc.</td><td>Hosting our server</td><td>Frankfurt, Germany (EU); company in the United States</td></tr>
+    <tr><td>MongoDB, Inc. (MongoDB Atlas)</td><td>Database for accounts and counters</td><td>Frankfurt, Germany (EU, AWS eu-central-1); company in the United States</td></tr>
+    <tr><td>Resend</td><td>Sending code emails (your email address, first name and the code)</td><td>United States</td></tr>
+    <tr><td>RevenueCat, Inc.</td><td>Managing App Store subscriptions. In the iPhone app, RevenueCat receives your account ID only when you open the subscription screen or start a purchase or restore, and your purchase history if you subscribe</td><td>United States</td></tr>
+    <tr><td>GoDaddy</td><td>Our website and forwarding of emails sent to privacy@petastrology.co</td><td>United States</td></tr>
   </table>
+  <p><strong>Apple</strong> distributes the app and handles payments for subscriptions as an independent controller
+     under its own privacy policy; we never see your card details.</p>
   <p>When you search for a birth place, the text you type is sent directly from your device to the
-     <a href="https://nominatim.openstreetmap.org/" rel="noopener">OpenStreetMap Nominatim</a> service, which sees
-     your IP address and the search text under the
+     <a href="https://nominatim.openstreetmap.org/" rel="noopener">OpenStreetMap Nominatim</a> service (OpenStreetMap
+     Foundation, United Kingdom), which sees your IP address and the search text under the
      <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener">OSM Foundation privacy policy</a>.</p>
-  <p>Where data is transferred outside the EU/EEA or Turkey, the transfer relies on the safeguards the provider offers,
-     such as the European Commission's Standard Contractual Clauses.</p>
+  <p>Some providers are US companies or may access data from outside the EU/EEA. Such transfers rely on the
+     safeguards in each provider's data processing terms, such as the European Commission's Standard Contractual
+     Clauses, or on the EU–US Data Privacy Framework where the provider is certified under it. Transfers to the
+     United Kingdom rely on the Commission's adequacy decision. You can ask us for more information.</p>
   <p>We do not sell or rent your personal data, and we don't share it with advertisers. We disclose data to
      authorities only when the law requires it.</p>
 
-  <h2>5. How long we keep it</h2>
+  <h2>8. How long we keep it</h2>
   <ul>
-    <li><strong>Account, people, pets and saved readings:</strong> until you delete them or your account.</li>
-    <li><strong>Email verification codes:</strong> 15 minutes.</li>
-    <li><strong>Daily usage counters:</strong> deleted automatically about a day after your local midnight.</li>
+    <li><strong>Account:</strong> until you delete it. Sign-ups whose email is never confirmed are deleted after 7 days.</li>
+    <li><strong>Verification codes:</strong> 15 minutes.</li>
+    <li><strong>Daily counters and their reading hashes:</strong> deleted automatically about a day after your local midnight.</li>
+    <li><strong>Reading passes:</strong> 30 minutes. A free Oracle card (the cards drawn, not your question) is remembered for 2 days, so re-opening it shows the same card.</li>
     <li><strong>Security counters:</strong> deleted automatically within an hour.</li>
-    <li><strong>Server logs:</strong> kept by our hosting provider for a limited period, then deleted.</li>
+    <li><strong>Subscription record:</strong> until you delete your account. Store notifications about your
+        subscription: 90 days. Accounting records: as long as tax law requires.</li>
+    <li><strong>Copies saved by older app versions:</strong> deleted when you open the current version; see section 2.</li>
+    <li><strong>Anonymous usage counts:</strong> per-day hashes about an hour after the day ends; daily totals, which
+        no longer relate to anyone, about 25 months.</li>
+    <li><strong>Data on your phone:</strong> until you remove it, delete your account or delete the app.</li>
   </ul>
 
-  <h2>6. Deleting your account</h2>
-  <p>You can delete your account at any time in the app: <strong>Account → Delete account</strong>. This immediately
-     and permanently erases your account, the people and pets you added, your saved readings, your usage counters
-     and your subscription record from our database. Deleting the account does not cancel a store subscription:
-     cancel it in your Apple ID or Google Play settings. You can also ask us to delete your data by writing to
+  <h2>9. Deleting your account</h2>
+  <p>You can delete your account at any time in the app: <strong>Account → Delete account</strong>, confirmed with
+     your password. This immediately and permanently erases your account, counters, reading passes and subscription
+     record from our database, together with any copies saved by older app versions. The app also removes the people,
+     pets and journal from the phone and resets the usage-count install ID. Deleting the account does not cancel an
+     App Store subscription: cancel it in <strong>Settings → your name → Subscriptions</strong> on your iPhone.
+     Apple and RevenueCat keep their own purchase records; ask us if you want us to request deletion from RevenueCat.
+     You can also ask us to delete your data by writing to
      <a href="mailto:privacy@petastrology.co">privacy@petastrology.co</a>.</p>
 
-  <h2>7. Your rights</h2>
-  <p>Depending on where you live (for example under the EU/UK GDPR or Turkey's KVKK) you have the right to:</p>
+  <h2>10. Your rights</h2>
+  <p>Under the EU General Data Protection Regulation (GDPR) you have the right to:</p>
   <ul>
-    <li>access the personal data we hold about you and get a copy of it;</li>
-    <li>correct inaccurate data (most of it you can edit directly in the app);</li>
+    <li>access the personal data we hold about you and get a copy of it (also through Download my data);</li>
+    <li>correct inaccurate data (you can edit most of it directly in the app);</li>
     <li>have your data erased;</li>
-    <li>restrict or object to processing based on our legitimate interests;</li>
+    <li>restrict processing, or object to processing based on our legitimate interests;</li>
     <li>receive your data in a portable format;</li>
-    <li>withdraw consent where processing is based on consent;</li>
-    <li>complain to a data protection authority, such as the Turkish Personal Data Protection Authority (KVKK) or the authority in your EU country.</li>
+    <li>withdraw your consent to the anonymous usage counts at any time, without affecting what was done before;</li>
+    <li>complain to a data protection authority: in the Czech Republic the Úřad pro ochranu osobních údajů,
+        Pplk. Sochora 27, 170 00 Prague 7, <a href="https://uoou.gov.cz" rel="noopener">uoou.gov.cz</a>, or the authority
+        where you live or work. If you live in Turkey, you also have the rights in Article 11 of the Turkish Personal
+        Data Protection Law (KVKK) and can complain to the Kişisel Verileri Koruma Kurumu.</li>
   </ul>
   <p>To use any of these rights, email <a href="mailto:privacy@petastrology.co">privacy@petastrology.co</a> from the
-     address linked to your account. We answer within 30 days.</p>
+     address linked to your account. We answer within one month, free of charge. Data that is only on your phone we
+     cannot see, access or delete for you; you can delete it yourself in the app.</p>
 
-  <h2>8. Security</h2>
-  <p>All traffic between the app and our server is encrypted (HTTPS/TLS). Passwords are hashed, sign-in attempts are
-     rate-limited, and access to our database is restricted to our server with strong credentials. No system is
-     perfectly secure, but we work to protect your data and will notify you and the authorities of a breach where the
-     law requires it.</p>
+  <h2>11. Security</h2>
+  <p>All traffic between the app and our server is encrypted (HTTPS/TLS). Passwords and codes are hashed, sign-in
+     attempts are rate-limited, and access to our database is restricted to our server with strong credentials.
+     No system is perfectly secure, but we work to protect your data and will notify you and the authorities of a
+     breach where the law requires it.</p>
 
-  <h2>9. Children</h2>
+  <h2>12. Children</h2>
   <p>Pet Astrology is not directed at children under 13 (under 16 in the EU), and we don't knowingly collect their
      personal data. If you believe a child has created an account, contact us and we will delete it.</p>
 
-  <h2>10. Changes to this policy</h2>
+  <h2>13. Open source and credits</h2>
+  <p>Planet positions are calculated with the Swiss Ephemeris by Astrodienst AG, used under the GNU Affero General
+     Public License (AGPL-3.0). Our server's complete source code is therefore public; it contains no user data.
+     Its address is given at <a href="https://pastrology-api.fly.dev/api/source" rel="noopener">pastrology-api.fly.dev/api/source</a>.
+     Place data © OpenStreetMap contributors (ODbL).</p>
+
+  <h2>14. Languages</h2>
+  <p>The app is available in English, Turkish, Russian, Chinese (Simplified), Czech and Hindi. This policy is
+     published in English; if a translation differs, the English text applies.</p>
+
+  <h2>15. Changes to this policy</h2>
   <p>If we change how we handle your data, we will update this page and the effective date above, and tell you in
      the app when the change is significant.</p>
+  <h3>What changed</h3>
+  <ul>
+    <li><strong>30 December 2026:</strong> people, pets and the Oracle journal are now stored only on your phone, and
+        older server copies are deleted; added Download my data, Restore from a file and what happens on sign-out;
+        we no longer collect surnames or phone numbers; added optional anonymous usage counts (consent, off by
+        default); added the daily reminder, pet photos and reading-credit records; named the database region and
+        the Czech supervisory authority; added Czech and Hindi; listed retention periods in full. Reading
+        records now hold only one-way hashes (no birth details, names or Oracle questions), and RevenueCat
+        receives your account ID only when you use the subscription screen.</li>
+    <li><strong>29 November 2026:</strong> first version.</li>
+  </ul>
 
   <footer>Pet Astrology · <a href="mailto:privacy@petastrology.co">privacy@petastrology.co</a></footer>
 </main>

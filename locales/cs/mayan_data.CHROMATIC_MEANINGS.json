@@ -1,0 +1,27 @@
+{
+ "polar": {
+  "name": "Polární zemská rodina",
+  "function": "přijímající",
+  "theme": "Polární kiny přijímají — novou frekvenci zachytí jako první a drží ji stabilní, podobně jako póly, které určují osu planety."
+ },
+ "cardinal": {
+  "name": "Kardinální zemská rodina",
+  "function": "katalyzátor",
+  "theme": "Kardinální kiny katalyzují — uvádějí věci do pohybu a z přijatého impulzu dělají živý začátek."
+ },
+ "core": {
+  "name": "Jádrová zemská rodina",
+  "function": "kanál",
+  "theme": "Jádrové kiny převádějí — v srdci rodiny překládají energii z jedné formy do druhé a udržují ji v proudu."
+ },
+ "signal": {
+  "name": "Signální zemská rodina",
+  "function": "vysílač",
+  "theme": "Signální kiny vysílají — jsou hlasateli a spojovateli, díky nimž je smysl viditelný i pro druhé."
+ },
+ "gateway": {
+  "name": "Branová zemská rodina",
+  "function": "otevírající",
+  "theme": "Kiny brány otevírají — jsou strážci prahu, kteří otevírají cestu tomu, co přichází."
+ }
+}

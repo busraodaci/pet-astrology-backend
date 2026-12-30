@@ -13,7 +13,7 @@ from sabian import reading_for_natal
 from sabian_data import SABIAN_SYMBOLS
 import life_cycles as lc
 
-LANGS = ("en", "tr", "ru", "zh")
+LANGS = ("en", "tr", "ru", "zh", "cs", "hi")
 BANNED = re.compile(r"challeng|zorlay|挑战|непрост|напряжённ|\billness|\bdisease|chronic ill|"
                     r"dangerous|hastalı|болезн|疾病|deaths|ölümleri|смертях", re.I)
 
@@ -162,7 +162,7 @@ def test_life_cycles_texts_clean(lang, code):
 
 # ─── Texts: no challenge / health / fatalistic wording ──────────────
 
-@pytest.mark.parametrize("code", ("tr", "ru", "zh"))
+@pytest.mark.parametrize("code", ("tr", "ru", "zh", "cs", "hi"))
 def test_overlays_clean(code):
     import json, os
     base = os.path.join(os.path.dirname(os.path.dirname(__file__)), "locales", code)

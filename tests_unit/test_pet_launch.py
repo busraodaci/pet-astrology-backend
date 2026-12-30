@@ -18,7 +18,7 @@ from i18n import _lang_var, set_lang
 from test_content_policy import hits_in
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ["en", "tr", "ru", "zh"]
+LANGS = ["en", "tr", "ru", "zh", "cs", "hi"]
 
 
 def in_lang(lang, fn, *a, **kw):
@@ -57,7 +57,7 @@ def test_every_breed_has_names_and_overlays_in_every_language(kind):
     table = ps.get_breeds_for_pet_type(kind)
     assert set(pi.BREED_NAMES[kind]) == set(table)
     fname = "CAT_BREEDS" if kind == "cat" else "DOG_BREEDS"
-    for lang in ("tr", "ru", "zh"):
+    for lang in ("tr", "ru", "zh", "cs", "hi"):
         ov = json.load(open(os.path.join(HERE, "locales", lang, f"pet_synastry.{fname}.json"), encoding="utf-8"))
         for name, b in table.items():
             assert ov[name]["description"].strip() and len(ov[name]["traits"]) == len(b["traits"]), (lang, name)
@@ -116,6 +116,8 @@ def test_explanation_adds_up_on_random_inputs():
         adj = e["stretch"]["centre"] + (e["weighted_average"] - e["stretch"]["centre"]) * e["certainty"]["share"]
         assert abs(adj - e["stretch"]["input"]) <= 0.01
         raw = 50 + 50 * math.tanh((e["stretch"]["input"] - e["stretch"]["centre"]) / e["stretch"]["scale"])
+        if "cap" in e["stretch"]:                     # breed only (F7): raw = min(raw, raw_max)
+            raw = min(raw, e["stretch"]["cap"]["raw_max"])
         assert abs(raw - e["stretch"]["raw_score"]) <= 0.06
         assert e["display"]["score"] == r["score"] == scoring.display(e["stretch"]["raw_score"])
         assert e["band"]["key"] == r["band"] == scoring.band(r["score"])
@@ -167,7 +169,7 @@ def test_birth_errors_are_localized(kw, key):
         ps.normalize_birth(**kw)
     assert ei.value.key == key
     texts = {lang: ei.value.message(lang) for lang in LANGS}
-    assert len(set(texts.values())) == 4 and all("{" not in t for t in texts.values())
+    assert len(set(texts.values())) == len(LANGS) and all("{" not in t for t in texts.values())
 
 
 def test_gotcha_day_chart():
@@ -282,7 +284,7 @@ def test_daily_card_is_deterministic_and_language_independent():
     cards = {lang: _card(lang) for lang in LANGS}
     assert len({c["mood"]["key"] for c in cards.values()}) == 1
     assert len({c["action"]["key"] for c in cards.values()}) == 1
-    assert len({c["line"] for c in cards.values()}) == 4
+    assert len({c["line"] for c in cards.values()}) == len(LANGS)
     for c in cards.values():
         assert "{" not in c["line"] + c["action"]["text"] + c["why"] + c["sky"] + c["notice"]["text"]
         assert c["line"].startswith(c["sky"]) and c["line"].endswith(c["notice"]["text"])
@@ -311,7 +313,7 @@ def test_daily_pools_have_full_variety():
         for e in pet_daily.ACTIONS[mood]:
             for sp in (("cat", "dog") if "cat" in e else (None,)):
                 texts = e[sp] if sp else e
-                assert set(texts) == set(LANGS) and len(set(texts.values())) == 4
+                assert set(texts) == set(LANGS) and len(set(texts.values())) == len(LANGS)
 
 
 def test_daily_sky_and_phase_pools():

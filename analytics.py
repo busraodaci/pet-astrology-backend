@@ -28,9 +28,11 @@ no advertising identifier, no profiling. `install_id` is a random UUID the app
 generates on the device; it is not the IDFA/IDFV.
 
 Under GDPR this is aggregate statistics; the install id is processed only
-transiently. Legal basis: legitimate interest (art. 6(1)(f)) in measuring
-whether the app works, documented in the DPIA; ePrivacy: the random id is
-generated and kept by the app itself for this one purpose.
+transiently. Legal basis: consent (GDPR art. 6(1)(a); ePrivacy art. 5(3),
+Czech Act 127/2005 § 89(3)): the app asks once in onboarding and can be
+switched off in Account; it generates the random id and sends events only
+after "yes" (frontend/src/lib/analytics.js, PA-CMP-017). The server can't
+tell who consented, so it keeps no per-person consent record.
 """
 
 import hashlib

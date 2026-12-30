@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Magnetický",
+  "essence": "záměr",
+  "action": "přitahovat",
+  "power": "sjednocení",
+  "question": "Jaký je můj záměr?",
+  "theme": "Semínko záměru, nehybný bod uprostřed. Začni."
+ },
+ {
+  "name": "Lunární",
+  "essence": "polarita",
+  "action": "polarizovat",
+  "power": "stabilizace",
+  "question": "Které dvě strany mám přivést do rovnováhy?",
+  "theme": "Vynořuje se polarita. Dva protiklady, které je třeba přivést k upřímnému dialogu."
+ },
+ {
+  "name": "Elektrický",
+  "essence": "služba",
+  "action": "spojovat",
+  "power": "aktivace",
+  "question": "Jak mohu nejlépe sloužit?",
+  "theme": "Aktivace. Proud začne téct, jakmile si dovolíš být druhým k užitku."
+ },
+ {
+  "name": "Sebeexistující",
+  "essence": "forma",
+  "action": "vymezovat",
+  "power": "měření",
+  "question": "Jakou to má podobu?",
+  "theme": "Kreslí se základy. Sen dostává tvar."
+ },
+ {
+  "name": "Alikvotní",
+  "essence": "záře",
+  "action": "dodávat sílu",
+  "power": "vláda",
+  "question": "Jak se mohu nejlépe posílit?",
+  "theme": "Střed vlny. Vládni svému vnitřnímu království."
+ },
+ {
+  "name": "Rytmický",
+  "essence": "rovnost",
+  "action": "organizovat",
+  "power": "rovnováha",
+  "question": "Jak mohu svou rovnost rozšířit i na druhé?",
+  "theme": "Živý rytmus. Udržitelná rovnováha díky poctivé organizaci."
+ },
+ {
+  "name": "Rezonanční",
+  "essence": "naladění",
+  "action": "usměrňovat",
+  "power": "inspirace",
+  "question": "Jak mohu svou službu naladit na druhé?",
+  "theme": "Mystický střed. Naslouchej písni, která zní pod písní."
+ },
+ {
+  "name": "Galaktický",
+  "essence": "celistvost",
+  "action": "být vzorem",
+  "power": "harmonizace",
+  "question": "Žiju to, v co věřím?",
+  "theme": "Celistvost, která se žije. Ztělesni pravdu, kterou vlna učí."
+ },
+ {
+  "name": "Solární",
+  "essence": "úmysl",
+  "action": "pulzovat",
+  "power": "uskutečnění",
+  "question": "Jak dosáhnu svého záměru?",
+  "theme": "Pulzující uskutečnění. Úmysl krystalizuje v čin."
+ },
+ {
+  "name": "Planetární",
+  "essence": "projevení",
+  "action": "vytvářet",
+  "power": "zdokonalení",
+  "question": "Jak zdokonalím to, co dělám?",
+  "theme": "Co v tobě vyrostlo, je teď vidět."
+ },
+ {
+  "name": "Spektrální",
+  "essence": "osvobození",
+  "action": "rozpouštět",
+  "power": "uvolnění",
+  "question": "Jak se uvolnit a nechat věci odejít?",
+  "theme": "Rozpouštění. Struktury, které už neslouží, odpadávají."
+ },
+ {
+  "name": "Krystalický",
+  "essence": "spolupráce",
+  "action": "zobecňovat",
+  "power": "zasvěcení",
+  "question": "Jak se mohu věnovat všem?",
+  "theme": "Krystalová rada. Sdílená moudrost, spojené dary."
+ },
+ {
+  "name": "Kosmický",
+  "essence": "přítomnost",
+  "action": "vytrvat",
+  "power": "transcendence",
+  "question": "Jak dosáhnu přesahu?",
+  "theme": "Vlna se uzavírá. Čistá přítomnost, dar prošlého cyklu."
+ }
+]

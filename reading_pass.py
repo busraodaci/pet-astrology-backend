@@ -21,7 +21,7 @@ Storage — `reading_passes` collection:
       token:      str       # 256-bit random, URL-safe; the bearer secret
       user_id:    str
       feature:    str       # one of credits.CREDIT_FEATURES
-      subject_key:str
+      subject_key:str       # keyed hash of the client's key (subject_key_hash), never the key
       uses:       int       # incremented atomically on every compute call
       max_uses:   int
       subjects:   {kind: h} # what this pass was used for (see "Subject binding")
@@ -47,12 +47,22 @@ other charts. Unlimited plans (and FREE_MODE) get independent passes.
 
 When the request carries a bearer token, it must belong to the pass's user.
 
+Privacy (GAP-45). Nothing here stores what the client sent in clear text:
+the client's `subject_key` (old builds: names, birth data or an Oracle
+question; current builds: a SHA-256 of them) is stored only as an HMAC-SHA256
+keyed with a server secret (subject_key_hash), and the subject hashes are
+keyed the same way, so they can't be reversed by trying every birth date and
+place. The key is READING_KEY_SECRET, else JWT_SECRET; rotating it only
+means today's readings are charged once more on re-open and live passes
+(<= 30 min) stop matching.
+
 Set ENFORCE_READING_PASS=false to switch enforcement off (emergency rollback,
 or while an old app build that doesn't send the header is still live).
 """
 
 import functools
 import hashlib
+import hmac
 import json
 import os
 import secrets
@@ -61,7 +71,8 @@ import typing
 from datetime import datetime, timedelta, timezone
 from typing import Callable, Iterable, List, Optional, Tuple, Type
 
-from fastapi import Request
+from fastapi import Request, Response
+from fastapi.routing import APIRoute
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ValidationError
@@ -85,6 +96,32 @@ ENFORCE_READING_PASS = os.environ.get("ENFORCE_READING_PASS", "true").lower() in
 NATAL_FEATURES = ("natal", "transit", "egyptian", "life_map")
 
 Subjects = List[Tuple[str, str]]   # [(kind, hash)]
+
+# Server secret for every hash stored by this module and credits.py (GAP-45).
+_READING_KEY = (os.environ.get("READING_KEY_SECRET") or os.environ.get("JWT_SECRET")
+                or secrets.token_hex(32)).encode()
+# Marks a stored credits key / pass subject_key as already hashed (lets the
+# maintenance job find rows written by older server versions).
+HASHED_PREFIX = "h1."
+
+
+def _keyed(domain: str, raw: str) -> str:
+    return hmac.new(_READING_KEY, f"{domain}\0{raw}".encode(), hashlib.sha256).hexdigest()[:32]
+
+
+def subject_key_hash(subject_key: str) -> str:
+    """One-way keyed hash of whatever key the client sent (raw or pre-hashed)."""
+    return HASHED_PREFIX + _keyed("subject_key", str(subject_key or "").strip())
+
+
+def credit_key(feature: str, subject_key: str) -> str:
+    """The `daily_usage.keys` entry of one reading: 'natal:h1.<hmac>'."""
+    return f"{feature}:{subject_key_hash(subject_key)}"
+
+
+def is_hashed_credit_key(key: str) -> bool:
+    _, _, rest = str(key).partition(":")
+    return rest.startswith(HASHED_PREFIX)
 
 
 class ReadingPassError(Exception):
@@ -127,7 +164,7 @@ def _mismatch():
 
 def subject_hash(*parts) -> str:
     raw = json.dumps(parts, sort_keys=True, separators=(",", ":"), default=str)
-    return hashlib.sha256(raw.encode()).hexdigest()[:32]
+    return _keyed("subject", raw)
 
 
 def _r(v, nd=2):
@@ -235,20 +272,21 @@ def subjects_for_natal_chart(chart: dict, request_body: dict) -> Subjects:
 # ─── Issuing ─────────────────────────────────────────────────────────
 
 def unlock_key_id(key: str) -> str:
-    """Mongo-safe field name for a credits key ('natal:<subject_key>')."""
+    """Mongo-safe field name for a credits key (credit_key())."""
     return hashlib.sha256(key.encode()).hexdigest()[:24]
 
 
 async def issue_pass(db: AsyncIOMotorDatabase, user_id: str, feature: str,
                      subject_key: str, unlock: Optional[dict] = None) -> str:
     """`unlock` = {'day', 'key'} ties the pass to a paid reading (metered plans):
-    its subject binding is then shared with every re-open of that reading."""
+    its subject binding is then shared with every re-open of that reading.
+    `subject_key` is stored only as its keyed hash."""
     token = secrets.token_urlsafe(32)
     doc = {
         "token": token,
         "user_id": user_id,
         "feature": feature,
-        "subject_key": subject_key,
+        "subject_key": subject_key_hash(subject_key),
         "uses": 0,
         "max_uses": MAX_USES_BY_FEATURE.get(feature, PASS_MAX_USES),
         "subjects": {},
@@ -277,6 +315,19 @@ def _bearer_user(request: Request) -> Optional[str]:
     return (payload or {}).get("sub")
 
 
+async def _check_daily(db, doc: dict, subjects: Subjects) -> None:
+    """Read-only: would binding `subjects` clash with the paid reading this
+    metered re-open belongs to? (No write: see "Commit after success".)"""
+    unlock = doc.get("unlock")
+    if not unlock or not subjects:
+        return
+    row = await db.daily_usage.find_one({"user_id": doc["user_id"], "day": unlock["day"]},
+                                        {"_id": 0, "bindings": 1})
+    bound = ((row or {}).get("bindings") or {}).get(unlock["key"]) or {}
+    if any(kind in bound and bound[kind] != h for kind, h in subjects):
+        raise _mismatch()
+
+
 async def _bind_daily(db, doc: dict, subjects: Subjects) -> None:
     """Metered re-opens share one binding per paid reading (daily_usage row)."""
     unlock = doc.get("unlock")
@@ -296,14 +347,13 @@ async def _bind_daily(db, doc: dict, subjects: Subjects) -> None:
                 raise _mismatch()
 
 
-async def bind_subjects(request: Request, token: str, subjects: Subjects,
-                        allowed: Iterable[str], spend: bool,
-                        validate: Optional[Callable[[], None]] = None) -> dict:
-    """Atomically check feature / expiry / uses / subjects (and spend a use).
-
-    `validate()` runs after the read-only pass checks and before anything is
-    written: a forged / expired pass still answers 402, a valid pass with a
-    broken body answers 422 and stays unbound and unspent (B3-01)."""
+async def check_pass(request: Request, token: str, subjects: Subjects,
+                     allowed: Iterable[str], spend: bool,
+                     validate: Optional[Callable[[], None]] = None) -> dict:
+    """Read-only checks of a pass: feature / expiry / uses / owner, then the
+    body (`validate()`: a forged / expired pass still answers 402, a valid
+    pass with a broken body answers 422), then the subject binding. Writes
+    nothing; commit_pass() does that once the endpoint has succeeded."""
     db: AsyncIOMotorDatabase = request.app.state.db
     now = datetime.now(timezone.utc)
     doc = await db.reading_passes.find_one({"token": token}, {"_id": 0})
@@ -316,6 +366,23 @@ async def bind_subjects(request: Request, token: str, subjects: Subjects,
         raise _invalid()
     if validate:
         validate()
+    bound = doc.get("subjects") or {}
+    if any(kind in bound and bound[kind] != h for kind, h in subjects):
+        raise _mismatch()
+    await _check_daily(db, doc, [(k, h) for k, h in subjects if k not in bound])
+    return doc
+
+
+async def commit_pass(request: Request, token: str, subjects: Subjects,
+                      allowed: Iterable[str], spend: bool) -> dict:
+    """Atomically bind `subjects` (and spend a use). Re-checks everything in
+    the update filter, so a concurrent request that bound another subject or
+    used the last use first makes this one fail (402) instead of overrunning."""
+    db: AsyncIOMotorDatabase = request.app.state.db
+    now = datetime.now(timezone.utc)
+    doc = await db.reading_passes.find_one({"token": token}, {"_id": 0})
+    if not doc:
+        raise _invalid()
     bound = doc.get("subjects") or {}
     if any(kind in bound and bound[kind] != h for kind, h in subjects):
         raise _mismatch()
@@ -345,6 +412,47 @@ async def bind_subjects(request: Request, token: str, subjects: Subjects,
             raise _mismatch()
         raise _invalid()
     return res
+
+
+async def bind_subjects(request: Request, token: str, subjects: Subjects,
+                        allowed: Iterable[str], spend: bool,
+                        validate: Optional[Callable[[], None]] = None) -> dict:
+    """Check and commit in one go (for callers outside a PassRoute)."""
+    await check_pass(request, token, subjects, allowed, spend, validate)
+    return await commit_pass(request, token, subjects, allowed, spend)
+
+
+# ─── Commit after success (F1) ───────────────────────────────────────
+#
+# A pass is bound / spent ONLY when the endpoint answers 2xx/3xx. The
+# dependency (require_reading_pass) runs the read-only checks and leaves a
+# pending commit on the request; PassRoute runs the endpoint and commits
+# afterwards. So any 4xx — pydantic 422, a handler's own 422 (unknown breed,
+# Feb 31, bad pet type, ...), 402, 500, an exception — leaves the pass
+# exactly as it was, and the corrected request with the same pass works.
+# Every route (and every router) that uses require_reading_pass must use
+# PassRoute; the dependency refuses to run elsewhere (500, caught by
+# tests_unit), so a new route can't silently fall back to bind-first.
+
+_PENDING = "reading_pass_pending"
+
+
+class PassRoute(APIRoute):
+    def get_route_handler(self) -> Callable:
+        handler = super().get_route_handler()
+
+        async def route_handler(request: Request) -> Response:
+            response = await handler(request)
+            pending = request.scope.get("state", {}).pop(_PENDING, None)
+            if pending and response.status_code < 400:
+                try:
+                    await commit_pass(request, pending["token"], pending["subjects"],
+                                      pending["allowed"], spend=True)
+                except ReadingPassError as exc:
+                    return await reading_pass_error_handler(request, exc)
+            return response
+
+        return route_handler
 
 
 def _body_model(request: Request) -> Optional[Type[BaseModel]]:
@@ -419,19 +527,31 @@ def require_reading_pass(*features: str,
             except Exception:
                 # Unusual body: bind to the whole body so it still counts as one subject.
                 subs = [("body", subject_hash(body))]
-        doc = await bind_subjects(request, token, subs, ok, spend=True,
-                                  validate=lambda: _validate_first(request, raw))
+        if not isinstance(request.scope.get("route"), PassRoute):
+            raise RuntimeError("require_reading_pass needs a PassRoute route (commit after success)")
+        doc = await check_pass(request, token, subs, ok, spend=True,
+                               validate=lambda: _validate_first(request, raw))
         request.state.reading_pass = doc
+        request.scope.setdefault("state", {})[_PENDING] = {
+            "token": token, "subjects": list(subs), "allowed": ok}
 
     return _dependency
 
 
 async def bind_more(request: Request, subjects: Subjects) -> None:
     """After a natal chart is computed: the pass also covers that chart
-    (interpretations, transits, ... of the same reading). No use is spent."""
+    (interpretations, transits, ... of the same reading). No extra use is
+    spent. Checked now (402 on a clash), written with the pending commit."""
     if not ENFORCE_READING_PASS:
         return
     doc = getattr(request.state, "reading_pass", None)
-    if not doc or not doc.get("token"):
+    pending = request.scope.get("state", {}).get(_PENDING)
+    if not doc or not doc.get("token") or not pending:
         return
-    await bind_subjects(request, doc["token"], subjects, (doc["feature"],), spend=False)
+    await check_pass(request, doc["token"], subjects, (doc["feature"],), spend=False)
+    have = dict(pending["subjects"])
+    for k, h in subjects:
+        if k in have and have[k] != h:
+            raise _mismatch()
+        if k not in have:
+            pending["subjects"].append((k, h))

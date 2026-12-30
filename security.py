@@ -43,6 +43,22 @@ class ConfigError(RuntimeError):
     pass
 
 
+def _valid_source_url(url: str) -> bool:
+    """https://, a real host (with a dot, not the example.invalid placeholder),
+    a path to the repository, and no template leftovers like "<owner>" (F5)."""
+    from urllib.parse import urlsplit
+    if not url.startswith("https://") or any(c in url for c in '<>"\' {}|^`'):
+        return False
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return False
+    host = (parts.hostname or "").lower()
+    if "." not in host or host.endswith(".invalid") or host in ("example.com", "localhost"):
+        return False
+    return parts.path.strip("/") != ""
+
+
 def validate_production_config() -> None:
     """Fail fast on configuration that would be unsafe in production."""
     if not IS_PRODUCTION:
@@ -78,7 +94,7 @@ def validate_production_config() -> None:
     # AGPL-3.0 §13 (Swiss Ephemeris): /api/source must point at the real
     # Corresponding Source, never the example.invalid placeholder (B3-02).
     source_url = env.get("SOURCE_URL", "").strip()
-    if not source_url.startswith("https://") or "example.invalid" in source_url.lower():
+    if not _valid_source_url(source_url):
         problems.append("SOURCE_URL must be the https:// URL of the public source repository (AGPL)")
 
     rc_base = env.get("REVENUECAT_API_BASE", "")

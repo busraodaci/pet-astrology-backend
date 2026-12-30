@@ -1,5 +1,5 @@
 """
-Tone policy (owner rule A): no user-facing text, in any of the four
+Tone policy (owner rule A): no user-facing text, in any of the six
 languages, makes health / medical / veterinary / diet claims, talks about
 death or illness, calls anything "dangerous", or uses the
 "challenging"-family words for a match or a bond.
@@ -43,12 +43,21 @@ FORBIDDEN = {
         # Chinese
         r"健康", r"兽医", r"疾病", r"生病", r"医疗", r"医学", r"诊断", r"死亡", r"节食", r"过敏", r"免疫",
         r"维生素", r"危险", r"慢性病", r"药物",
+        # Czech
+        r"\bzdrav\w*", r"\bveterin\w*", r"\bnemoc(?!nic)\w*", r"\bonemocn\w*", r"\blék\w*", r"\bmedicín\w*",
+        r"\bdiagnó?z\w*", r"\bsmrt\w*", r"\bumír\w*", r"\bzemř\w*", r"\bdiet\w*", r"\balergi\w*",
+        r"\bimunit\w*", r"\bvitamín\w*", r"\bnebezpeč\w*", r"\bchronick\w*",
+        # Hindi (no \b: Devanagari vowel signs are not \w)
+        r"स्वास्थ्य", r"पशु ?चिकित्सक", r"बीमार", r"रोग", r"दवा", r"दवाई", r"चिकित्सा", r"निदान", r"मृत्यु",
+        r"मौत", r"डाइट", r"परहेज़", r"एलर्जी", r"प्रतिरक्षा", r"विटामिन", r"ख़?तरनाक", r"इलाज",
     ],
     "challenging": [
         r"\bchalleng\w*", r"\bdifficult\w*", r"\bincompatib\w*", r"\b(bad|poor|hard|tough) match\w*",
         r"\bzorlayıcı\w*", r"\bzorluk\w*", r"\buyumsuz\w*",
         r"\bвызов\w*", r"\bнесовместим\w*", r"\bнепрост\w*",
         r"挑战", r"不相容", r"困难",
+        r"\bnáročn\w*", r"\bobtížn\w*", r"\bvýzv\w*", r"\bneslučiteln\w*", r"\bnekompatib\w*",
+        r"चुनौती", r"कठिन", r"मुश्किल", r"असंगत",
     ],
 }
 _RX = [(fam, re.compile(p, re.IGNORECASE)) for fam, ps in FORBIDDEN.items() for p in ps]

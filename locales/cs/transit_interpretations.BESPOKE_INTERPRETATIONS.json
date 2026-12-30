@@ -1,0 +1,66 @@
+{
+ "Saturn|Conjunction|Sun": {
+  "title": "Saturn prochází tvým Sluncem",
+  "body": "Během těchto měsíců přichází čas upevňování. To, kým se stáváš, se poměřuje s původním záměrem ze začátku cesty: hranice se zpevňují, ambice zostřují a ledabylé zvyky ti už nemusí stačit. Vytrvalé, trpělivé úsilí teď staví něco, co vydrží.",
+  "keywords": [
+   "dozrávání",
+   "odpovědnost",
+   "identita",
+   "hranice"
+  ]
+ },
+ "Saturn|Square|Moon": {
+  "title": "Saturn prověřuje základy srdce",
+  "body": "Na čas se staré citové vzorce hlásí o poctivý pohled. Možná budeš víc v sobě než obvykle; právě tak vzniká prostor pro to, co je skutečné. Pomáhají jednoduché rituály a společnost lidí, kteří ti dodávají pevnou půdu.",
+  "keywords": [
+   "citová zralost",
+   "vnitřní práce",
+   "čas v tichu"
+  ]
+ },
+ "Saturn|Conjunction|Moon": {
+  "title": "Saturn se setkává s Měsícem",
+  "body": "Na nějaký čas se usazuje citová vážnost. Co bývalo lehké, může vážit víc, a co dřív přetékalo, může působit sevřeněji — srdce se učí struktuře. Dej svým citům stálý rytmus a prostor, kde je slyšet.",
+  "keywords": [
+   "citová struktura",
+   "ukotvení",
+   "ztišení"
+  ]
+ },
+ "Jupiter|Trine|Sun": {
+  "title": "Jupiter podporuje tvé Slunce",
+  "body": "Období, kdy máš svolení růst. Příležitosti mohou přicházet bez tlačení a tvé přirozené dary nacházejí vnímavé publikum. Lehkost se snadno promrhá — vyber si, kam má ten prostor navíc směřovat.",
+  "keywords": [
+   "příležitost",
+   "přirozená lehkost",
+   "rozpínání"
+  ]
+ },
+ "Pluto|Conjunction|Sun": {
+  "title": "Pluto prohlubuje tvou identitu",
+  "body": "Pomalé, hluboké přepisování toho, za koho se považuješ, které se odvíjí během dlouhého období. Co už nepůsobí autenticky, povoluje své sevření — v práci, ve vztazích i v obrazu sebe. Není třeba stavět nové rychle; dej nové podobě čas, aby se zformovala.",
+  "keywords": [
+   "proměna",
+   "obnova",
+   "autenticita"
+  ]
+ },
+ "Uranus|Conjunction|Moon": {
+  "title": "Uran probouzí srdce",
+  "body": "Tvá citová krajina se mění, někdy bez varování. Co tě lákalo včera, tě dnes nemusí oslovit. Otevírá se tu prostor pro svobodu, i když působí nezvykle. Důvěřuj novému tepu.",
+  "keywords": [
+   "citová svoboda",
+   "náhlý vhled",
+   "upřímnost"
+  ]
+ },
+ "Neptune|Square|Sun": {
+  "title": "Neptun změkčuje já",
+  "body": "Po dlouhé období se identita může zdát méně pevná a jistoty se mohou rozmazávat. Může to mást, a zároveň tě to může otevřít něčemu, co tě přesahuje. Drž se jednoduchých, praktických zvyků, zatímco se vnitřní krajina přeskupuje, a důležitá fakta si raději ověř dvakrát.",
+  "keywords": [
+   "rozpouštění",
+   "duchovní otevření",
+   "uzemnění"
+  ]
+ }
+}

@@ -13,7 +13,9 @@ Storage — `daily_usage` collection, one document per (user, local day):
       used:             int              # credits spent today
       ad_bonus_claimed: bool             # Free tier: watched the rewarded ad
       free_oracle_used: bool             # the 1 free Oracle card per day
-      keys:             [str]            # readings already paid for today
+      keys:             [str]            # readings already paid for today, as
+                                         # '<feature>:h1.<keyed hash>' (never the
+                                         # client's key itself, GAP-45)
       expires_at:       datetime (UTC)   # TTL — Mongo deletes the doc after this
     }
 
@@ -56,7 +58,7 @@ from pymongo import ReturnDocument
 from auth_routes import get_current_user_id
 
 from api_messages import msg
-from reading_pass import issue_pass, unlock_key_id
+from reading_pass import credit_key, issue_pass, unlock_key_id
 from subscription_routes import get_user_subscription, SUBSCRIPTION_PLANS
 
 credits_router = APIRouter(prefix="/credits", tags=["credits"])
@@ -225,7 +227,9 @@ async def credits_consume(
     zone = await _user_timezone(db, user_id, x_timezone)
     plan, limits = await _plan_limits(db, user_id)
     doc, resets_at = await _get_or_create_day(db, user_id, zone)
-    key = f'{feature}:{data.subject_key.strip()}'
+    # Only a keyed hash of the client's key is stored or compared (GAP-45);
+    # old builds that send names / birth data in clear text get the same.
+    key = credit_key(feature, data.subject_key)
 
     async def _resp(allowed, charged, reason=None, fresh=None):
         out = {

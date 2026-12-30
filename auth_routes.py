@@ -12,8 +12,18 @@ PUT  /api/auth/profile         - Update profile (first name, preferences; NOT em
 POST /api/auth/change-email/request - {new_email, password} → code to the new address
 POST /api/auth/change-email/confirm - {code} → email swapped, new token
 POST /api/auth/change-password - Change password
-DELETE /api/auth/account       - Delete account (body: {password})
+DELETE /api/auth/account       - Delete account (body: {password}; legacy-build
+                                 exception: see _legacy_passwordless_delete_ok)
 GET  /api/auth/export          - Download all of the user's data (GDPR/KVKK)
+
+Error codes (B3-04). Every failure carries {success: false, code, error}.
+Most use a real status (_error). These keep HTTP 200 on purpose, because
+installed builds read them from a 200 answer and would show a generic error
+otherwise; new builds branch on `code`:
+    register        email_registered
+    verify-email    invalid_code, no_active_code, code_expired,
+                    too_many_attempts, already_verified
+    reset-password  invalid_code
 
 Uses MongoDB for storage, pbkdf2 for password hashing, JWT for tokens.
 Email verification: 6-digit code, 15-minute TTL, sent via Resend.
@@ -119,7 +129,8 @@ _NAME_FORBIDDEN = re.compile(
 def _invalid_name(name: str) -> Optional[str]:
     if len(name) > 50:
         return msg('Names can be at most 50 characters')
-    if _NAME_FORBIDDEN.search(name):
+    # At least one letter in any script ("1234" or "--" is not a name).
+    if _NAME_FORBIDDEN.search(name) or not any(c.isalpha() for c in name):
         return msg('Names can only contain letters, spaces, apostrophes and hyphens')
     return None
 
@@ -564,7 +575,7 @@ async def verify_email(request: Request, data: VerifyEmailRequest):
 
     user = await db.users.find_one({'email': email}, {'_id': 0})
     if not user:
-        return {'success': False, 'error': msg('Invalid email or code')}
+        return {'success': False, 'code': 'invalid_code', 'error': msg('Invalid email or code')}
 
     if user.get('is_verified'):
         # Never issue a token here: without checking a code this would let
@@ -572,6 +583,7 @@ async def verify_email(request: Request, data: VerifyEmailRequest):
         return {
             'success': False,
             'already_verified': True,
+            'code': 'already_verified',
             'error': msg('This email is already verified. Please sign in.'),
         }
 
@@ -581,11 +593,13 @@ async def verify_email(request: Request, data: VerifyEmailRequest):
     attempts = int(user.get('verification_attempts', 0))
 
     if not pending and not legacy_code:
-        return {'success': False, 'error': msg('No active code. Please request a new one.')}
+        return {'success': False, 'code': 'no_active_code',
+                'error': msg('No active code. Please request a new one.')}
 
     if attempts >= MAX_VERIFICATION_ATTEMPTS:
         return {
             'success': False,
+            'code': 'too_many_attempts',
             'error': msg('Too many wrong attempts. Please request a new code.'),
             'requires_resend': True,
         }
@@ -595,6 +609,7 @@ async def verify_email(request: Request, data: VerifyEmailRequest):
     if not live and not legacy_live:
         return {
             'success': False,
+            'code': 'code_expired',
             'error': msg('Code expired. Please request a new one.'),
             'requires_resend': True,
         }
@@ -620,7 +635,7 @@ async def verify_email(request: Request, data: VerifyEmailRequest):
             {'$inc': {'verification_attempts': 1},
              '$set': {'updated_at': now}}
         )
-        return {'success': False, 'error': msg('Invalid code')}
+        return {'success': False, 'code': 'invalid_code', 'error': msg('Invalid code')}
 
     requires_reset = False
     update_set = {'is_verified': True, 'verified_at': now, 'updated_at': now}
@@ -790,7 +805,8 @@ async def reset_password(request: Request, data: ResetPasswordRequest):
     await _limit(request, 'reset_ip', client_ip(request))
     await _limit(request, 'reset_email', email)
 
-    invalid = {'success': False, 'error': msg('Invalid or expired code. Please request a new one.')}
+    invalid = {'success': False, 'code': 'invalid_code',
+               'error': msg('Invalid or expired code. Please request a new one.')}
 
     user = await db.users.find_one({'email': email}, {'_id': 0})
     if not user or not user.get('reset_code_hash'):
@@ -1034,7 +1050,8 @@ async def change_email_confirm(
     pending = user.get('email_change') or {}
     if not pending.get('code_hash'):
         return {'success': False, 'error': msg('No email change is pending. Please start again.')}
-    invalid = {'success': False, 'error': msg('Invalid or expired code. Please request a new one.')}
+    invalid = {'success': False, 'code': 'invalid_code',
+               'error': msg('Invalid or expired code. Please request a new one.')}
     if pending.get('expires', 0) < time.time():
         return {**invalid, 'requires_resend': True}
     if int(pending.get('attempts', 0)) >= MAX_VERIFICATION_ATTEMPTS:
@@ -1158,6 +1175,35 @@ async def profile_stats(
     }
 
 
+# ─── Legacy password-less delete (F2) ──────────────────────────────
+# App builds up to TestFlight build 2 send DELETE /api/auth/account WITHOUT a
+# body and sign out whatever the answer is, so a 422 password_required left
+# the account in place while the user believed it was erased (App Store
+# 5.1.1(v), GDPR art. 17). Rule:
+#   * a request WITH an X-App-Version header (every build from build 3 on;
+#     AuthContext.authFetch sends it) must carry the current password;
+#   * a request WITHOUT it (legacy build) is accepted without a password only
+#     if its bearer token is fresh (issued in the last LEGACY_DELETE_FRESH_S
+#     seconds, i.e. the person signed in just now) and only until
+#     LEGACY_DELETE_UNTIL. A stale token keeps the 422 (sign in, try again).
+# REMOVE this exception (and the constants) after LEGACY_DELETE_UNTIL:
+# TestFlight builds expire 90 days after upload, so build 2 is gone by then.
+APP_VERSION_HEADER = "X-App-Version"
+LEGACY_DELETE_FRESH_S = 30 * 60
+LEGACY_DELETE_UNTIL = datetime(2027, 3, 31, tzinfo=timezone.utc)
+
+
+def _legacy_passwordless_delete_ok(request: Request) -> bool:
+    if (request.headers.get(APP_VERSION_HEADER) or "").strip():
+        return False
+    if datetime.now(timezone.utc) >= LEGACY_DELETE_UNTIL:
+        return False
+    auth = request.headers.get("authorization") or ""
+    payload = decode_token(auth[7:].strip()) if auth.lower().startswith("bearer ") else None
+    iat = (payload or {}).get("iat")
+    return isinstance(iat, (int, float)) and 0 <= time.time() - iat <= LEGACY_DELETE_FRESH_S
+
+
 @auth_router.delete("/account")
 async def delete_account(
     request: Request,
@@ -1175,10 +1221,13 @@ async def delete_account(
     password = (data.password if data else None) or ''
     # 403/422, never 401: the app signs out on a 401, and a mistyped password
     # must leave the user signed in.
-    if not password:
+    legacy = not password and _legacy_passwordless_delete_ok(request)
+    if legacy:
+        logger.info("Account delete without password (legacy build, fresh token)")
+    elif not password:
         return _error(422, 'password_required',
                       msg('Please enter your password to delete your account.'))
-    if not await averify_password(password, user.get('password_hash', '')):
+    elif not await averify_password(password, user.get('password_hash', '')):
         return _error(403, 'password_incorrect', msg('Current password is incorrect'))
 
     # Erase everything tied to the account (App Store 5.1.1(v), GDPR/KVKK

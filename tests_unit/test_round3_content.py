@@ -17,7 +17,7 @@ import pet_i18n as pi
 import pet_synastry as ps
 from i18n import set_lang
 
-LANGS = ("en", "tr", "ru", "zh")
+LANGS = ("en", "tr", "ru", "zh", "cs", "hi")
 
 
 @pytest.fixture(autouse=True)
@@ -136,7 +136,9 @@ def test_tr_no_semicolon_before_conjunction():
     sys.path.insert(0, os.path.join(HERE, "tests_unit"))
     import test_content_policy as cp
     rx = re.compile(r";\s+(ve|ama|fakat|ancak|çünkü|veya|ya da|oysa|yani)\b")
-    bad = [(src, t) for src, t in [*cp.locale_texts(), *cp.python_texts()] if rx.search(t)]
+    # Turkish texts only: the same conjunctions exist in Czech ('ve', 'ale'…).
+    tr = [(src, t) for src, t in cp.locale_texts() if os.sep + 'tr' + os.sep in os.sep + src]
+    bad = [(src, t) for src, t in [*tr, *cp.python_texts()] if rx.search(t)]
     assert not bad, bad
 
 

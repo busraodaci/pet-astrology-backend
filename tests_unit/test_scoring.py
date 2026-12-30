@@ -67,7 +67,7 @@ def test_pet_scores_in_range_and_consistent():
         assert 0 <= r["raw_score"] <= 100
 
 
-@pytest.mark.parametrize("lang", ["tr", "ru", "zh"])
+@pytest.mark.parametrize("lang", ["tr", "ru", "zh", "cs", "hi"])
 def test_pet_score_identical_across_languages(lang):
     rng = random.Random(11)
     for _ in range(40):
@@ -134,7 +134,7 @@ def test_human_synastry_in_range_and_identical_across_languages():
         assert 60 <= en["compatibility_score"] <= 100
         assert en["compatibility_score"] == scoring.display(en["raw_score"])
         assert en["band"] == scoring.band(en["compatibility_score"])
-        for lang in ("tr", "ru", "zh"):
+        for lang in ("tr", "ru", "zh", "cs", "hi"):
             tok = set_lang(lang)
             try:
                 o = ac.calculate_synastry(c1, c2, "romantic")
